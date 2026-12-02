@@ -48,10 +48,12 @@
 	</form>
 
 	<form class="composer" id="groupForm" autocomplete="off" hidden>
-		<span class="composer-label">Words you mix up</span>
-		<div class="group-inputs" id="groupInputs"></div>
+		<label class="composer-label" for="groupWord">Words you mix up — type one and press Enter</label>
+		<div class="group-inputs">
+			<span class="group-chips" id="groupChips"></span>
+			<input id="groupWord" list="wordList" spellcheck="false" placeholder="llegar">
+		</div>
 		<div class="composer-bar">
-			<button class="btn" id="addGroupInput" type="button">+ another word</button>
 			<input id="groupNote" aria-label="Note (optional)" placeholder="Note (optional) — g vs v">
 			<button class="btn accent" type="submit">Create group</button>
 		</div>

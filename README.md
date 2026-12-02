@@ -36,7 +36,9 @@ Rare verb forms aren't offered when a common reading exists: `cosa` is also a su
 
 The meaning shown on a word is your own gloss if you wrote one, otherwise the dictionary's, otherwise the machine translation. Press **edit** to write your own; nothing ever overwrites it.
 
-Adding a word you already have does not create a duplicate: typing `celosas` next month opens `celoso`.
+Adding a word you already have does not create a duplicate: typing `celosas` next month tells you `celoso` is already saved, and in which tab.
+
+No button moves you to another tab or scrolls the page on its own. Opening a card keeps it where you clicked it, and a word that leaves the list (moved, restored, added to a group, given its first sentence) just disappears from it. The notice floating at the bottom of the screen says where it went, with **Show it** to go there; × closes it. Only clicking a word's name, **Show it**, the tabs and **Study** take you somewhere.
 
 **Check against dictionary** (bottom of the page) goes through every saved word. It fills in meanings, gender, forms and verb tables straight away, since that only adds information and never touches your own gloss, notes or corrected tables. Anything that would rename or merge a word goes on a review list, one row each, which you accept or skip: respellings (`comoda → cómoda`), typos (`el palcer → placer`, merging into the `placer` you already have), headwords (`maniobras → maniobra`), wrong articles. Skipped words aren't asked about again.
 
@@ -44,24 +46,34 @@ Adding a word you already have does not create a duplicate: typing `celosas` nex
 
 Every word is **new**, **learning** or **learned**, and each has its own tab.
 
-- **New** is the inbox: words you saved but haven't started. A new word nobody opens for 7 active days moves to the **archive** tab. Nothing is deleted; opening it there, or typing it again, brings it back.
+- **New** is the inbox: words you saved but haven't started. A new word nobody opens for 7 active days moves to the **archive** tab. Nothing is deleted; **restore** brings it back to new.
 - A word starts **learning** the moment it gets its first sentence, or when you press **start learning**. In the learning tab each word is a card with its meanings, every sentence, and the sentence box always open.
-- Flashcards move a word to **learned**: answer it correctly on 3 different active days in a row. A miss on a learned word sends it back to learning. You can move any word by hand with the buttons on it.
+- Flashcards move a word to **learned**: answer it correctly on 3 different active days in a row. A miss on a learned word sends it back to learning. Words in a confusing group are the exception: they move to learned only when you mark their group learned.
+- You can move any word by hand with the buttons on it: **mark learned**, **back to new** or **archive** on a learning card, **back to learning** or **archive** on a learned one.
 
 **Active days** are days you used the site: the first click or key press of a day counts it. Days away count for nothing, so a week off doesn't archive anything or pile up reviews. (Days from before this feature are reconstructed from when you added words and sentences.)
 
-**Flashcards** (the Study button in the learning and learned tabs) show what's due: think of the answer, press **show answer**, then **knew it** or **didn't know**. Keys: space shows the answer, 1 = didn't know, 2 = knew it, Esc ends. Each word cycles through three cards: Spanish → meaning, meaning → Spanish, and one of its own sentences with the word blanked out. A correct answer schedules the next review 1, 3, 7, 21, 60, then 150 active days later; a miss starts the ladder again and brings the card back later in the same session. Only one correct answer per day counts toward learned. When nothing is due, **Practice** runs all the words anyway, and those answers count.
+**Flashcards** (the Study button in the learning and learned tabs) show what's due: think of the answer, press **show answer**, then **knew it** or **didn't know**. Keys: space shows the answer, 1 = didn't know, 2 = knew it, Esc ends. Each word cycles through four cards: Spanish → meaning, meaning → Spanish, one of its own sentences with the word blanked out, and **Write it in Spanish**. A correct answer schedules the next review 1, 3, 7, 21, 60, then 150 active days later; a miss starts the ladder again and makes the word due straight away, so it's back in your next session. Each word comes up once per session, and a session holds at most 80 words (`sessionSize` under Data shape), the most overdue first; the rest wait for the next one. Only one correct answer per day counts toward learned. When nothing is due, **Practice** runs the learning words anyway, and those answers count.
+
+**Write it in Spanish** shows the meaning and a box: type the word and press Enter (or **check**), and the app grades it itself, with no knew it / didn't know. The spelling has to be right, accents and ñ included, but case, extra spaces and a leading el/la/los/las don't matter. Buttons under the box type á é í ó ú ñ ü for keyboards without them. **I don't know** shows the answer and counts as a miss. Keys: Enter checks, then space or Enter continues.
+
+Under each flashcard, **mark learned** and **archive** move the word straight away and skip the card without grading it. Mark learned isn't offered for words in a group.
+
+## Pronunciation
+
+The speaker button next to a word reads it aloud, in word rows, on word cards and on the answer side of a flashcard. It uses the browser's own voices: in Chrome those are Google's Spanish voices, which need internet. The accent is Spain by default (see `speechLang` under Data shape). If the browser has no Spanish voice at all, the button doesn't show.
 
 ## Confusing words
 
-The **confusing** tab holds groups of words you mix up, like `llegar` / `llevar`. Type two or more words and an optional note, and they show side by side. A word can be in several groups, and being in a group doesn't replace its state: `llegar` stays in learning and keeps its progress.
+The **confusing** tab holds groups of words you mix up, like `llegar` / `llevar`. Type a word and press Enter: it's checked against the dictionary the same way as the Add box, shown as a chip, and the box is ready for the next one. Add a note if you like, then **Create group** (or Enter on the empty box). Anything left in the box counts too. Nothing is saved until the group is created. A word can be in several groups, and being in a group doesn't replace its state: `llegar` stays in learning and keeps its progress.
 
 - Adding a word to a group means you're learning it: a new or archived word moves to learning. A learned word stays learned.
 - A word you haven't saved goes through the dictionary first, the same way as the Add box.
 - Open a word to see what it's confused with, leave a group, or start a new one with **+ confused with**. Closed cards show a small `vs llevar` line.
 - A group needs two words. Removing one from a pair deletes the group, after asking.
+- **Mark group learned**, on the group or under "Confused with" on its words, moves every word in it to learned. It's the only way a word in a group gets there: a streak of right answers never promotes it. A word in two groups moves with whichever group you mark.
 
-Words in a group get a fourth flashcard, **Which one?**: it shows a meaning and a button for each word in the group. Keys: a number picks, space continues. The app grades this card itself. A right answer moves up only that word. **A miss resets every word in the group**, since you can't tell them apart yet, and a learned word in it drops back to learning. The group mates are due again straight away, in your next session. A miss on any other card only resets that one word.
+Words in a group get a fifth flashcard, **Which one?**: it shows a meaning and a button for each word in the group. Keys: a number picks, space continues. The app grades this card itself. A right answer moves up only that word. **Picking the wrong word resets both**, the one asked and the one you picked, since those are the two you mixed up; a learned one drops back to learning. Both are due again straight away, in your next session. **Writing** another word from one of the word's groups on a Write it in Spanish card counts the same way and resets both. A miss on any other card only resets that one word.
 
 ## Verbs
 
@@ -165,6 +177,11 @@ One file, four lists — like four tables in a database:
 ```
 
 A word in a group lists it in its own `groupIds` field; a group doesn't list its words, so the two can't disagree.
+
+`settings` holds anything you changed from the defaults, and is empty until then. There's no settings screen yet, so edit the file by hand (with the page closed) to change one:
+
+- `sessionSize` — the most words in one flashcard session. Default `80`.
+- `speechLang` — the accent of the speaker buttons. Default `"es-ES"` (Spain); for example `"es-MX"` or `"es-US"` for Latin American Spanish. If the browser has no voice for it, any Spanish voice is used.
 
 `links` holds **only your decisions** — words you pinned (`manual`) and matches you rejected (`blocked`). The links you see are:
 

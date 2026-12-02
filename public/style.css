@@ -66,10 +66,13 @@ button { cursor: pointer; }
 .composer + .search { margin-top: 14px; }
 input::placeholder, textarea::placeholder { color: var(--dim); }
 
-/* notice */
-#notice { display: none; margin-top: 16px; padding: 12px 14px; border-radius: 12px; background: var(--btn2); border: 1px solid var(--line2); font-size: 14px; color: var(--fg); }
+/* notice: floats over the bottom of the screen, so showing or clearing it never moves the list */
+#notice { display: none; position: fixed; z-index: 10; left: 50%; bottom: 16px; transform: translateX(-50%); width: min(600px, calc(100% - 32px)); max-height: 50vh; overflow-y: auto; padding: 12px 44px 12px 14px; border-radius: 12px; background: var(--btn2); border: 1px solid var(--line2); box-shadow: 0 10px 30px #00000080; font-size: 14px; color: var(--fg); }
 #notice.on { display: block; }
 #notice .choice-btn { margin: 8px 6px 0 0; }
+.notice-close { position: absolute; top: 6px; right: 6px; width: 30px; height: 30px; border: 0; border-radius: 8px; background: none; color: var(--muted); font-size: 18px; line-height: 1; }
+.notice-close:hover { background: var(--btn); color: var(--fg); }
+.wrap:has(#notice.on) { padding-bottom: 180px; }
 
 /* shared bits */
 .chip { font-size: 12px; color: var(--muted); border: 1px solid var(--chip-line); border-radius: 999px; padding: 2px 9px; white-space: nowrap; }
@@ -116,6 +119,9 @@ input::placeholder, textarea::placeholder { color: var(--dim); }
 .card-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
 .card-word { padding: 0; border: 0; background: none; text-align: left; font: 600 27px/1.15 var(--display); letter-spacing: -0.01em; overflow-wrap: anywhere; }
 .card-tags { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+.word-line { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.speak-btn { width: 30px; height: 30px; flex: none; border: 0; border-radius: 8px; background: none; color: var(--dim); display: inline-flex; align-items: center; justify-content: center; }
+.speak-btn:hover, .speak-btn:focus-visible { background: var(--btn2); color: var(--accent); }
 .chevron { width: 32px; height: 32px; border: 0; border-radius: 8px; background: var(--btn2); color: var(--muted); display: flex; align-items: center; justify-content: center; }
 .card.open .chevron svg { transform: rotate(180deg); }
 .meaning { margin: 0; color: var(--fg2); overflow-wrap: anywhere; }
@@ -126,6 +132,7 @@ input::placeholder, textarea::placeholder { color: var(--dim); }
 .sentence-box .sent-meta { margin-top: 6px; }
 .no-sentence { margin: 0; border: 1px dashed var(--line2); border-radius: 10px; padding: 10px 12px; font-size: 14px; color: var(--dim); }
 .card-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 2px; }
+.card-foot-end { display: flex; align-items: center; gap: 14px; }
 .progress { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
 .due { font-size: 13px; font-weight: 500; color: var(--dim); }
 .due.now { color: var(--accent); }
@@ -214,6 +221,11 @@ input::placeholder, textarea::placeholder { color: var(--dim); }
 .group-inputs { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .group-inputs input { flex: 1 1 160px; min-width: 0; height: 42px; background: var(--inset); border: 1px solid var(--btn); border-radius: 10px; padding: 0 12px; font-size: 16px; outline: none; }
 .vs { font-size: 13px; font-weight: 600; color: var(--dim); }
+.group-chips { display: contents; }
+.group-chip { font-size: 15px; }
+.group-chip span { padding: 8px 4px 8px 14px; color: var(--fg); }
+.group-chip button { padding: 8px 12px 8px 4px; font-size: 15px; color: var(--dim); }
+.group-chip button:hover { color: var(--bad); }
 .groups { margin-top: 14px; display: flex; flex-direction: column; gap: 10px; }
 .group-card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; display: flex; flex-direction: column; gap: 12px; }
 .group-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
@@ -248,6 +260,7 @@ input::placeholder, textarea::placeholder { color: var(--dim); }
 .big-btn { width: 100%; height: 54px; border: 1px solid var(--btn-line); border-radius: 14px; background: var(--btn2); font-size: 16px; font-weight: 600; }
 .reveal-btn { margin-top: 16px; }
 .flash-tip { font-size: 13px; color: var(--dim); }
+.flash-moves { display: flex; justify-content: center; gap: 20px; }
 .flash-back { width: 100%; border-top: 1px solid var(--btn); margin-top: 10px; padding-top: 20px; display: flex; flex-direction: column; align-items: center; gap: 18px; }
 .flash-answer { font-size: 21px; line-height: 1.4; max-width: 460px; overflow-wrap: anywhere; }
 .flash-answer.word { font: 600 34px/1.2 var(--display); color: var(--accent); }
@@ -261,6 +274,13 @@ input::placeholder, textarea::placeholder { color: var(--dim); }
 .which-right { margin: 0; font-weight: 600; color: var(--good); }
 .which-wrong { margin: 0; font-size: 14px; color: var(--bad); overflow-wrap: anywhere; }
 .big-btn.next { border: 0; background: var(--accent); color: var(--on-accent); }
+.write-row { width: 100%; margin-top: 16px; display: flex; gap: 8px; }
+.write-input { flex: 1; min-width: 0; height: 54px; padding: 0 16px; border: 1px solid var(--btn-line); border-radius: 14px; background: var(--inset); font: 600 22px var(--display); text-align: center; outline: none; }
+.write-input:focus { border-color: var(--accent); }
+.write-row .btn.solid { height: 54px; padding: 0 20px; border-radius: 14px; }
+.accent-keys { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.accent-key { width: 40px; height: 38px; border: 1px solid var(--btn-line); border-radius: 10px; background: var(--btn2); font-size: 17px; }
+.accent-key:hover { background: var(--btn); }
 .done { background: var(--card); border: 1px solid var(--btn); border-radius: 24px; padding: 48px 28px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px; }
 .done h2 { margin: 0; font: 600 44px/1.1 var(--display); letter-spacing: -0.02em; }
 .done p { margin: 0; color: var(--fg2); }

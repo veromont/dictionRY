@@ -3,7 +3,11 @@
 
 const VIEW_OF_STATE = { new: "new", learning: "learning", learned: "learned", archived: "archive" };
 const TABS = [["new", "New"], ["learning", "Learning"], ["learned", "Learned"], ["archive", "Archive"], ["confusing", "Confusing"], ["sentences", "Sentences"]];
-const ICON_PATHS = { chevron: "M6 9l6 6 6-6", back: "M15 18l-6-6 6-6" };
+const ICON_PATHS = {
+	chevron: "M6 9l6 6 6-6",
+	back: "M15 18l-6-6 6-6",
+	speaker: "M11 5L6 9H2v6h4l5 4V5zM15.54 8.46a5 5 0 0 1 0 7.07M19.07 4.93a10 10 0 0 1 0 14.14"
+};
 
 // h("button", { class: "btn", onclick: fn }, "Save") → <button class="btn">Save</button>
 function h(tag, attrs, ...children) {
@@ -31,6 +35,11 @@ function icon(name) {
 	return holder.firstChild;
 }
 
+// Left out when the browser has no Spanish voice, rather than reading Spanish with an English one.
+function speakBtn(text) {
+	return spanishVoice() ? btn(icon("speaker"), () => speak(text), "speak-btn", { "aria-label": "Pronounce " + text, title: "Pronounce" }) : null;
+}
+
 function plural(n, word) {
 	return n + " " + word + (n === 1 ? "" : "s");
 }
@@ -53,10 +62,24 @@ function dueText(word) {
 	return wait <= 0 ? "due now" : wait === 1 ? "next active day" : "in " + plural(wait, "active day");
 }
 
-function matchesSearch(word, q) {
-	return !q || [word.es, word.gloss, word.auto, word.notes, meaningOf(word).text]
-		.concat(linkedSentences(word.id).map(sentence => sentence.text + " " + sentence.source))
-		.some(value => normKey(value).includes(q));
+// Search results, best first: the word itself, then words starting with the search, then the
+// search anywhere in the spelling, then in the meaning or notes, and last words found only through
+// one of their sentences. Within each of those the list keeps its own order.
+function searchWords(words, q) {
+	if (!q) return words;
+	const rank = word => {
+		const keys = [word.key || "", normKey(word.es)];
+		if (keys.includes(q)) return 0;
+		if (keys.some(key => key.startsWith(q))) return 1;
+		if (keys.some(key => key.includes(q))) return 2;
+		if ([word.gloss, word.auto, word.notes, meaningOf(word).text].some(value => normKey(value).includes(q))) return 3;
+		if (linkedSentences(word.id).some(sentence => normKey(sentence.text + " " + sentence.source).includes(q))) return 4;
+		return -1;
+	};
+	return words.map(word => ({ word: word, rank: rank(word) }))
+		.filter(item => item.rank >= 0)
+		.sort((a, b) => a.rank - b.rank)
+		.map(item => item.word);
 }
 
 function noMatch() {
@@ -129,7 +152,34 @@ function sentenceNode(sentence, words, focus) {
 	return frag;
 }
 
+// Every redraw replaces the elements, so the browser can't keep the page still by itself when
+// something above what you're looking at grows or shrinks (an open card closing, a word moving out).
+// These two put the item you clicked, or else the first one on screen, back where it was. Not
+// after a tab change, or while typing in a box above the list, where the list starts over anyway.
+function itemsOnScreen() {
+	const active = document.activeElement || document.body;
+	if (renderedView !== view || (active.matches("input, textarea") && !el.content.contains(active))) return [];
+	const spots = [];
+	for (const item of el.content.querySelectorAll("[data-id]")) {
+		const box = item.getBoundingClientRect();
+		if (box.bottom > 0 && box.top < window.innerHeight) spots.push({ id: item.dataset.id, top: box.top, clicked: item.contains(active) });
+	}
+	return spots.filter(spot => spot.clicked).concat(spots);
+}
+
+function keepOnScreen(spots) {
+	for (const spot of spots) {
+		const item = el.content.querySelector('[data-id="' + spot.id + '"]');
+		if (!item) continue;
+		window.scrollBy(0, item.getBoundingClientRect().top - spot.top);
+		return;
+	}
+}
+
+let renderedView = null;
+
 function render() {
+	const spots = itemsOnScreen();
 	el.count.textContent = plural(db.words.length, "word") + " · " + plural(db.sentences.length, "sentence");
 	renderTabs();
 	renderStudyNow();
@@ -143,6 +193,8 @@ function render() {
 	else if (view === "learned") renderLearned(q);
 	else renderRows(view, q);
 
+	keepOnScreen(spots);
+	renderedView = view;
 	if (flashId) {
 		const target = el.content.querySelector('[data-id="' + flashId + '"]');
 		if (target) target.scrollIntoView({ block: "center", behavior: "smooth" });
@@ -182,7 +234,7 @@ function stat(label, value, tone) {
 
 function renderLearning(q) {
 	const all = wordsIn("learning").sort((a, b) => dueOf(a) - dueOf(b) || (b.createdAt || 0) - (a.createdAt || 0));
-	const visible = all.filter(word => matchesSearch(word, q));
+	const visible = searchWords(all, q);
 	el.content.append(h("div", { class: "stats" },
 		stat("Due now", dueWords("learning").length, "accent"),
 		stat("On a streak", all.filter(word => streakOf(word) > 0).length),
@@ -203,7 +255,7 @@ function wordCard(word) {
 	const first = sentences[0];
 	return h("article", { class: "card" + (open ? " open" : "") + (word.id === flashId ? " flash" : ""), "data-id": word.id },
 		h("div", { class: "card-head" },
-			btn(word.es, () => toggleOpen(word), "card-word", { "aria-expanded": String(open) }),
+			h("div", { class: "word-line" }, btn(word.es, () => toggleOpen(word), "card-word", { "aria-expanded": String(open) }), speakBtn(word.es)),
 			h("div", { class: "card-tags" }, autoChip(word), posChip(word),
 				btn(icon("chevron"), () => toggleOpen(word), "chevron", { "aria-label": (open ? "Hide" : "Show") + " details for " + word.es }))),
 		meaningEl(word, "p", "meaning"),
@@ -213,16 +265,24 @@ function wordCard(word) {
 			: h("p", { class: "sentence-box" }, sentenceNode(first, linkedWords(first.id), word)),
 		h("div", { class: "card-foot" },
 			h("div", { class: "progress" }, dots(streakOf(word)), wordState(word) === "learned" ? "learned" : streakOf(word) + " of " + LEARNED_AFTER),
-			h("span", { class: "due" + (due === "due now" ? " now" : "") }, due)),
+			h("div", { class: "card-foot-end" },
+				!open && wordState(word) === "learning" ? btn("Back to new", () => moveTo(word, "new"), "link-btn") : null,
+				h("span", { class: "due" + (due === "due now" ? " now" : "") }, due))),
 		notesEl(word),
 		open ? wordDetails(word, sentences.slice(1), "Also seen in") : null);
 }
 
+// A word in a group moves to learned only with its group, from "Confused with" or the confusing tab.
 function stateActions(word) {
 	const state = wordState(word);
-	if (state === "learning") return [btn("Mark learned", () => moveTo(word, "learned"), "btn good"), btn("Back to new", () => moveTo(word, "new"), "btn")];
-	if (state === "learned") return [btn("Back to learning", () => moveTo(word, "learning"), "btn")];
+	const archive = btn("Archive", () => moveTo(word, "archive"), "btn");
+	if (state === "learning") return [inGroup(word) ? null : btn("Mark learned", () => moveTo(word, "learned"), "btn good"), btn("Back to new", () => moveTo(word, "new"), "btn"), archive];
+	if (state === "learned") return [btn("Back to learning", () => moveTo(word, "learning"), "btn"), archive];
 	return [];
+}
+
+function groupLearned(group) {
+	return groupWords(group).every(word => word.state === "learned");
 }
 
 // The open part of a card or row: actions, editor, verb tables, sentences and the sentence box.
@@ -247,6 +307,7 @@ function confusedSection(word) {
 		groups.map(group => h("div", { class: "sent-meta" },
 			groupWords(group).filter(other => other !== word).map(other => h("span", { class: "word-chip" }, btn(other.es, () => openWord(other)))),
 			group.note ? h("span", { class: "sent-source" }, group.note) : null,
+			groupLearned(group) ? null : btn("Mark group learned", () => markGroupLearned(group), "link-btn"),
 			btn("Leave group", () => removeGroupWord(group, word), "link-btn bad"))),
 		confusedWithId === word.id
 			? wordBox("Type a word", "confused-" + word.id, "Add", value => addConfusedWith(word, value), cancelConfusedWith)
@@ -387,7 +448,7 @@ function tenseBlock(word, tense, block) {
 function renderRows(name, q) {
 	const state = name === "archive" ? "archived" : "new";
 	const all = wordsIn(state);
-	const visible = all.filter(word => matchesSearch(word, q));
+	const visible = searchWords(all, q);
 	el.content.append(h("p", { class: "intro" }, state === "new"
 		? "Words you've saved but not started. Start one when you've found a sentence for it."
 		: "Words you haven't opened for " + ARCHIVE_AFTER + " active days. Nothing is deleted — restore any time."));
@@ -404,14 +465,16 @@ function wordRow(word, archived) {
 	return h("div", { class: "row-wrap" + (word.id === flashId ? " flash" : ""), "data-id": word.id },
 		h("div", { class: "row" },
 			h("div", { class: "row-main" },
-				btn(word.es, () => archived ? restoreWord(word) : toggleOpen(word), "row-word", archived ? { title: "Restore" } : { "aria-expanded": String(open) }),
+				h("div", { class: "word-line" },
+					btn(word.es, () => archived ? restoreWord(word) : toggleOpen(word), "row-word", archived ? { title: "Restore" } : { "aria-expanded": String(open) }),
+					speakBtn(word.es)),
 				meaningEl(word, "span", "row-meaning")),
 			h("div", { class: "row-side" },
 				autoChip(word),
 				posChip(word),
 				count ? h("span", { class: "chip" }, plural(count, "sentence")) : null,
 				vsText(word) ? h("span", { class: "chip" }, vsText(word)) : null,
-				archived ? [btn("Mark learned", () => moveTo(word, "learned"), "btn good"), btn("Restore", () => restoreWord(word), "btn")] : btn("Start learning →", () => moveTo(word, "learning"), "btn start")),
+				archived ? [inGroup(word) ? null : btn("Mark learned", () => moveTo(word, "learned"), "btn good"), btn("Restore", () => restoreWord(word), "btn")] : btn("Start learning →", () => moveTo(word, "learning"), "btn start")),
 			!archived && archivesIn(word) <= 1 ? h("span", { class: "row-warn" }, "Archives on your next active day unless opened") : null,
 			notesEl(word)),
 		open ? wordDetails(word, linkedSentences(word.id), "Seen in") : null);
@@ -431,7 +494,7 @@ function renderLearned(q) {
 				: wordsIn("learning").length ? btn("Practice learning words", () => startStudy(), "pill-btn") : null));
 		return;
 	}
-	const visible = all.filter(word => matchesSearch(word, q));
+	const visible = searchWords(all, q);
 	if (!visible.length) {
 		empty(noMatch());
 		return;
@@ -478,7 +541,7 @@ function sentenceCard(sentence) {
 function renderConfusing(q) {
 	const visible = db.groups.filter(group => !q || normKey(group.note).includes(q)
 		|| groupWords(group).some(word => normKey(word.es).includes(q) || normKey(meaningOf(word).text).includes(q)));
-	el.content.append(h("p", { class: "intro" }, "Words you mix up, side by side. Flashcards ask which is which, and a miss there resets the whole group."));
+	el.content.append(h("p", { class: "intro" }, "Words you mix up, side by side. Flashcards ask which is which, and picking the wrong one resets both words. Words here move to Learned only when you mark their group learned."));
 	if (!visible.length) {
 		empty(db.groups.length ? "No groups match “" + filter.trim() + "”." : "No groups yet. Add two words you mix up above.");
 		return;
@@ -507,6 +570,7 @@ function groupCard(group) {
 		groupNoteId === group.id ? groupNoteEditor(group) : group.note ? h("p", { class: "group-note" }, group.note) : null,
 		groupAddId === group.id ? wordBox("Type a word", "group-add-" + group.id, "Add", value => addTypedToGroup(group, value), cancelGroupAdd) : null,
 		h("div", { class: "actions" },
+			groupLearned(group) ? null : btn("Mark group learned", () => markGroupLearned(group), "btn good"),
 			btn("+ word", () => startGroupAdd(group), "btn"),
 			btn(group.note ? "Edit note" : "Add note", () => startGroupNote(group), "btn"),
 			btn("Delete group", () => deleteGroup(group), "btn bad")));
@@ -558,21 +622,58 @@ function renderReview() {
 
 // The "Which one?" card: pick a word, see the answer, then move on. There is no self-grading.
 function whichBody(card, sentence) {
-	if (!study.flipped) {
-		return [
-			h("div", { class: "which-choices" }, card.choices.map((choice, i) =>
-				btn([h("span", { class: "which-key keys" }, String(i + 1)), choice.es], () => pick(choice), "big-btn"))),
-			h("span", { class: "flash-tip keys" }, "Keys: press a number to pick · Esc stops")
-		];
-	}
+	if (study.flipped) return checkedBack(card, sentence);
+	return [
+		h("div", { class: "which-choices" }, card.choices.map((choice, i) =>
+			btn([h("span", { class: "which-key keys" }, String(i + 1)), choice.es], () => pick(choice), "big-btn"))),
+		h("span", { class: "flash-tip keys" }, "Keys: press a number to pick · Esc stops")
+	];
+}
+
+// The "Write it in Spanish" card: type the word, then the spelling decides. The accent buttons
+// are for keyboards without Spanish letters.
+function writeBody(card, sentence) {
+	if (study.flipped) return checkedBack(card, sentence);
+	const input = h("input", {
+		class: "write-input", lang: "es", autocomplete: "off", autocapitalize: "off", value: study.draft, "aria-label": "The word in Spanish",
+		oninput: () => { study.draft = input.value; },
+		onkeydown: e => {
+			if (e.key !== "Enter") return;
+			// Kept from the page's own keys, which would take the same Enter as "Next".
+			e.preventDefault();
+			e.stopPropagation();
+			checkWritten(input.value);
+		}
+	});
+	input.spellcheck = false;
+	const accents = ["á", "é", "í", "ó", "ú", "ñ", "ü"].map(letter => btn(letter, () => {
+		input.setRangeText(letter, input.selectionStart, input.selectionEnd, "end");
+		study.draft = input.value;
+		input.focus();
+	}, "accent-key", { tabindex: "-1", onmousedown: e => e.preventDefault() }));
+	return [
+		h("div", { class: "write-row" }, input, btn("Check", () => checkWritten(input.value), "btn solid")),
+		h("div", { class: "accent-keys" }, accents),
+		btn("I don't know", () => checkWritten(""), "link-btn"),
+		h("span", { class: "flash-tip keys" }, "Keys: Enter checks · Esc stops")
+	];
+}
+
+// The back of a "Which one?" or a written card. Choosing or writing another word of the group
+// shows its meaning and which words start over.
+function checkedBack(card, sentence) {
 	const right = study.picked === card.word;
-	const resets = groupWords(card.group).filter(word => word.review).map(word => word.es);
+	const mixedUp = Boolean(study.picked) && !right;
+	const said = card.type === "which" ? "You picked " + study.picked.es : study.typed ? "You wrote " + study.typed : "No answer";
+	const group = card.type === "which" ? card.group : mixedUp ? groupsOf(card.word).find(other => groupWords(other).includes(study.picked)) : null;
+	const resets = mixedUp ? [card.word, study.picked].filter(word => word.review).map(word => word.es) : [];
 	return h("div", { class: "flash-back" },
-		h("div", { class: "flash-answer word" }, card.word.es),
-		right ? h("p", { class: "which-right" }, "Right") : h("p", { class: "which-wrong" }, "You picked " + study.picked.es + ": " + (meaningOf(study.picked).text || "no meaning saved")),
-		card.group.note ? h("p", { class: "flash-hint" }, card.group.note) : null,
+		h("div", { class: "word-line" }, h("div", { class: "flash-answer word" }, card.word.es), speakBtn(card.word.es)),
+		right ? h("p", { class: "which-right" }, "Right")
+			: h("p", { class: "which-wrong" }, said + (mixedUp ? ": " + (meaningOf(study.picked).text || "no meaning saved") : "")),
+		group && group.note ? h("p", { class: "flash-hint" }, group.note) : null,
 		sentence,
-		right ? null : h("p", { class: "which-wrong" }, "Progress resets for: " + resets.join(", ")),
+		resets.length ? h("p", { class: "which-wrong" }, "Progress resets for: " + resets.join(", ")) : null,
 		btn("Next", () => answer(right), "big-btn next"),
 		h("span", { class: "flash-tip keys" }, "Keys: space continues · Esc stops"));
 }
@@ -589,10 +690,12 @@ function renderStudy() {
 	if (!study.card) {
 		wrap.append(h("section", { class: "done" },
 			h("h2", null, "¡Hecho!"),
-			h("p", null, study.knew + " right · " + study.missed.size + " to try again · " + study.learned.length + " moved to Learned"
-				+ (study.lapsed.length ? " · " + study.lapsed.length + " back to Learning" : "")),
+			h("p", null, study.knew + " right · " + study.missed.size + " missed · " + study.learned.length + " moved to Learned"
+				+ (study.lapsed.length ? " · " + study.lapsed.length + " back to Learning" : "")
+				+ (study.archived.length ? " · " + study.archived.length + " archived" : "")),
 			study.learned.length ? h("p", { class: "note" }, "Moved to Learned: " + study.learned.join(", ")) : null,
 			study.lapsed.length ? h("p", { class: "note" }, "Back to Learning: " + study.lapsed.join(", ")) : null,
+			study.archived.length ? h("p", { class: "note" }, "Archived: " + study.archived.join(", ")) : null,
 			btn("Back to words", endStudy, "pill-btn")));
 		return;
 	}
@@ -606,24 +709,33 @@ function renderStudy() {
 
 	let front;
 	if (card.type === "meaning") front = [h("div", { class: "flash-front" }, word.es), meta, sentence];
-	else if (card.type === "spanish" || card.type === "which") front = [h("div", { class: "flash-front long" }, card.meaning), meta];
+	else if (card.type === "spanish" || card.type === "which" || card.type === "write") front = [h("div", { class: "flash-front long" }, card.meaning), meta];
 	else front = [h("div", { class: "flash-front long" }, card.cloze.before + "____" + card.cloze.after), meta, card.meaning ? h("p", { class: "flash-hint" }, card.meaning) : null];
 
 	let answerEl;
 	if (card.type === "meaning") answerEl = h("div", { class: "flash-answer" }, card.meaning || "(no meaning saved)");
 	else if (card.type === "spanish") answerEl = h("div", { class: "flash-answer word" }, word.es);
-	else answerEl = h("div", { class: "flash-answer word" }, card.cloze.answer + (normKey(card.cloze.answer) !== word.key ? " · " + word.es : ""));
+	else if (card.type === "cloze") answerEl = h("div", { class: "flash-answer word" }, card.cloze.answer + (normKey(card.cloze.answer) !== word.key ? " · " + word.es : ""));
 
 	wrap.append(h("section", { class: "flashcard", "aria-live": "polite" },
-		h("span", { class: "flash-ask" }, { meaning: "What does it mean?", spanish: "Say it in Spanish", cloze: "Fill the gap", which: "Which one?" }[card.type]),
+		h("span", { class: "flash-ask" }, { meaning: "What does it mean?", spanish: "Say it in Spanish", cloze: "Fill the gap", which: "Which one?", write: "Write it in Spanish" }[card.type]),
 		front,
 		card.type === "which" ? whichBody(card, sentence)
+			: card.type === "write" ? writeBody(card, sentence)
 			: study.flipped
 			? h("div", { class: "flash-back" },
-				answerEl,
+				h("div", { class: "word-line" }, answerEl, speakBtn(word.es)),
 				card.type === "meaning" ? null : sentence,
 				h("div", { class: "grade" }, btn("Missed it", () => answer(false), "big-btn missed"), btn("Got it", () => answer(true), "big-btn got")),
 				h("span", { class: "flash-tip keys" }, "Keys: 1 missed it · 2 got it · Esc stops"))
 			: [btn("Show answer", flip, "big-btn reveal-btn"), h("span", { class: "flash-tip" }, "Say it out loud first — then check.")]));
+	wrap.append(h("div", { class: "flash-moves" },
+		wordState(word) === "learning" && !inGroup(word) ? btn("Mark learned", () => moveFromCard("learned"), "link-btn") : null,
+		btn("Archive", () => moveFromCard("archive"), "link-btn")));
+	const answerBox = wrap.querySelector(".write-input");
+	if (answerBox) {
+		answerBox.focus();
+		answerBox.setSelectionRange(answerBox.value.length, answerBox.value.length);
+	}
 	if (study.practice) wrap.append(h("p", { class: "flash-tip" }, "Nothing was due, so this is practice. It still counts."));
 }

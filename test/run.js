@@ -182,11 +182,11 @@ function section(name) { console.log("\n" + name); }
 	// Flashcards.
 	js(`startLearning(__h);`);
 	const cardTypes = js(`[0, 1, 2, 3].map(() => { const c = cardFor(__h); __h.review.next++; return c.type; })`);
-	check("cards cycle through meaning, Spanish and fill-the-gap", cardTypes, ["meaning", "spanish", "cloze", "meaning"]);
+	check("cards cycle through meaning, Spanish, fill-the-gap and writing", cardTypes, ["meaning", "spanish", "cloze", "write"]);
 	js(`__h.review.next = 2;`);
 	check("fill-the-gap hides the word's form in its own sentence", js(`(c => c.cloze.before + "___" + c.cloze.after + " | " + c.cloze.answer)(cardFor(__h))`), "Ayer ___ una cosa. | hice");
 	js(`const lone = __add("celoso", "w-celoso"); startLearning(lone);`);
-	check("no sentence with the word: no fill-the-gap card", js(`[0, 1, 2].map(i => { const w = db.words.find(x => x.id === "w-celoso"); w.review.next = i; return cardFor(w).type; })`), ["meaning", "spanish", "meaning"]);
+	check("no sentence with the word: no fill-the-gap card", js(`[0, 1, 2].map(i => { const w = db.words.find(x => x.id === "w-celoso"); w.review.next = i; return cardFor(w).type; })`), ["meaning", "spanish", "write"]);
 
 	section("confusing word groups");
 	js(`__use({ words: [], sentences: [], links: [], activeDays: [] }); markActiveDay();
@@ -222,11 +222,18 @@ function section(name) { console.log("\n" + name); }
 
 	// Flashcards for grouped words.
 	js(`globalThis.__types = word => [0, 1, 2, 3].map(i => { word.review.next = i; return cardFor(word).type; });`);
-	check("a grouped word gets a which card", js(`__types(__w("llegar"))`), ["meaning", "spanish", "which", "meaning"]);
+	check("a grouped word gets a which card", js(`__types(__w("llegar"))`), ["meaning", "spanish", "which", "write"]);
 	js(`startLearning(__w("leer"));`);
-	check("an ungrouped word never does", js(`__types(__w("leer"))`), ["meaning", "spanish", "meaning", "spanish"]);
+	check("an ungrouped word never does", js(`__types(__w("leer"))`), ["meaning", "spanish", "write", "meaning"]);
 	js(`__w("llegar").review.next = 2;`);
 	check("its choices are the group's words", js(`cardFor(__w("llegar")).choices.map(w => w.es).sort()`), ["llegar", "llevar"]);
+
+	// Written answers.
+	check("writing ignores case, extra spaces and a leading article", js(`[spellingKey("  El  Globo "), spellingKey("globo"), spellingKey("la")]`), ["globo", "globo", "la"]);
+	check("writing counts accents and ñ", js(`[spellingKey("esta") === spellingKey("está"), spellingKey("sonar") === spellingKey("soñar")]`), [false, false]);
+	check("the word itself is right", js(`wordWritten(__w("llegar"), "LLEGAR") === __w("llegar")`), true);
+	check("a word from its group is a mix-up", js(`wordWritten(__w("llegar"), "llevar") === __w("llevar")`), true);
+	check("a word from another group, or nothing, is just wrong", js(`[wordWritten(__w("llegar"), "lavar"), wordWritten(__w("llegar"), "  ")]`), [null, null]);
 	js(`globalThis.__saved = __w("llegar").gloss; __w("llegar").gloss = "";`);
 	check("no meaning and no sentence, no card at all", js(`cardFor(__w("llegar"))`), null);
 	js(`__w("llegar").gloss = __saved;`);
@@ -238,13 +245,15 @@ function section(name) { console.log("\n" + name); }
 	js(`grade(__w("llevar"), false);`);
 	check("a miss on another card resets only that word", js(`[__w("llevar").review.streak, __w("llegar").review.streak]`), [0, 1]);
 
-	goTo(51); js(`markActiveDay(); grade(__w("llevar"), true);`);
-	js(`globalThis.__reset = resetGroup(__other, __w("llevar")).map(r => [r.word.es, r.lapsed]);`);
-	check("a which miss resets the group's other words, and a learned one drops", js(`__reset`), [["llenar", true]]);
-	check("a word moved back to new is left alone", js(`[__w("lavar").state, "review" in __w("lavar")]`), ["new", false]);
-	check("that learned word is learning again, from the start", js(`[__w("llenar").state, __w("llenar").review.streak, __w("llenar").review.due === today()]`), ["learning", 0, true]);
-	check("the word that was answered is not touched by the group reset", js(`__w("llevar").review.streak`), 1);
-	check("a word only in another group is not reset", js(`__w("llegar").review.streak`), 1);
+	goTo(51); js(`markActiveDay(); for (const es of ["llegar", "leer"]) grade(__w(es), true);`);
+	goTo(52); js(`markActiveDay();`);
+	check("an ungrouped word is promoted after three days", js(`grade(__w("leer"), true)`), "learned");
+	check("a grouped word is not, however long its streak", js(`[grade(__w("llegar"), true), __w("llegar").state, __w("llegar").review.streak]`), ["knew", "learning", 3]);
+	js(`moveGroupToLearned(__other);`);
+	check("marking a group learned moves every word in it", js(`groupWords(__other).map(w => w.es + " " + w.state)`), ["lavar learned", "llenar learned", "llevar learned"]);
+	check("a word only in another group stays where it was", js(`__w("llegar").state`), "learning");
+	js(`moveWord(__w("leer"), "archive");`);
+	check("archiving by hand puts a word in the archive", js(`[wordState(__w("leer")), "review" in __w("leer")]`), ["archived", false]);
 
 	js(`globalThis.__file = JSON.parse(snapshot());`);
 	js(`removeWord("w-llegar"); relink();`);
@@ -264,6 +273,9 @@ function section(name) { console.log("\n" + name); }
 
 	js(`__use({ words: [{ id: "a", es: "mapa", key: "mapa", pos: "noun" }], sentences: [], links: [] })`);
 	check("an older file loads with no groups", js(`db.groups`), []);
+	check("a setting nobody changed uses its default", js(`[setting("speechLang"), setting("sessionSize")]`), ["es-ES", 80]);
+	js(`db.settings.speechLang = "es-MX"; __use(JSON.parse(snapshot()));`);
+	check("a changed setting survives a save and reload", js(`setting("speechLang")`), "es-MX");
 
 	section("first load of an older file");
 	js(`__use({ words: [

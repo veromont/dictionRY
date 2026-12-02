@@ -13,6 +13,7 @@ let conjEdit = null;
 let sentenceEditId = null;
 let linkingId = null;
 let groupNoteId = null;
+let groupChoices = [];
 let groupAddId = null;
 let confusedWithId = null;
 let moreTenses = new Set();
@@ -36,7 +37,7 @@ let saveAgain = false;
 
 const el = {};
 for (const id of ["count", "studyNow", "tabs", "tools", "addForm", "addInput", "searchBox", "search", "sentenceForm",
-	"sentenceInput", "sentenceSource", "groupForm", "groupInputs", "groupNote", "notice", "content", "wordList", "footer", "state"]) {
+	"sentenceInput", "sentenceSource", "groupForm", "groupChips", "groupWord", "groupNote", "notice", "content", "wordList", "footer", "state"]) {
 	el[id] = document.getElementById(id);
 }
 
@@ -47,8 +48,15 @@ function setState(kind, text) {
 
 function notify(msg, actions) {
 	el.notice.textContent = msg || "";
-	if (msg && actions && actions.length) el.notice.append(h("div", null, actions.map(item => btn(item.label, item.onClick, "btn choice-btn"))));
 	el.notice.classList.toggle("on", Boolean(msg));
+	if (!msg) return;
+	if (actions && actions.length) el.notice.append(h("div", null, actions.map(item => btn(item.label, item.onClick, "btn choice-btn"))));
+	el.notice.append(btn("×", () => notify(""), "notice-close", { "aria-label": "Close" }));
+}
+
+// Actions never take you to another tab on their own; the notice offers this instead.
+function showAction(word) {
+	return { label: "Show it", onClick: () => showWord(word) };
 }
 
 function scheduleSave() {
@@ -186,12 +194,21 @@ function toggleMoreTenses(word) {
 function moveTo(word, state) {
 	moveWord(word, state);
 	changed();
-	notify('"' + word.es + '" moved to ' + state + ".", [{ label: "Show it", onClick: () => showWord(word) }]);
+	// Opening an archived word brings it back to new, so "Show it" would undo the move.
+	if (state === "archive") notify('"' + word.es + '" moved to the archive.');
+	else notify('"' + word.es + '" moved to ' + state + ".", [showAction(word)]);
+}
+
+function markGroupLearned(group) {
+	moveGroupToLearned(group);
+	changed();
+	notify("Moved to learned: " + groupWords(group).map(word => word.es).join(", ") + ".");
 }
 
 function restoreWord(word) {
-	showWord(word);
-	notify('"' + word.es + '" is back in new.');
+	moveWord(word, "new");
+	changed();
+	notify('"' + word.es + '" is back in new.', [showAction(word)]);
 }
 
 function deleteWord(word) {
@@ -253,11 +270,7 @@ function addSentenceFor(word, rawText, source) {
 	focusSentenceFor = "add-" + word.id;
 	const started = changed();
 	if (started.includes(word)) {
-		// Its first sentence moved it out of the tab you were in; follow it.
-		showWord(word);
-		focusSentenceFor = "add-" + word.id;
-		render();
-		notify('"' + word.es + '" has its first sentence — it\'s now in learning.');
+		notify('"' + word.es + '" has its first sentence — it\'s now in learning.', [showAction(word)]);
 	} else if (started.length) {
 		notify("Started learning: " + started.map(other => other.es).join(", ") + ".");
 	}
@@ -412,20 +425,18 @@ function landedNote(word) {
 }
 
 function openExisting(existing, raw) {
-	const wasArchived = wordState(existing) === "archived";
-	showWord(existing);
+	const where = { new: "New", learning: "Learning", learned: "Learned", archived: "the archive" }[wordState(existing)];
 	notify((normKey(raw) === existing.key
-		? '"' + existing.es + '" is already saved — opened it below instead of adding a duplicate.'
-		: '"' + raw + '" is "' + existing.es + '", which is already saved — opened it below.')
-		+ (wasArchived ? " It was archived; it's back in new." : ""));
+		? '"' + existing.es + '" is already saved'
+		: '"' + raw + '" is "' + existing.es + '", which is already saved')
+		+ ", in " + where + ".", [showAction(existing)]);
 }
 
 function addPlainWord(raw) {
 	const word = newWord(raw);
 	db.words.unshift(word);
 	changed();
-	showWord(word);
-	notify('Saved "' + raw + '".' + landedNote(word));
+	notify('Saved "' + raw + '".' + landedNote(word), [showAction(word)]);
 	translateInto(word, false);
 }
 
@@ -445,15 +456,14 @@ function addFromCandidate(candidate, raw) {
 	else if (candidate.via === "form" && normKey(candidate.form || raw) !== normKey(es)) message = 'Saved "' + es + '" — "' + raw + '" is its ' + describeForm(candidate.formTags) + " form.";
 	else if (es.toLowerCase() !== raw.toLowerCase()) message = 'Saved "' + es + '".';
 	changed();
-	showWord(word);
-	notify((message || 'Saved "' + es + '".') + landedNote(word), message ? [{
+	notify((message || 'Saved "' + es + '".') + landedNote(word), [showAction(word)].concat(message ? [{
 		label: "Keep " + raw,
 		onClick: () => {
 			removeWord(word.id);
 			notify("");
 			addPlainWord(raw);
 		}
-	}] : []);
+	}] : []));
 	if (!word.dict.senses.length) translateInto(word, false);
 }
 
@@ -539,8 +549,7 @@ function groupFromChoices(choices, note) {
 	const known = choices.map(savedWordFor);
 	const same = known.every(Boolean) && findGroupWith([...new Set(known)]);
 	if (same) {
-		showGroup(same);
-		notify("You already have that group — it's highlighted below.");
+		notify("You already have that group.", [{ label: "Show it", onClick: () => showGroup(same) }]);
 		return null;
 	}
 	const words = [...new Set(choices.map(saveChoice))];
@@ -552,19 +561,37 @@ function groupFromChoices(choices, note) {
 	return group;
 }
 
-function addGroupInput() {
-	const count = el.groupInputs.querySelectorAll("input").length;
-	if (count) el.groupInputs.append(h("span", { class: "vs" }, "vs"));
-	const input = h("input", { list: "wordList", "aria-label": "Word " + (count + 1), placeholder: ["llegar", "llevar"][count] || "another word" });
-	input.spellcheck = false;
-	el.groupInputs.append(input);
-	return input;
+function renderGroupChips() {
+	el.groupChips.textContent = "";
+	groupChoices.forEach((choice, i) => el.groupChips.append(
+		i ? h("span", { class: "vs" }, "vs") : "",
+		h("span", { class: "word-chip group-chip" }, h("span", null, choice.es), btn("×", () => removeGroupChoice(i), null, { "aria-label": "Remove " + choice.es }))));
+	el.groupWord.placeholder = ["llegar", "llevar"][groupChoices.length] || "another word";
+}
+
+function removeGroupChoice(index) {
+	groupChoices.splice(index, 1);
+	renderGroupChips();
+	el.groupWord.focus();
+}
+
+// Settles the typed word the same way the Add box does, so a typo is caught here. Nothing is saved
+// until the group is created.
+async function addGroupWord() {
+	const raw = el.groupWord.value.trim();
+	if (!raw) return;
+	el.groupWord.value = "";
+	const choice = await findOrChoose(raw);
+	if (groupChoices.some(other => normKey(other.es) === normKey(choice.es))) notify('"' + choice.es + '" is already in the list.');
+	else groupChoices.push(choice);
+	renderGroupChips();
+	el.groupWord.focus();
 }
 
 function resetGroupForm() {
-	el.groupInputs.textContent = "";
-	addGroupInput();
-	addGroupInput();
+	groupChoices = [];
+	renderGroupChips();
+	el.groupWord.value = "";
 	el.groupNote.value = "";
 }
 
@@ -645,9 +672,8 @@ async function addConfusedWith(word, raw) {
 	const group = groupFromChoices([{ es: word.es, word: word }, await findOrChoose(text)], "");
 	if (!group) return;
 	confusedWithId = null;
-	// Joining moved a new word out of the tab it was open in; follow it.
-	if (wasNew) showWord(word);
-	else render();
+	render();
+	if (wasNew) notify('Group saved. "' + word.es + '" is now learning.', [showAction(word)]);
 }
 
 // --- checking existing words against the dictionary ---------------------------------------
@@ -717,6 +743,31 @@ function skipReview(item, word) {
 	finishReviewItem(item);
 }
 
+// --- pronunciation -----------------------------------------------------------------
+
+// The browser's own voices: the accent from settings, or any Spanish voice if that one is missing.
+// Chrome's Spanish voices are online ones, so speaking needs internet.
+function spanishVoice() {
+	if (!("speechSynthesis" in window)) return null;
+	const lang = setting("speechLang");
+	const voices = speechSynthesis.getVoices();
+	const langOf = voice => voice.lang.replace("_", "-");
+	return voices.find(voice => langOf(voice) === lang) || voices.find(voice => langOf(voice).startsWith(lang.split("-")[0] + "-")) || null;
+}
+
+function speak(text) {
+	const voice = spanishVoice();
+	if (!voice) return;
+	speechSynthesis.cancel();
+	const utterance = new SpeechSynthesisUtterance(text);
+	utterance.voice = voice;
+	utterance.lang = voice.lang;
+	speechSynthesis.speak(utterance);
+}
+
+// Chrome lists its voices a moment after the page loads; redraw so the speaker buttons appear.
+if ("speechSynthesis" in window) speechSynthesis.addEventListener("voiceschanged", () => { if (loaded) render(); });
+
 // --- flashcards ------------------------------------------------------------------
 
 // One session for everything due, learning and learned together. With nothing due it is practice
@@ -724,14 +775,16 @@ function skipReview(item, word) {
 function startStudy() {
 	const due = dueWords("learning").concat(dueWords("learned"));
 	const pool = due.length ? due : wordsIn("learning").length ? wordsIn("learning") : wordsIn("learned");
-	const queue = shuffled(pool).filter(word => cardFor(word)).map(word => word.id);
+	// The most overdue words first, so a session cut at sessionSize never leaves the oldest behind.
+	const picked = pool.filter(word => cardFor(word)).sort((a, b) => dueOf(a) - dueOf(b)).slice(0, setting("sessionSize"));
+	const queue = shuffled(picked).map(word => word.id);
 	if (!queue.length) {
 		notify("None of these words can make a card yet: each needs a meaning or a sentence.");
 		return;
 	}
 	study = {
-		back: view === "study" ? "learning" : view, practice: !due.length, queue: queue, position: 0, flipped: false, card: null, picked: null,
-		retries: new Map(), knew: 0, missed: new Set(), learned: [], lapsed: []
+		back: view === "study" ? "learning" : view, practice: !due.length, queue: queue, position: 0, flipped: false, card: null, picked: null, typed: "", draft: "",
+		knew: 0, missed: new Set(), learned: [], lapsed: [], archived: []
 	};
 	study.card = cardFor(db.words.find(word => word.id === queue[0]));
 	view = "study";
@@ -761,8 +814,18 @@ function pick(word) {
 	render();
 }
 
-// A missed card comes back at the end of the session, at most twice. Group mates reset by a missed
-// "which" card don't join this session; they are due now, so the next one picks them up.
+// A written answer counts like a pick: the word itself is right, a word from one of its groups is
+// a mix-up, anything else just wrong.
+function checkWritten(typed) {
+	if (!study || !study.card || study.flipped) return;
+	study.typed = typed.trim();
+	study.picked = wordWritten(study.card.word, typed);
+	study.flipped = true;
+	render();
+}
+
+// Each word comes up once per session. A missed one is due again straight away, so the next
+// session brings it back.
 function answer(knew) {
 	if (!study || !study.card || !study.flipped) return;
 	const card = study.card;
@@ -771,20 +834,31 @@ function answer(knew) {
 	if (knew) study.knew++; else study.missed.add(word.id);
 	if (result === "learned") study.learned.push(word.es);
 	if (result === "lapsed") study.lapsed.push(word.es);
-	if (!knew && card.type === "which") {
-		for (const reset of resetGroup(card.group, word)) {
-			study.missed.add(reset.word.id);
-			if (reset.lapsed) study.lapsed.push(reset.word.es);
-		}
+	// Picking or writing the wrong word of a group mixes up those two, so that one starts over as
+	// well. A word moved back to new has no progress to lose.
+	if (!knew && study.picked && study.picked.review) {
+		study.missed.add(study.picked.id);
+		if (resetReview(study.picked)) study.lapsed.push(study.picked.es);
 	}
-	if (!knew && (study.retries.get(word.id) || 0) < 2) {
-		study.retries.set(word.id, (study.retries.get(word.id) || 0) + 1);
-		study.queue.push(word.id);
-	}
+	nextCard();
+}
+
+// Mark learned or archive straight from a flashcard. The card is skipped, not graded.
+function moveFromCard(state) {
+	if (!study || !study.card) return;
+	const word = study.card.word;
+	moveWord(word, state);
+	(state === "learned" ? study.learned : study.archived).push(word.es);
+	nextCard();
+}
+
+function nextCard() {
 	scheduleSave();
 	study.position++;
 	study.flipped = false;
 	study.picked = null;
+	study.typed = "";
+	study.draft = "";
 	const next = study.queue[study.position];
 	study.card = next ? cardFor(db.words.find(other => other.id === next)) : null;
 	render();
@@ -818,7 +892,7 @@ function setView(next) {
 	// Only with a mouse: on a phone, focusing would pop the keyboard up on every tab change.
 	if (!matchMedia("(pointer: fine)").matches) return;
 	if (view === "sentences") el.sentenceInput.focus();
-	else if (view === "confusing") el.groupInputs.querySelector("input").focus();
+	else if (view === "confusing") el.groupWord.focus();
 	else if (view !== "review") el.addInput.focus();
 }
 
@@ -861,23 +935,25 @@ el.addForm.addEventListener("submit", async e => {
 });
 
 resetGroupForm();
-document.getElementById("addGroupInput").addEventListener("click", () => addGroupInput().focus());
+
+// Enter with a word adds it to the list; Enter on an empty box creates the group.
+el.groupWord.addEventListener("keydown", e => {
+	if (e.key !== "Enter" || !el.groupWord.value.trim()) return;
+	e.preventDefault();
+	addGroupWord();
+});
 
 el.groupForm.addEventListener("submit", async e => {
 	e.preventDefault();
-	const raws = [...el.groupInputs.querySelectorAll("input")].map(input => input.value.trim()).filter(Boolean);
-	if (raws.length < 2) {
+	await addGroupWord();
+	if (groupChoices.length < 2) {
 		notify("A group needs at least two different words.");
 		return;
 	}
-	const note = el.groupNote.value;
-	const choices = [];
-	for (const raw of raws) choices.push(await findOrChoose(raw));
-	const group = groupFromChoices(choices, note);
+	const group = groupFromChoices(groupChoices, el.groupNote.value);
 	if (!group) return;
 	resetGroupForm();
-	showGroup(group);
-	el.groupInputs.querySelector("input").focus();
+	el.groupWord.focus();
 });
 
 el.sentenceForm.addEventListener("submit", e => {
@@ -887,11 +963,15 @@ el.sentenceForm.addEventListener("submit", e => {
 
 	const existing = findSentenceByText(text);
 	if (existing) {
-		notify("You already have that sentence — it's highlighted below.");
-		filter = "";
-		el.search.value = "";
-		flashId = existing.id;
-		render();
+		notify("You already have that sentence.", [{
+			label: "Show it",
+			onClick: () => {
+				filter = "";
+				el.search.value = "";
+				flashId = existing.id;
+				render();
+			}
+		}]);
 		return;
 	}
 
@@ -937,12 +1017,16 @@ document.addEventListener("click", () => {
 });
 
 document.addEventListener("keydown", e => {
+	// Esc ends a session even from the answer box of a written card.
+	if (view === "study" && study && e.key === "Escape") {
+		endStudy();
+		return;
+	}
 	const tag = document.activeElement.tagName;
 	if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
 	if (view === "study" && study) {
-		if (e.key === "Escape") endStudy();
-		else if (study.card && study.card.type === "which") {
-			const choice = study.card.choices[Number(e.key) - 1];
+		if (study.card && (study.card.type === "which" || study.card.type === "write")) {
+			const choice = study.card.type === "which" && study.card.choices[Number(e.key) - 1];
 			if (e.key === " ") e.preventDefault();
 			if (!study.flipped && choice) pick(choice);
 			else if (study.flipped && (e.key === " " || e.key === "Enter")) answer(study.picked === study.card.word);

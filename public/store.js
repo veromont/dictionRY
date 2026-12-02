@@ -6,10 +6,18 @@
 // after every change, so they can never go stale.
 
 function emptyDb() {
-	return { version: 2, words: [], sentences: [], links: [], activeDays: [], groups: [] };
+	return { version: 2, words: [], sentences: [], links: [], activeDays: [], groups: [], settings: {} };
 }
 
 let db = emptyDb();
+
+// Saved in the file under `settings`; anything not set there uses these. The page has no screen
+// for them yet, so for now they are changed by editing vocab.json.
+const SETTING_DEFAULTS = { speechLang: "es-ES", sessionSize: 80 };
+
+function setting(name) {
+	return name in db.settings ? db.settings[name] : SETTING_DEFAULTS[name];
+}
 
 // The current link view. Rebuilt by relink(); read through the helpers below.
 let linkState = { index: null, auto: new Map(), bySentence: new Map(), byWord: new Map() };
@@ -277,6 +285,10 @@ function groupWords(group) {
 	return db.words.filter(word => (word.groupIds || []).includes(group.id)).sort((a, b) => a.es.localeCompare(b.es, "es"));
 }
 
+function inGroup(word) {
+	return Boolean(word.groupIds && word.groupIds.length);
+}
+
 function groupsOf(word) {
 	const ids = word.groupIds || [];
 	return db.groups.filter(group => ids.includes(group.id));
@@ -302,6 +314,11 @@ function createGroup(words, note) {
 	db.groups.unshift(group);
 	for (const word of words) addToGroup(group, word);
 	return group;
+}
+
+function moveGroupToLearned(group) {
+	for (const word of groupWords(group)) if (word.state !== "learned") moveWord(word, "learned");
+	group.updatedAt = Date.now();
 }
 
 function removeFromGroup(group, word) {
@@ -341,7 +358,7 @@ const ARCHIVE_AFTER = 7;
 const LADDER = [1, 3, 7, 21, 60, 150];
 // Correct answers on different active days that move a word from learning to learned.
 const LEARNED_AFTER = 3;
-const CARD_TYPES = ["meaning", "spanish", "cloze", "which"];
+const CARD_TYPES = ["meaning", "spanish", "cloze", "which", "write"];
 
 function dateKey(time) {
 	return new Date(time).toLocaleDateString("sv");
@@ -385,11 +402,14 @@ function startLearning(word) {
 	delete word.touched;
 }
 
+// state is "new", "learning", "learned" or "archive".
 function moveWord(word, state) {
 	if (state === "learning") return startLearning(word);
-	if (state === "new") {
+	if (state === "new" || state === "archive") {
 		word.state = "new";
-		word.touched = today();
+		// The archive isn't stored: it is new words not opened for ARCHIVE_AFTER active days, so
+		// archiving by hand backdates that clock.
+		word.touched = state === "archive" ? today() - ARCHIVE_AFTER : today();
 		delete word.review;
 		return;
 	}
@@ -448,16 +468,9 @@ function resetReview(word) {
 	return lapsed;
 }
 
-// A miss on a "which" card means the words of that group can't be told apart yet, so `word`'s
-// group mates lose their progress too. Words moved back to new have none to lose.
-function resetGroup(group, word) {
-	return groupWords(group)
-		.filter(other => other !== word && other.review)
-		.map(other => ({ word: other, lapsed: resetReview(other) }));
-}
-
 // Only the first correct answer of an active day moves a word up: more practice the same day
-// changes nothing, and promotion needs LEARNED_AFTER separate days. A miss always counts.
+// changes nothing, and promotion needs LEARNED_AFTER separate days. A miss always counts. A word in
+// a group is never promoted here: it moves to learned only when its group is marked learned.
 // Returns "missed", "knew", "learned" or "lapsed" (a learned word dropping back to learning).
 function grade(word, knew) {
 	const review = word.review || (word.review = { step: 0, due: today(), streak: 0, lastCorrect: null, next: 0 });
@@ -468,7 +481,7 @@ function grade(word, knew) {
 	review.streak++;
 	review.due = today() + LADDER[Math.min(review.step, LADDER.length - 1)];
 	review.step++;
-	if (word.state === "learning" && review.streak >= LEARNED_AFTER) {
+	if (word.state === "learning" && review.streak >= LEARNED_AFTER && !inGroup(word)) {
 		word.state = "learned";
 		return "learned";
 	}
@@ -523,6 +536,14 @@ function cardFor(word) {
 	};
 }
 
+// What an answer typed on a "Write it in Spanish" card names: the word itself, a word it shares a
+// group with (the two are mixed up), or null for anything else.
+function wordWritten(word, typed) {
+	const key = spellingKey(typed);
+	if (!key) return null;
+	return [word].concat(groupsOf(word).flatMap(groupWords)).find(other => spellingKey(other.es) === key) || null;
+}
+
 // --- loading and saving ------------------------------------------------------------
 
 // The v1 file was one array of words, each carrying copies of its sentences. Every old
@@ -566,7 +587,7 @@ function fromV1(list) {
 
 	for (const word of words) normalizeWord(word);
 
-	const converted = { version: 2, words: words, sentences: sentences, links: [], groups: [] };
+	const converted = { version: 2, words: words, sentences: sentences, links: [], groups: [], settings: {} };
 	const index = buildIndex(words);
 	const byId = new Map(sentences.map(sentence => [sentence.id, sentence]));
 	const seen = new Set();
@@ -601,7 +622,7 @@ function loadAny(parsed) {
 	if (parsed && Array.isArray(parsed.words) && Array.isArray(parsed.sentences) && Array.isArray(parsed.links)) {
 		return {
 			converted: false,
-			db: withActiveDays({ version: 2, words: parsed.words, sentences: parsed.sentences, links: parsed.links, activeDays: parsed.activeDays, groups: parsed.groups || [] }),
+			db: withActiveDays({ version: 2, words: parsed.words, sentences: parsed.sentences, links: parsed.links, activeDays: parsed.activeDays, groups: parsed.groups || [], settings: parsed.settings || {} }),
 			renamed: [],
 			merged: []
 		};
@@ -610,7 +631,7 @@ function loadAny(parsed) {
 }
 
 function snapshot() {
-	return JSON.stringify({ version: 2, words: db.words, sentences: db.sentences, links: db.links, activeDays: db.activeDays, groups: db.groups }, null, 2);
+	return JSON.stringify({ version: 2, words: db.words, sentences: db.sentences, links: db.links, activeDays: db.activeDays, groups: db.groups, settings: db.settings }, null, 2);
 }
 
 // Folds another database into the current one: same word (by spelling) or same sentence (by
