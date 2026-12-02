@@ -2,6 +2,3817 @@
   "version": 2,
   "words": [
     {
+      "id": "465a7be3-67b2-497b-924e-577833ec3ac4",
+      "es": "quince",
+      "key": "quince",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "number",
+      "notes": "",
+      "state": "learned",
+      "createdAt": 1795900948927,
+      "updatedAt": 1795900948927,
+      "dict": {
+        "headword": "quince",
+        "pos": "num",
+        "senses": [
+          "fifteen"
+        ]
+      },
+      "groupIds": [
+        "289ff5f9-d485-42d0-a9b6-d5e0bb080fe1"
+      ],
+      "review": {
+        "step": 4,
+        "due": 40,
+        "streak": 3,
+        "lastCorrect": 19,
+        "next": 0
+      }
+    },
+    {
+      "id": "2a432f5c-b8e2-4bb0-8a5e-e420d52dd2d7",
+      "es": "catorce",
+      "key": "catorce",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "number",
+      "notes": "",
+      "state": "learned",
+      "createdAt": 1795900937254,
+      "updatedAt": 1795900937254,
+      "dict": {
+        "headword": "catorce",
+        "pos": "num",
+        "senses": [
+          "fourteen"
+        ]
+      },
+      "groupIds": [
+        "289ff5f9-d485-42d0-a9b6-d5e0bb080fe1"
+      ],
+      "review": {
+        "step": 4,
+        "due": 40,
+        "streak": 3,
+        "lastCorrect": 19,
+        "next": 0
+      }
+    },
+    {
+      "id": "4c199667-d873-44b2-8a67-cf1c258ce92a",
+      "es": "trece",
+      "key": "trece",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "noun",
+      "notes": "",
+      "state": "learned",
+      "createdAt": 1795900910580,
+      "updatedAt": 1795900910580,
+      "dict": {
+        "headword": "trece",
+        "pos": "noun",
+        "senses": [
+          "thirteen",
+          "a member of the Council of Thirteen of the Order of Santiago",
+          "(number) thirteen"
+        ]
+      },
+      "gender": "m",
+      "forms": [
+        "treces"
+      ],
+      "groupIds": [
+        "289ff5f9-d485-42d0-a9b6-d5e0bb080fe1"
+      ],
+      "review": {
+        "step": 4,
+        "due": 40,
+        "streak": 3,
+        "lastCorrect": 19,
+        "next": 0
+      }
+    },
+    {
+      "id": "49b90676-7be6-45a1-9db5-268c09a72994",
+      "es": "doce",
+      "key": "doce",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "number",
+      "notes": "",
+      "state": "learned",
+      "createdAt": 1795900907014,
+      "updatedAt": 1795900907014,
+      "dict": {
+        "headword": "doce",
+        "pos": "num",
+        "senses": [
+          "twelve"
+        ]
+      },
+      "groupIds": [
+        "289ff5f9-d485-42d0-a9b6-d5e0bb080fe1"
+      ],
+      "review": {
+        "step": 4,
+        "due": 40,
+        "streak": 3,
+        "lastCorrect": 19,
+        "next": 0
+      }
+    },
+    {
+      "id": "bae095aa-720b-4aad-a82c-7b1cf483163e",
+      "es": "once",
+      "key": "once",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "number",
+      "notes": "",
+      "state": "learned",
+      "createdAt": 1795900901754,
+      "updatedAt": 1795900901754,
+      "dict": {
+        "headword": "once",
+        "pos": "num",
+        "senses": [
+          "eleven",
+          "(noun) elevenses, snack (bread with tea or coffee)"
+        ]
+      },
+      "groupIds": [
+        "289ff5f9-d485-42d0-a9b6-d5e0bb080fe1"
+      ],
+      "review": {
+        "step": 4,
+        "due": 40,
+        "streak": 3,
+        "lastCorrect": 19,
+        "next": 0
+      }
+    },
+    {
+      "id": "81b6e9f0-47c7-40b0-9747-c909a340cfd4",
+      "es": "diez",
+      "key": "diez",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "number",
+      "notes": "",
+      "state": "learned",
+      "createdAt": 1795900712483,
+      "updatedAt": 1795900712483,
+      "dict": {
+        "headword": "diez",
+        "pos": "num",
+        "senses": [
+          "ten",
+          "(noun) A (highest grade in testing)"
+        ]
+      },
+      "forms": [
+        "dieces"
+      ],
+      "groupIds": [
+        "289ff5f9-d485-42d0-a9b6-d5e0bb080fe1"
+      ],
+      "review": {
+        "step": 4,
+        "due": 40,
+        "streak": 3,
+        "lastCorrect": 19,
+        "next": 0
+      }
+    },
+    {
+      "id": "765307d0-e213-4fd8-9988-97401e6a1514",
+      "es": "nueve",
+      "key": "nueve",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "number",
+      "notes": "",
+      "state": "learned",
+      "createdAt": 1795900712483,
+      "updatedAt": 1795900712483,
+      "dict": {
+        "headword": "nueve",
+        "pos": "num",
+        "senses": [
+          "nine",
+          "(noun) the digit or figure 9"
+        ]
+      },
+      "forms": [
+        "nueves"
+      ],
+      "groupIds": [
+        "289ff5f9-d485-42d0-a9b6-d5e0bb080fe1"
+      ],
+      "review": {
+        "step": 4,
+        "due": 40,
+        "streak": 3,
+        "lastCorrect": 19,
+        "next": 0
+      }
+    },
+    {
+      "id": "93ebff29-3b6d-4f9d-ae90-79ab243475f5",
+      "es": "ocho",
+      "key": "ocho",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "noun",
+      "notes": "",
+      "state": "learned",
+      "createdAt": 1795900712483,
+      "updatedAt": 1795900712483,
+      "dict": {
+        "headword": "ocho",
+        "pos": "noun",
+        "senses": [
+          "eight",
+          "figure of eight (knot)",
+          "butthole; anus",
+          "(number) eight (8)"
+        ]
+      },
+      "gender": "m",
+      "forms": [
+        "ochos"
+      ],
+      "groupIds": [
+        "289ff5f9-d485-42d0-a9b6-d5e0bb080fe1"
+      ],
+      "review": {
+        "step": 4,
+        "due": 40,
+        "streak": 3,
+        "lastCorrect": 19,
+        "next": 0
+      }
+    },
+    {
+      "id": "1be62e97-3294-48cc-bd0a-723662e42c68",
+      "es": "seis",
+      "key": "seis",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "number",
+      "notes": "",
+      "state": "learned",
+      "createdAt": 1795900712483,
+      "updatedAt": 1795900712483,
+      "dict": {
+        "headword": "seis",
+        "pos": "num",
+        "senses": [
+          "six"
+        ]
+      },
+      "groupIds": [
+        "289ff5f9-d485-42d0-a9b6-d5e0bb080fe1"
+      ],
+      "review": {
+        "step": 4,
+        "due": 40,
+        "streak": 3,
+        "lastCorrect": 19,
+        "next": 0
+      }
+    },
+    {
+      "id": "4683b232-7e87-45e5-a3df-b8d531cae7c8",
+      "es": "cinco",
+      "key": "cinco",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "number",
+      "notes": "",
+      "state": "learned",
+      "createdAt": 1795900712483,
+      "updatedAt": 1795900712483,
+      "dict": {
+        "headword": "cinco",
+        "pos": "num",
+        "senses": [
+          "five",
+          "(noun) a five"
+        ]
+      },
+      "forms": [
+        "cincos"
+      ],
+      "groupIds": [
+        "289ff5f9-d485-42d0-a9b6-d5e0bb080fe1"
+      ],
+      "review": {
+        "step": 4,
+        "due": 40,
+        "streak": 3,
+        "lastCorrect": 19,
+        "next": 0
+      }
+    },
+    {
+      "id": "5b4b26f7-9a67-4d0e-8872-ef82eb7a8399",
+      "es": "cuatro",
+      "key": "cuatro",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "number",
+      "notes": "",
+      "state": "learned",
+      "createdAt": 1795900712483,
+      "updatedAt": 1795900712483,
+      "dict": {
+        "headword": "cuatro",
+        "pos": "num",
+        "senses": [
+          "four"
+        ]
+      },
+      "groupIds": [
+        "289ff5f9-d485-42d0-a9b6-d5e0bb080fe1"
+      ],
+      "review": {
+        "step": 4,
+        "due": 40,
+        "streak": 3,
+        "lastCorrect": 19,
+        "next": 0
+      }
+    },
+    {
+      "id": "8b3b1f20-1016-4de7-8e0f-7a3cb331f7ea",
+      "es": "tres",
+      "key": "tres",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "number",
+      "notes": "",
+      "state": "learned",
+      "createdAt": 1795900712483,
+      "updatedAt": 1795900712483,
+      "dict": {
+        "headword": "tres",
+        "pos": "num",
+        "senses": [
+          "three"
+        ]
+      },
+      "groupIds": [
+        "289ff5f9-d485-42d0-a9b6-d5e0bb080fe1"
+      ],
+      "review": {
+        "step": 4,
+        "due": 40,
+        "streak": 3,
+        "lastCorrect": 19,
+        "next": 0
+      }
+    },
+    {
+      "id": "aa83916c-d52d-455c-aafe-63c54bbcc0d5",
+      "es": "dos",
+      "key": "dos",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "number",
+      "notes": "",
+      "state": "learned",
+      "createdAt": 1795900712483,
+      "updatedAt": 1795900712483,
+      "dict": {
+        "headword": "dos",
+        "pos": "num",
+        "senses": [
+          "two",
+          "(noun) dung, excrement"
+        ]
+      },
+      "forms": [
+        "doses"
+      ],
+      "groupIds": [
+        "289ff5f9-d485-42d0-a9b6-d5e0bb080fe1"
+      ],
+      "review": {
+        "step": 4,
+        "due": 40,
+        "streak": 3,
+        "lastCorrect": 19,
+        "next": 0
+      }
+    },
+    {
+      "id": "35e1d2de-ab25-4a71-b505-4dfce25040f0",
+      "es": "uno",
+      "key": "uno",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "determiner",
+      "notes": "",
+      "state": "learned",
+      "createdAt": 1795900712483,
+      "updatedAt": 1795900712483,
+      "dict": {
+        "headword": "uno",
+        "pos": "det",
+        "senses": [
+          "one",
+          "(pronoun) one",
+          "(number) one"
+        ]
+      },
+      "forms": [
+        "unos",
+        "una",
+        "unas",
+        "before a noun un"
+      ],
+      "groupIds": [
+        "289ff5f9-d485-42d0-a9b6-d5e0bb080fe1"
+      ],
+      "review": {
+        "step": 4,
+        "due": 40,
+        "streak": 3,
+        "lastCorrect": 19,
+        "next": 0
+      }
+    },
+    {
+      "id": "4ed6accb-a1b7-4963-af2c-503b9af7a9b6",
+      "es": "devolver",
+      "key": "devolver",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "verb",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1795900624244,
+      "updatedAt": 1795900624244,
+      "dict": {
+        "headword": "devolver",
+        "pos": "verb",
+        "senses": [
+          "to return, refund, restore, give back, hand back, bring back, send back etc.",
+          "to pay back, repay (to pay an amount of money owed to another)",
+          "to devolve",
+          "to throw up, to vomit"
+        ]
+      },
+      "conj": {
+        "present": {
+          "source": "dictionary",
+          "forms": [
+            "devuelvo",
+            "devuelves",
+            "devuelve",
+            "devolvemos",
+            "devolvéis",
+            "devuelven"
+          ]
+        },
+        "preterite": {
+          "source": "dictionary",
+          "forms": [
+            "devolví",
+            "devolviste",
+            "devolvió",
+            "devolvimos",
+            "devolvisteis",
+            "devolvieron"
+          ]
+        },
+        "imperfect": {
+          "source": "dictionary",
+          "forms": [
+            "devolvía",
+            "devolvías",
+            "devolvía",
+            "devolvíamos",
+            "devolvíais",
+            "devolvían"
+          ]
+        },
+        "future": {
+          "source": "dictionary",
+          "forms": [
+            "devolveré",
+            "devolverás",
+            "devolverá",
+            "devolveremos",
+            "devolveréis",
+            "devolverán"
+          ]
+        },
+        "conditional": {
+          "source": "dictionary",
+          "forms": [
+            "devolvería",
+            "devolverías",
+            "devolvería",
+            "devolveríamos",
+            "devolveríais",
+            "devolverían"
+          ]
+        },
+        "subjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "devuelva",
+            "devuelvas",
+            "devuelva",
+            "devolvamos",
+            "devolváis",
+            "devuelvan"
+          ]
+        },
+        "imperfectSubjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "devolviera",
+            "devolvieras",
+            "devolviera",
+            "devolviéramos",
+            "devolvierais",
+            "devolvieran"
+          ]
+        },
+        "imperative": {
+          "source": "dictionary",
+          "forms": [
+            "",
+            "devuelve",
+            "devuelva",
+            "devolvamos",
+            "devolved",
+            "devuelvan"
+          ]
+        },
+        "gerund": "devolviendo",
+        "participle": "devuelto"
+      },
+      "review": {
+        "step": 2,
+        "due": 23,
+        "streak": 2,
+        "lastCorrect": 20,
+        "next": 2
+      }
+    },
+    {
+      "id": "b7763d37-90e8-43f0-a830-f240eac96ce2",
+      "es": "reto",
+      "key": "reto",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "noun",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1795353182828,
+      "updatedAt": 1795353182828,
+      "dict": {
+        "headword": "reto",
+        "pos": "noun",
+        "senses": [
+          "challenge (a difficult task)",
+          "dare",
+          "scolding; insult"
+        ]
+      },
+      "gender": "m",
+      "forms": [
+        "retos"
+      ],
+      "review": {
+        "step": 0,
+        "due": 20,
+        "streak": 0,
+        "lastCorrect": null,
+        "next": 2
+      }
+    },
+    {
+      "id": "b20aba6c-4389-4ba3-823f-45dbb252d2e4",
+      "es": "parado",
+      "key": "parado",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "adjective",
+      "notes": "",
+      "state": "new",
+      "touched": 18,
+      "createdAt": 1795353029103,
+      "updatedAt": 1795353029103,
+      "dict": {
+        "headword": "parado",
+        "pos": "adj",
+        "senses": [
+          "stopped, halted, immobile, idle",
+          "standing",
+          "unemployed; on the dole",
+          "confused, bewildered",
+          "in a (good or bad) state",
+          "erect (a penis, when using masculine nouns, preceded by the verb tener or traer)"
+        ]
+      },
+      "forms": [
+        "parada",
+        "parados",
+        "paradas"
+      ]
+    },
+    {
+      "id": "a1b86f3b-fe6b-4ab1-9ca1-8a8ffcdba2fd",
+      "es": "acuerdo",
+      "key": "acuerdo",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "noun",
+      "notes": "",
+      "state": "new",
+      "touched": 18,
+      "createdAt": 1795352882018,
+      "updatedAt": 1795352882018,
+      "dict": {
+        "headword": "acuerdo",
+        "pos": "noun",
+        "senses": [
+          "agreement",
+          "compromise"
+        ]
+      },
+      "gender": "m",
+      "forms": [
+        "acuerdos"
+      ]
+    },
+    {
+      "id": "90ef6c9f-2c79-4708-823a-5715d233392b",
+      "es": "suceder",
+      "key": "suceder",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "verb",
+      "notes": "",
+      "state": "new",
+      "touched": 18,
+      "createdAt": 1795352736057,
+      "updatedAt": 1795352736057,
+      "dict": {
+        "headword": "suceder",
+        "pos": "verb",
+        "senses": [
+          "to happen, to befall, to occur",
+          "to succeed to, to follow",
+          "to succeed, to triumph"
+        ]
+      },
+      "conj": {
+        "present": {
+          "source": "dictionary",
+          "forms": [
+            "sucedo",
+            "sucedes",
+            "sucede",
+            "sucedemos",
+            "sucedéis",
+            "suceden"
+          ]
+        },
+        "preterite": {
+          "source": "dictionary",
+          "forms": [
+            "sucedí",
+            "sucediste",
+            "sucedió",
+            "sucedimos",
+            "sucedisteis",
+            "sucedieron"
+          ]
+        },
+        "imperfect": {
+          "source": "dictionary",
+          "forms": [
+            "sucedía",
+            "sucedías",
+            "sucedía",
+            "sucedíamos",
+            "sucedíais",
+            "sucedían"
+          ]
+        },
+        "future": {
+          "source": "dictionary",
+          "forms": [
+            "sucederé",
+            "sucederás",
+            "sucederá",
+            "sucederemos",
+            "sucederéis",
+            "sucederán"
+          ]
+        },
+        "conditional": {
+          "source": "dictionary",
+          "forms": [
+            "sucedería",
+            "sucederías",
+            "sucedería",
+            "sucederíamos",
+            "sucederíais",
+            "sucederían"
+          ]
+        },
+        "subjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "suceda",
+            "sucedas",
+            "suceda",
+            "sucedamos",
+            "sucedáis",
+            "sucedan"
+          ]
+        },
+        "imperfectSubjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "sucediera",
+            "sucedieras",
+            "sucediera",
+            "sucediéramos",
+            "sucedierais",
+            "sucedieran"
+          ]
+        },
+        "imperative": {
+          "source": "dictionary",
+          "forms": [
+            "",
+            "sucede",
+            "suceda",
+            "sucedamos",
+            "suceded",
+            "sucedan"
+          ]
+        },
+        "gerund": "sucediendo",
+        "participle": "sucedido"
+      }
+    },
+    {
+      "id": "ba1a6656-6f8c-4529-b8df-2b84cfad17ce",
+      "es": "torpe",
+      "key": "torpe",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "adjective",
+      "notes": "",
+      "state": "new",
+      "touched": 18,
+      "createdAt": 1795352680491,
+      "updatedAt": 1795352680491,
+      "dict": {
+        "headword": "torpe",
+        "pos": "adj",
+        "senses": [
+          "clumsy, awkward",
+          "blundering, bungling",
+          "dishonest",
+          "ugly",
+          "(noun) clutz"
+        ]
+      },
+      "forms": [
+        "torpes"
+      ]
+    },
+    {
+      "id": "61457f3e-1fa4-4f06-8942-1ba7c8d0eab6",
+      "es": "pijamada",
+      "key": "pijamada",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "noun",
+      "notes": "",
+      "state": "new",
+      "touched": 18,
+      "createdAt": 1795352582228,
+      "updatedAt": 1795352582228,
+      "dict": {
+        "headword": "pijamada",
+        "pos": "noun",
+        "senses": [
+          "sleepover, slumber party"
+        ]
+      },
+      "gender": "f",
+      "forms": [
+        "pijamadas"
+      ]
+    },
+    {
+      "id": "71095807-fbd0-4019-8ab8-520db5b6b0f2",
+      "es": "invitado",
+      "key": "invitado",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "adjective",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1795352557629,
+      "updatedAt": 1795352557629,
+      "dict": {
+        "headword": "invitado",
+        "pos": "adj",
+        "senses": [
+          "invited",
+          "(noun) guest, houseguest; invitee"
+        ]
+      },
+      "forms": [
+        "invitada",
+        "invitados",
+        "invitadas"
+      ],
+      "review": {
+        "step": 0,
+        "due": 20,
+        "streak": 0,
+        "lastCorrect": null,
+        "next": 0
+      }
+    },
+    {
+      "id": "0e1334ea-8920-49a0-83b6-aa9ebaca0848",
+      "es": "adelante",
+      "key": "adelante",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "adverb",
+      "notes": "",
+      "state": "new",
+      "touched": 18,
+      "createdAt": 1795352522168,
+      "updatedAt": 1795352522168,
+      "dict": {
+        "headword": "adelante",
+        "pos": "adv",
+        "senses": [
+          "forward (toward the front)",
+          "forward (into the future)",
+          "(interjection) come in",
+          "(interjection) go ahead"
+        ]
+      }
+    },
+    {
+      "id": "c78111bd-7daa-4139-bc68-bfc95466b27d",
+      "es": "veces",
+      "key": "veces",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "preposition",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1795352367565,
+      "updatedAt": 1795352367565,
+      "dict": {
+        "headword": "veces",
+        "pos": "prep",
+        "senses": [
+          "by, times (multiplication)"
+        ]
+      },
+      "review": {
+        "step": 0,
+        "due": 20,
+        "streak": 0,
+        "lastCorrect": null,
+        "next": 2
+      }
+    },
+    {
+      "id": "1318527d-0e80-48e0-ba1f-c01a37230cf1",
+      "es": "sentido",
+      "key": "sentido",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "noun",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1795352305113,
+      "updatedAt": 1795352305113,
+      "dict": {
+        "headword": "sentido",
+        "pos": "noun",
+        "senses": [
+          "sense (faculties of perception)",
+          "sense, way (manner)",
+          "sense, meaning",
+          "sense, point, use",
+          "feeling",
+          "direction"
+        ]
+      },
+      "gender": "m",
+      "forms": [
+        "sentidos",
+        "sentida",
+        "sentidas"
+      ],
+      "review": {
+        "step": 1,
+        "due": 21,
+        "streak": 1,
+        "lastCorrect": 20,
+        "next": 1
+      }
+    },
+    {
+      "id": "037b698d-681d-4a75-826a-e2c1ee8bffa1",
+      "es": "distinguir",
+      "key": "distinguir",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "verb",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1795352245539,
+      "updatedAt": 1795352245539,
+      "dict": {
+        "headword": "distinguir",
+        "pos": "verb",
+        "senses": [
+          "to distinguish, discern",
+          "to differentiate, set apart",
+          "to make out, manage to see, hear etc.",
+          "to stand out, be distinguishable or differentiable, to distinguish oneself"
+        ]
+      },
+      "conj": {
+        "present": {
+          "source": "dictionary",
+          "forms": [
+            "distingo",
+            "distingues",
+            "distingue",
+            "distinguimos",
+            "distinguís",
+            "distinguen"
+          ]
+        },
+        "preterite": {
+          "source": "dictionary",
+          "forms": [
+            "distinguí",
+            "distinguiste",
+            "distinguió",
+            "distinguimos",
+            "distinguisteis",
+            "distinguieron"
+          ]
+        },
+        "imperfect": {
+          "source": "dictionary",
+          "forms": [
+            "distinguía",
+            "distinguías",
+            "distinguía",
+            "distinguíamos",
+            "distinguíais",
+            "distinguían"
+          ]
+        },
+        "future": {
+          "source": "dictionary",
+          "forms": [
+            "distinguiré",
+            "distinguirás",
+            "distinguirá",
+            "distinguiremos",
+            "distinguiréis",
+            "distinguirán"
+          ]
+        },
+        "conditional": {
+          "source": "dictionary",
+          "forms": [
+            "distinguiría",
+            "distinguirías",
+            "distinguiría",
+            "distinguiríamos",
+            "distinguiríais",
+            "distinguirían"
+          ]
+        },
+        "subjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "distinga",
+            "distingas",
+            "distinga",
+            "distingamos",
+            "distingáis",
+            "distingan"
+          ]
+        },
+        "imperfectSubjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "distinguiera",
+            "distinguieras",
+            "distinguiera",
+            "distinguiéramos",
+            "distinguierais",
+            "distinguieran"
+          ]
+        },
+        "imperative": {
+          "source": "dictionary",
+          "forms": [
+            "",
+            "distingue",
+            "distinga",
+            "distingamos",
+            "distinguid",
+            "distingan"
+          ]
+        },
+        "gerund": "distinguiendo",
+        "participle": "distinguido"
+      },
+      "review": {
+        "step": 0,
+        "due": 20,
+        "streak": 0,
+        "lastCorrect": null,
+        "next": 2
+      }
+    },
+    {
+      "id": "d5c0f941-7d62-4c1a-b58d-28e4412fff3a",
+      "es": "Lo que sirve",
+      "key": "lo que sirve",
+      "auto": "What works",
+      "autoState": "ok",
+      "gloss": "one that serves, something useful",
+      "pos": "phrase",
+      "notes": "Los que tomen, y los que sirven.",
+      "state": "learning",
+      "createdAt": 1795352169187,
+      "updatedAt": 1795352218945,
+      "review": {
+        "step": 1,
+        "due": 21,
+        "streak": 1,
+        "lastCorrect": 20,
+        "next": 1
+      }
+    },
+    {
+      "id": "938091fd-cff2-45b2-8f80-c6530f0b0d3b",
+      "es": "servir",
+      "key": "servir",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "verb",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1795352147897,
+      "updatedAt": 1795352147897,
+      "dict": {
+        "headword": "servir",
+        "pos": "verb",
+        "senses": [
+          "to serve (to be a servant or worker; to render service)",
+          "to serve (to be a servant for; to work for)",
+          "to be of use, to be good for",
+          "to serve (to usefully take the place of something else)",
+          "to serve (to be in military service)",
+          "to serve (to set down (food or drink) on the table to be eaten)"
+        ]
+      },
+      "conj": {
+        "present": {
+          "source": "dictionary",
+          "forms": [
+            "sirvo",
+            "sirves",
+            "sirve",
+            "servimos",
+            "servís",
+            "sirven"
+          ]
+        },
+        "preterite": {
+          "source": "dictionary",
+          "forms": [
+            "serví",
+            "serviste",
+            "sirvió",
+            "servimos",
+            "servisteis",
+            "sirvieron"
+          ]
+        },
+        "imperfect": {
+          "source": "dictionary",
+          "forms": [
+            "servía",
+            "servías",
+            "servía",
+            "servíamos",
+            "servíais",
+            "servían"
+          ]
+        },
+        "future": {
+          "source": "dictionary",
+          "forms": [
+            "serviré",
+            "servirás",
+            "servirá",
+            "serviremos",
+            "serviréis",
+            "servirán"
+          ]
+        },
+        "conditional": {
+          "source": "dictionary",
+          "forms": [
+            "serviría",
+            "servirías",
+            "serviría",
+            "serviríamos",
+            "serviríais",
+            "servirían"
+          ]
+        },
+        "subjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "sirva",
+            "sirvas",
+            "sirva",
+            "sirvamos",
+            "sirváis",
+            "sirvan"
+          ]
+        },
+        "imperfectSubjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "sirviera",
+            "sirvieras",
+            "sirviera",
+            "sirviéramos",
+            "sirvierais",
+            "sirvieran"
+          ]
+        },
+        "imperative": {
+          "source": "dictionary",
+          "forms": [
+            "",
+            "sirve",
+            "sirva",
+            "sirvamos",
+            "servid",
+            "sirvan"
+          ]
+        },
+        "gerund": "sirviendo",
+        "participle": "servido"
+      },
+      "review": {
+        "step": 1,
+        "due": 21,
+        "streak": 1,
+        "lastCorrect": 20,
+        "next": 1
+      }
+    },
+    {
+      "id": "b273ec46-bc83-4705-a2b4-d6ee51dd49ed",
+      "es": "allá",
+      "key": "alla",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "adverb",
+      "notes": "",
+      "state": "new",
+      "touched": 18,
+      "createdAt": 1795352048706,
+      "updatedAt": 1795352048706,
+      "dict": {
+        "headword": "allá",
+        "pos": "adv",
+        "senses": [
+          "there, over there, thither, yonder (in a direction away from the speaker and the listener)",
+          "then; back then (in time)",
+          "expressing rejection or lack of interest towards the speaker"
+        ]
+      }
+    },
+    {
+      "id": "7d15acca-bba9-4a59-ba9d-54b83c44f91f",
+      "es": "apresurar",
+      "key": "apresurar",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "verb",
+      "notes": "",
+      "state": "new",
+      "touched": 18,
+      "createdAt": 1795352031270,
+      "updatedAt": 1795352031270,
+      "dict": {
+        "headword": "apresurar",
+        "pos": "verb",
+        "senses": [
+          "to quicken",
+          "to rush, to hasten"
+        ]
+      },
+      "conj": {
+        "present": {
+          "source": "dictionary",
+          "forms": [
+            "apresuro",
+            "apresuras",
+            "apresura",
+            "apresuramos",
+            "apresuráis",
+            "apresuran"
+          ]
+        },
+        "preterite": {
+          "source": "dictionary",
+          "forms": [
+            "apresuré",
+            "apresuraste",
+            "apresuró",
+            "apresuramos",
+            "apresurasteis",
+            "apresuraron"
+          ]
+        },
+        "imperfect": {
+          "source": "dictionary",
+          "forms": [
+            "apresuraba",
+            "apresurabas",
+            "apresuraba",
+            "apresurábamos",
+            "apresurabais",
+            "apresuraban"
+          ]
+        },
+        "future": {
+          "source": "dictionary",
+          "forms": [
+            "apresuraré",
+            "apresurarás",
+            "apresurará",
+            "apresuraremos",
+            "apresuraréis",
+            "apresurarán"
+          ]
+        },
+        "conditional": {
+          "source": "dictionary",
+          "forms": [
+            "apresuraría",
+            "apresurarías",
+            "apresuraría",
+            "apresuraríamos",
+            "apresuraríais",
+            "apresurarían"
+          ]
+        },
+        "subjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "apresure",
+            "apresures",
+            "apresure",
+            "apresuremos",
+            "apresuréis",
+            "apresuren"
+          ]
+        },
+        "imperfectSubjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "apresurara",
+            "apresuraras",
+            "apresurara",
+            "apresuráramos",
+            "apresurarais",
+            "apresuraran"
+          ]
+        },
+        "imperative": {
+          "source": "dictionary",
+          "forms": [
+            "",
+            "apresura",
+            "apresure",
+            "apresuremos",
+            "apresurad",
+            "apresuren"
+          ]
+        },
+        "gerund": "apresurando",
+        "participle": "apresurado"
+      }
+    },
+    {
+      "id": "58671504-e830-4d26-b13d-be24acfdbd43",
+      "es": "melena",
+      "key": "melena",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "noun",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1795351993918,
+      "updatedAt": 1795351993918,
+      "dict": {
+        "headword": "melena",
+        "pos": "noun",
+        "senses": [
+          "mane (longer hair growth around head of male lions)",
+          "melena"
+        ]
+      },
+      "gender": "f",
+      "forms": [
+        "melenas"
+      ],
+      "review": {
+        "step": 2,
+        "due": 23,
+        "streak": 2,
+        "lastCorrect": 20,
+        "next": 2
+      }
+    },
+    {
+      "id": "c8a51944-79f2-46ab-9913-ecf595ef9048",
+      "es": "suelta",
+      "key": "suelta",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "noun",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1795351817673,
+      "updatedAt": 1795351817673,
+      "dict": {
+        "headword": "suelta",
+        "pos": "noun",
+        "senses": [
+          "release (act of releasing)",
+          "hopple, hobble, pastern, fetter to fix the feet of an animal"
+        ]
+      },
+      "gender": "f",
+      "forms": [
+        "sueltas"
+      ],
+      "review": {
+        "step": 0,
+        "due": 20,
+        "streak": 0,
+        "lastCorrect": null,
+        "next": 2
+      }
+    },
+    {
+      "id": "43aefbc9-8cd5-4f91-8f78-489d54f04c8e",
+      "es": "rama",
+      "key": "rama",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "noun",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1795351806051,
+      "updatedAt": 1795351806051,
+      "dict": {
+        "headword": "rama",
+        "pos": "noun",
+        "senses": [
+          "branch (woody part of a tree arising from the trunk and usually dividing)",
+          "offshoot (that which develops from something else)"
+        ]
+      },
+      "gender": "f",
+      "forms": [
+        "ramas"
+      ],
+      "review": {
+        "step": 0,
+        "due": 20,
+        "streak": 0,
+        "lastCorrect": null,
+        "next": 2
+      }
+    },
+    {
+      "id": "61752d8a-9618-4c6a-85b9-54808c70e123",
+      "es": "cortar",
+      "key": "cortar",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "verb",
+      "notes": "",
+      "state": "new",
+      "touched": 18,
+      "createdAt": 1795351799639,
+      "updatedAt": 1795351799639,
+      "dict": {
+        "headword": "cortar",
+        "pos": "verb",
+        "senses": [
+          "to cut",
+          "to cut off, cut out, cut through, cut down, cut up, to nip",
+          "to chop, chop up, chop off",
+          "to slice, to slit",
+          "to mow",
+          "to slash, to hack"
+        ]
+      },
+      "conj": {
+        "present": {
+          "source": "dictionary",
+          "forms": [
+            "corto",
+            "cortas",
+            "corta",
+            "cortamos",
+            "cortáis",
+            "cortan"
+          ]
+        },
+        "preterite": {
+          "source": "dictionary",
+          "forms": [
+            "corté",
+            "cortaste",
+            "cortó",
+            "cortamos",
+            "cortasteis",
+            "cortaron"
+          ]
+        },
+        "imperfect": {
+          "source": "dictionary",
+          "forms": [
+            "cortaba",
+            "cortabas",
+            "cortaba",
+            "cortábamos",
+            "cortabais",
+            "cortaban"
+          ]
+        },
+        "future": {
+          "source": "dictionary",
+          "forms": [
+            "cortaré",
+            "cortarás",
+            "cortará",
+            "cortaremos",
+            "cortaréis",
+            "cortarán"
+          ]
+        },
+        "conditional": {
+          "source": "dictionary",
+          "forms": [
+            "cortaría",
+            "cortarías",
+            "cortaría",
+            "cortaríamos",
+            "cortaríais",
+            "cortarían"
+          ]
+        },
+        "subjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "corte",
+            "cortes",
+            "corte",
+            "cortemos",
+            "cortéis",
+            "corten"
+          ]
+        },
+        "imperfectSubjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "cortara",
+            "cortaras",
+            "cortara",
+            "cortáramos",
+            "cortarais",
+            "cortaran"
+          ]
+        },
+        "imperative": {
+          "source": "dictionary",
+          "forms": [
+            "",
+            "corta",
+            "corte",
+            "cortemos",
+            "cortad",
+            "corten"
+          ]
+        },
+        "gerund": "cortando",
+        "participle": "cortado"
+      }
+    },
+    {
+      "id": "688c99b1-18e6-4f3c-a05c-e9a66cb6dc0b",
+      "es": "tormenta",
+      "key": "tormenta",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "noun",
+      "notes": "",
+      "state": "new",
+      "touched": 18,
+      "createdAt": 1795351783915,
+      "updatedAt": 1795351783915,
+      "dict": {
+        "headword": "tormenta",
+        "pos": "noun",
+        "senses": [
+          "storm",
+          "thunderstorm, lightning storm"
+        ]
+      },
+      "gender": "f",
+      "forms": [
+        "tormentas"
+      ]
+    },
+    {
+      "id": "f8e9ac94-ee37-406d-93a6-f408a9e351a5",
+      "es": "pues",
+      "key": "pues",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "conjunction",
+      "notes": "",
+      "state": "new",
+      "touched": 18,
+      "createdAt": 1795351777639,
+      "updatedAt": 1795351777639,
+      "dict": {
+        "headword": "pues",
+        "pos": "conj",
+        "senses": [
+          "so, then; in that case",
+          "because, since"
+        ]
+      }
+    },
+    {
+      "id": "9a5d3bc6-17cf-477e-80d9-22bfe6c35d9a",
+      "es": "tuyo",
+      "key": "tuyo",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "pronoun",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1795351767343,
+      "updatedAt": 1795351767343,
+      "dict": {
+        "headword": "tuyo",
+        "pos": "pron",
+        "senses": [
+          "yours",
+          "(determiner) yours, your"
+        ]
+      },
+      "forms": [
+        "tuyos",
+        "tuya",
+        "tuyas"
+      ],
+      "review": {
+        "step": 0,
+        "due": 20,
+        "streak": 0,
+        "lastCorrect": null,
+        "next": 0
+      }
+    },
+    {
+      "id": "8804a14b-8157-45a3-86f2-00a1f5df7c7e",
+      "es": "alguno",
+      "key": "alguno",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "determiner",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1795351750408,
+      "updatedAt": 1795351750408,
+      "dict": {
+        "headword": "alguno",
+        "pos": "det",
+        "senses": [
+          "some, any",
+          "any (used for emphasis)",
+          "various"
+        ]
+      },
+      "forms": [
+        "alguna",
+        "algunos",
+        "algunas"
+      ],
+      "review": {
+        "step": 0,
+        "due": 20,
+        "streak": 0,
+        "lastCorrect": null,
+        "next": 0
+      }
+    },
+    {
+      "id": "3ee87be8-5bbe-49e6-b8f2-006fc64ca041",
+      "es": "embellecer",
+      "key": "embellecer",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "verb",
+      "notes": "",
+      "state": "new",
+      "touched": 18,
+      "createdAt": 1795351726996,
+      "updatedAt": 1795351726996,
+      "dict": {
+        "headword": "embellecer",
+        "pos": "verb",
+        "senses": [
+          "to embellish, beautify, gussy up, dress up, make beautiful",
+          "to become beautiful"
+        ]
+      },
+      "conj": {
+        "present": {
+          "source": "dictionary",
+          "forms": [
+            "embellezco",
+            "embelleces",
+            "embellece",
+            "embellecemos",
+            "embellecéis",
+            "embellecen"
+          ]
+        },
+        "preterite": {
+          "source": "dictionary",
+          "forms": [
+            "embellecí",
+            "embelleciste",
+            "embelleció",
+            "embellecimos",
+            "embellecisteis",
+            "embellecieron"
+          ]
+        },
+        "imperfect": {
+          "source": "dictionary",
+          "forms": [
+            "embellecía",
+            "embellecías",
+            "embellecía",
+            "embellecíamos",
+            "embellecíais",
+            "embellecían"
+          ]
+        },
+        "future": {
+          "source": "dictionary",
+          "forms": [
+            "embelleceré",
+            "embellecerás",
+            "embellecerá",
+            "embelleceremos",
+            "embelleceréis",
+            "embellecerán"
+          ]
+        },
+        "conditional": {
+          "source": "dictionary",
+          "forms": [
+            "embellecería",
+            "embellecerías",
+            "embellecería",
+            "embelleceríamos",
+            "embelleceríais",
+            "embellecerían"
+          ]
+        },
+        "subjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "embellezca",
+            "embellezcas",
+            "embellezca",
+            "embellezcamos",
+            "embellezcáis",
+            "embellezcan"
+          ]
+        },
+        "imperfectSubjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "embelleciera",
+            "embellecieras",
+            "embelleciera",
+            "embelleciéramos",
+            "embellecierais",
+            "embellecieran"
+          ]
+        },
+        "imperative": {
+          "source": "dictionary",
+          "forms": [
+            "",
+            "embellece",
+            "embellezca",
+            "embellezcamos",
+            "embelleced",
+            "embellezcan"
+          ]
+        },
+        "gerund": "embelleciendo",
+        "participle": "embellecido"
+      }
+    },
+    {
+      "id": "815a16fc-2742-4554-8344-b1c28c9c1b6f",
+      "es": "arruinar",
+      "key": "arruinar",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "verb",
+      "notes": "",
+      "state": "new",
+      "touched": 18,
+      "createdAt": 1795351684890,
+      "updatedAt": 1795351684890,
+      "dict": {
+        "headword": "arruinar",
+        "pos": "verb",
+        "senses": [
+          "to ruin"
+        ]
+      },
+      "conj": {
+        "present": {
+          "source": "dictionary",
+          "forms": [
+            "arruino",
+            "arruinas",
+            "arruina",
+            "arruinamos",
+            "arruináis",
+            "arruinan"
+          ]
+        },
+        "preterite": {
+          "source": "dictionary",
+          "forms": [
+            "arruiné",
+            "arruinaste",
+            "arruinó",
+            "arruinamos",
+            "arruinasteis",
+            "arruinaron"
+          ]
+        },
+        "imperfect": {
+          "source": "dictionary",
+          "forms": [
+            "arruinaba",
+            "arruinabas",
+            "arruinaba",
+            "arruinábamos",
+            "arruinabais",
+            "arruinaban"
+          ]
+        },
+        "future": {
+          "source": "dictionary",
+          "forms": [
+            "arruinaré",
+            "arruinarás",
+            "arruinará",
+            "arruinaremos",
+            "arruinaréis",
+            "arruinarán"
+          ]
+        },
+        "conditional": {
+          "source": "dictionary",
+          "forms": [
+            "arruinaría",
+            "arruinarías",
+            "arruinaría",
+            "arruinaríamos",
+            "arruinaríais",
+            "arruinarían"
+          ]
+        },
+        "subjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "arruine",
+            "arruines",
+            "arruine",
+            "arruinemos",
+            "arruinéis",
+            "arruinen"
+          ]
+        },
+        "imperfectSubjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "arruinara",
+            "arruinaras",
+            "arruinara",
+            "arruináramos",
+            "arruinarais",
+            "arruinaran"
+          ]
+        },
+        "imperative": {
+          "source": "dictionary",
+          "forms": [
+            "",
+            "arruina",
+            "arruine",
+            "arruinemos",
+            "arruinad",
+            "arruinen"
+          ]
+        },
+        "gerund": "arruinando",
+        "participle": "arruinado"
+      }
+    },
+    {
+      "id": "bc4b1fc3-763d-4139-8e95-bf3370f947d5",
+      "es": "guerra",
+      "key": "guerra",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "noun",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1795351646689,
+      "updatedAt": 1795351646689,
+      "dict": {
+        "headword": "guerra",
+        "pos": "noun",
+        "senses": [
+          "war, warfare"
+        ]
+      },
+      "gender": "f",
+      "forms": [
+        "guerras"
+      ],
+      "review": {
+        "step": 0,
+        "due": 20,
+        "streak": 0,
+        "lastCorrect": null,
+        "next": 2
+      }
+    },
+    {
+      "id": "f89b2433-95a2-44a8-aeb6-7ba002ab31cc",
+      "es": "listo",
+      "key": "listo",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "ready",
+      "pos": "adjective",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1794843675094,
+      "updatedAt": 1794843684047,
+      "dict": {
+        "headword": "listo",
+        "pos": "adj",
+        "senses": [
+          "clever, smart (with ser)",
+          "ready, set, all set, prepared, poised, up, down (with estar)",
+          "alert",
+          "(interjection) get set! (before starting a race)",
+          "(interjection) that's it! (it's finished!)"
+        ]
+      },
+      "forms": [
+        "lista",
+        "listos",
+        "listas"
+      ],
+      "review": {
+        "step": 2,
+        "due": 23,
+        "streak": 2,
+        "lastCorrect": 20,
+        "next": 2
+      }
+    },
+    {
+      "id": "2e3d4af5-c1d5-467c-8bc8-eac03222b5c4",
+      "es": "limpio",
+      "key": "limpio",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "adjective",
+      "notes": "",
+      "state": "new",
+      "touched": 17,
+      "createdAt": 1794830142343,
+      "updatedAt": 1794830142343,
+      "dict": {
+        "headword": "limpio",
+        "pos": "adj",
+        "senses": [
+          "clean",
+          "broke, out of pocket"
+        ]
+      },
+      "forms": [
+        "limpia",
+        "limpios",
+        "limpias"
+      ]
+    },
+    {
+      "id": "7771a2db-049d-4e74-9043-16d4f19bf62a",
+      "es": "guiñar",
+      "key": "guinar",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "verb",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1794829931866,
+      "updatedAt": 1794829931866,
+      "dict": {
+        "headword": "guiñar",
+        "pos": "verb",
+        "senses": [
+          "to wink (blink with only one eye)",
+          "to yaw"
+        ]
+      },
+      "conj": {
+        "present": {
+          "source": "dictionary",
+          "forms": [
+            "guiño",
+            "guiñas",
+            "guiña",
+            "guiñamos",
+            "guiñáis",
+            "guiñan"
+          ]
+        },
+        "preterite": {
+          "source": "dictionary",
+          "forms": [
+            "guiñé",
+            "guiñaste",
+            "guiñó",
+            "guiñamos",
+            "guiñasteis",
+            "guiñaron"
+          ]
+        },
+        "imperfect": {
+          "source": "dictionary",
+          "forms": [
+            "guiñaba",
+            "guiñabas",
+            "guiñaba",
+            "guiñábamos",
+            "guiñabais",
+            "guiñaban"
+          ]
+        },
+        "future": {
+          "source": "dictionary",
+          "forms": [
+            "guiñaré",
+            "guiñarás",
+            "guiñará",
+            "guiñaremos",
+            "guiñaréis",
+            "guiñarán"
+          ]
+        },
+        "conditional": {
+          "source": "dictionary",
+          "forms": [
+            "guiñaría",
+            "guiñarías",
+            "guiñaría",
+            "guiñaríamos",
+            "guiñaríais",
+            "guiñarían"
+          ]
+        },
+        "subjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "guiñe",
+            "guiñes",
+            "guiñe",
+            "guiñemos",
+            "guiñéis",
+            "guiñen"
+          ]
+        },
+        "imperfectSubjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "guiñara",
+            "guiñaras",
+            "guiñara",
+            "guiñáramos",
+            "guiñarais",
+            "guiñaran"
+          ]
+        },
+        "imperative": {
+          "source": "dictionary",
+          "forms": [
+            "",
+            "guiña",
+            "guiñe",
+            "guiñemos",
+            "guiñad",
+            "guiñen"
+          ]
+        },
+        "gerund": "guiñando",
+        "participle": "guiñado"
+      },
+      "review": {
+        "step": 1,
+        "due": 21,
+        "streak": 1,
+        "lastCorrect": 20,
+        "next": 1
+      }
+    },
+    {
+      "id": "a5362aa9-4978-4d3c-8fc3-6de282dc1fda",
+      "es": "guiñador",
+      "key": "guinador",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "noun",
+      "notes": "",
+      "state": "new",
+      "touched": 17,
+      "createdAt": 1794829924924,
+      "updatedAt": 1794829924925,
+      "dict": {
+        "headword": "guiñador",
+        "pos": "noun",
+        "senses": [
+          "one that winks",
+          "indicator (UK, Australia, New Zealand), turn signal (US), blinker (informal, US), direction indicator",
+          "(adjective) that winks"
+        ]
+      },
+      "gender": "m",
+      "forms": [
+        "guiñadores",
+        "guiñadora",
+        "guiñadoras"
+      ]
+    },
+    {
+      "id": "3c466969-34d7-4f01-bce1-275d342d7ea2",
+      "es": "valer",
+      "key": "valer",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "verb",
+      "notes": "",
+      "state": "new",
+      "createdAt": 1794747140699,
+      "updatedAt": 1794747140699,
+      "dict": {
+        "headword": "valer",
+        "pos": "verb",
+        "senses": [
+          "to be worth",
+          "to be useful or valid",
+          "to be well, healthy",
+          "to be strong",
+          "(+ de) to make use of",
+          "to take care of oneself, to manage (on one's own)"
+        ]
+      },
+      "conj": {
+        "present": {
+          "source": "dictionary",
+          "forms": [
+            "valgo",
+            "vales",
+            "vale",
+            "valemos",
+            "valéis",
+            "valen"
+          ]
+        },
+        "preterite": {
+          "source": "dictionary",
+          "forms": [
+            "valí",
+            "valiste",
+            "valió",
+            "valimos",
+            "valisteis",
+            "valieron"
+          ]
+        },
+        "imperfect": {
+          "source": "dictionary",
+          "forms": [
+            "valía",
+            "valías",
+            "valía",
+            "valíamos",
+            "valíais",
+            "valían"
+          ]
+        },
+        "future": {
+          "source": "dictionary",
+          "forms": [
+            "valdré",
+            "valdrás",
+            "valdrá",
+            "valdremos",
+            "valdréis",
+            "valdrán"
+          ]
+        },
+        "conditional": {
+          "source": "dictionary",
+          "forms": [
+            "valdría",
+            "valdrías",
+            "valdría",
+            "valdríamos",
+            "valdríais",
+            "valdrían"
+          ]
+        },
+        "subjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "valga",
+            "valgas",
+            "valga",
+            "valgamos",
+            "valgáis",
+            "valgan"
+          ]
+        },
+        "imperfectSubjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "valiera",
+            "valieras",
+            "valiera",
+            "valiéramos",
+            "valierais",
+            "valieran"
+          ]
+        },
+        "imperative": {
+          "source": "dictionary",
+          "forms": [
+            "",
+            "vale",
+            "valga",
+            "valgamos",
+            "valed",
+            "valgan"
+          ]
+        },
+        "gerund": "valiendo",
+        "participle": "valido"
+      },
+      "touched": 18
+    },
+    {
+      "id": "f02212fd-8a07-454d-acf6-d95a072179ab",
+      "es": "penar",
+      "key": "penar",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "verb",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1794747047884,
+      "updatedAt": 1794747047884,
+      "dict": {
+        "headword": "penar",
+        "pos": "verb",
+        "senses": [
+          "to punish",
+          "to suffer"
+        ]
+      },
+      "conj": {
+        "present": {
+          "source": "dictionary",
+          "forms": [
+            "peno",
+            "penas",
+            "pena",
+            "penamos",
+            "penáis",
+            "penan"
+          ]
+        },
+        "preterite": {
+          "source": "dictionary",
+          "forms": [
+            "pené",
+            "penaste",
+            "penó",
+            "penamos",
+            "penasteis",
+            "penaron"
+          ]
+        },
+        "imperfect": {
+          "source": "dictionary",
+          "forms": [
+            "penaba",
+            "penabas",
+            "penaba",
+            "penábamos",
+            "penabais",
+            "penaban"
+          ]
+        },
+        "future": {
+          "source": "dictionary",
+          "forms": [
+            "penaré",
+            "penarás",
+            "penará",
+            "penaremos",
+            "penaréis",
+            "penarán"
+          ]
+        },
+        "conditional": {
+          "source": "dictionary",
+          "forms": [
+            "penaría",
+            "penarías",
+            "penaría",
+            "penaríamos",
+            "penaríais",
+            "penarían"
+          ]
+        },
+        "subjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "pene",
+            "penes",
+            "pene",
+            "penemos",
+            "penéis",
+            "penen"
+          ]
+        },
+        "imperfectSubjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "penara",
+            "penaras",
+            "penara",
+            "penáramos",
+            "penarais",
+            "penaran"
+          ]
+        },
+        "imperative": {
+          "source": "dictionary",
+          "forms": [
+            "",
+            "pena",
+            "pene",
+            "penemos",
+            "penad",
+            "penen"
+          ]
+        },
+        "gerund": "penando",
+        "participle": "penado"
+      },
+      "review": {
+        "step": 0,
+        "due": 20,
+        "streak": 0,
+        "lastCorrect": null,
+        "next": 3
+      }
+    },
+    {
+      "id": "a0473d16-dfa0-41c7-9829-c8c253c8af43",
+      "es": "pena",
+      "key": "pena",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "noun",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1794747045055,
+      "updatedAt": 1794747045055,
+      "dict": {
+        "headword": "pena",
+        "pos": "noun",
+        "senses": [
+          "punishment, sentence",
+          "pity (sympathy)",
+          "used in dar pena",
+          "sorrow",
+          "embarrassment",
+          "trouble"
+        ]
+      },
+      "gender": "f",
+      "forms": [
+        "penas"
+      ],
+      "review": {
+        "step": 2,
+        "due": 23,
+        "streak": 2,
+        "lastCorrect": 20,
+        "next": 3
+      }
+    },
+    {
+      "id": "401f7667-a5df-4076-907a-92861b3ecdeb",
+      "es": "coro",
+      "key": "coro",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "noun",
+      "notes": "",
+      "state": "new",
+      "touched": 16,
+      "createdAt": 1794746755231,
+      "updatedAt": 1794746755231,
+      "dict": {
+        "headword": "coro",
+        "pos": "noun",
+        "senses": [
+          "choir",
+          "chorus (of a song)",
+          "choir (area where singers in a church stand)"
+        ]
+      },
+      "gender": "m",
+      "forms": [
+        "coros"
+      ]
+    },
+    {
+      "id": "8427669d-45b9-4b8f-8e93-81e94a98dc5c",
+      "es": "rato",
+      "key": "rato",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "noun",
+      "notes": "",
+      "state": "new",
+      "touched": 16,
+      "createdAt": 1794746740740,
+      "updatedAt": 1794746740740,
+      "dict": {
+        "headword": "rato",
+        "pos": "noun",
+        "senses": [
+          "a while, bit (a short period of time)",
+          "time",
+          "male rat"
+        ]
+      },
+      "gender": "m",
+      "forms": [
+        "ratos",
+        "rata",
+        "ratas"
+      ]
+    },
+    {
+      "id": "564ae20e-c171-4bce-916f-08a58e1c3b29",
+      "es": "labio",
+      "key": "labio",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "noun",
+      "notes": "",
+      "state": "new",
+      "touched": 16,
+      "createdAt": 1794746709523,
+      "updatedAt": 1794746709523,
+      "dict": {
+        "headword": "labio",
+        "pos": "noun",
+        "senses": [
+          "lip (fleshy protrusion around the opening of the mouth)",
+          "labium (fold of skin on either side of the vulva)"
+        ]
+      },
+      "gender": "m",
+      "forms": [
+        "labios"
+      ]
+    },
+    {
+      "id": "ca79d45e-7c5c-4470-a0a5-f9ab532bed26",
+      "es": "sentir",
+      "key": "sentir",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "verb",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1794746700402,
+      "updatedAt": 1794746700403,
+      "dict": {
+        "headword": "sentir",
+        "pos": "verb",
+        "senses": [
+          "to feel",
+          "to regret, feel or be sorry",
+          "to hear",
+          "to feel (an emotion/state of being)",
+          "(noun) feeling; mood",
+          "(noun) opinion"
+        ]
+      },
+      "forms": [
+        "sentires"
+      ],
+      "conj": {
+        "present": {
+          "source": "dictionary",
+          "forms": [
+            "siento",
+            "sientes",
+            "siente",
+            "sentimos",
+            "sentís",
+            "sienten"
+          ]
+        },
+        "preterite": {
+          "source": "dictionary",
+          "forms": [
+            "sentí",
+            "sentiste",
+            "sintió",
+            "sentimos",
+            "sentisteis",
+            "sintieron"
+          ]
+        },
+        "imperfect": {
+          "source": "dictionary",
+          "forms": [
+            "sentía",
+            "sentías",
+            "sentía",
+            "sentíamos",
+            "sentíais",
+            "sentían"
+          ]
+        },
+        "future": {
+          "source": "dictionary",
+          "forms": [
+            "sentiré",
+            "sentirás",
+            "sentirá",
+            "sentiremos",
+            "sentiréis",
+            "sentirán"
+          ]
+        },
+        "conditional": {
+          "source": "dictionary",
+          "forms": [
+            "sentiría",
+            "sentirías",
+            "sentiría",
+            "sentiríamos",
+            "sentiríais",
+            "sentirían"
+          ]
+        },
+        "subjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "sienta",
+            "sientas",
+            "sienta",
+            "sintamos",
+            "sintáis",
+            "sientan"
+          ]
+        },
+        "imperfectSubjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "sintiera",
+            "sintieras",
+            "sintiera",
+            "sintiéramos",
+            "sintierais",
+            "sintieran"
+          ]
+        },
+        "imperative": {
+          "source": "dictionary",
+          "forms": [
+            "",
+            "siente",
+            "sienta",
+            "sintamos",
+            "sentid",
+            "sientan"
+          ]
+        },
+        "gerund": "sintiendo",
+        "participle": "sentido"
+      },
+      "review": {
+        "step": 1,
+        "due": 21,
+        "streak": 1,
+        "lastCorrect": 20,
+        "next": 1
+      }
+    },
+    {
+      "id": "e6d06771-d64f-4a65-8c2f-e249ad79d83a",
+      "es": "besar",
+      "key": "besar",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "verb",
+      "notes": "",
+      "state": "new",
+      "touched": 16,
+      "createdAt": 1794746654492,
+      "updatedAt": 1794746654492,
+      "dict": {
+        "headword": "besar",
+        "pos": "verb",
+        "senses": [
+          "to kiss",
+          "to kiss (each other, one another)",
+          "to make out with, to neck with"
+        ]
+      },
+      "conj": {
+        "present": {
+          "source": "dictionary",
+          "forms": [
+            "beso",
+            "besas",
+            "besa",
+            "besamos",
+            "besáis",
+            "besan"
+          ]
+        },
+        "preterite": {
+          "source": "dictionary",
+          "forms": [
+            "besé",
+            "besaste",
+            "besó",
+            "besamos",
+            "besasteis",
+            "besaron"
+          ]
+        },
+        "imperfect": {
+          "source": "dictionary",
+          "forms": [
+            "besaba",
+            "besabas",
+            "besaba",
+            "besábamos",
+            "besabais",
+            "besaban"
+          ]
+        },
+        "future": {
+          "source": "dictionary",
+          "forms": [
+            "besaré",
+            "besarás",
+            "besará",
+            "besaremos",
+            "besaréis",
+            "besarán"
+          ]
+        },
+        "conditional": {
+          "source": "dictionary",
+          "forms": [
+            "besaría",
+            "besarías",
+            "besaría",
+            "besaríamos",
+            "besaríais",
+            "besarían"
+          ]
+        },
+        "subjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "bese",
+            "beses",
+            "bese",
+            "besemos",
+            "beséis",
+            "besen"
+          ]
+        },
+        "imperfectSubjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "besara",
+            "besaras",
+            "besara",
+            "besáramos",
+            "besarais",
+            "besaran"
+          ]
+        },
+        "imperative": {
+          "source": "dictionary",
+          "forms": [
+            "",
+            "besa",
+            "bese",
+            "besemos",
+            "besad",
+            "besen"
+          ]
+        },
+        "gerund": "besando",
+        "participle": "besado"
+      }
+    },
+    {
+      "id": "49471bc1-12c4-41b0-a982-7d78f0e1e9af",
+      "es": "suave",
+      "key": "suave",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "adjective",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1794746390348,
+      "updatedAt": 1794746390348,
+      "dict": {
+        "headword": "suave",
+        "pos": "adj",
+        "senses": [
+          "smooth, soft, fluffy",
+          "soft, gentle, light, mild (e.g. mild flavor, a mild winter)",
+          "suave (charming, confident and elegant)",
+          "cool, acceptable, easy"
+        ]
+      },
+      "forms": [
+        "suaves"
+      ],
+      "review": {
+        "step": 2,
+        "due": 23,
+        "streak": 2,
+        "lastCorrect": 20,
+        "next": 2
+      }
+    },
+    {
+      "id": "3ef87b8c-d3b3-450d-9ed7-ad86ac2cffee",
+      "es": "alguien",
+      "key": "alguien",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "pronoun",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1794746036515,
+      "updatedAt": 1794746036515,
+      "dict": {
+        "headword": "alguien",
+        "pos": "pron",
+        "senses": [
+          "someone, somebody",
+          "anyone, anybody"
+        ]
+      },
+      "review": {
+        "step": 1,
+        "due": 21,
+        "streak": 1,
+        "lastCorrect": 20,
+        "next": 1
+      }
+    },
+    {
+      "id": "ad4334a1-dd5d-4c17-99ae-daadb25ab9e8",
+      "es": "mochila",
+      "key": "mochila",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "noun",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1794745996253,
+      "updatedAt": 1794745996253,
+      "dict": {
+        "headword": "mochila",
+        "pos": "noun",
+        "senses": [
+          "backpack",
+          "schoolbag",
+          "satchel",
+          "mochila, saddle-cover"
+        ]
+      },
+      "gender": "f",
+      "forms": [
+        "mochilas"
+      ],
+      "review": {
+        "step": 1,
+        "due": 21,
+        "streak": 1,
+        "lastCorrect": 20,
+        "next": 1
+      }
+    },
+    {
+      "id": "4142937d-7a92-4feb-9e95-5836e900fbe5",
+      "es": "conseguir",
+      "key": "conseguir",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "verb",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1794745944863,
+      "updatedAt": 1794745944863,
+      "dict": {
+        "headword": "conseguir",
+        "pos": "verb",
+        "senses": [
+          "to achieve, succeed in, reach, accomplish, attain",
+          "to get, obtain, acquire, find, gain, procure, extract, get to",
+          "to ensure, secure",
+          "to bring about",
+          "to raise (e.g. funds or money)",
+          "to enlist (e.g. support, help or participation)"
+        ]
+      },
+      "conj": {
+        "present": {
+          "source": "dictionary",
+          "forms": [
+            "consigo",
+            "consigues",
+            "consigue",
+            "conseguimos",
+            "conseguís",
+            "consiguen"
+          ]
+        },
+        "preterite": {
+          "source": "dictionary",
+          "forms": [
+            "conseguí",
+            "conseguiste",
+            "consiguió",
+            "conseguimos",
+            "conseguisteis",
+            "consiguieron"
+          ]
+        },
+        "imperfect": {
+          "source": "dictionary",
+          "forms": [
+            "conseguía",
+            "conseguías",
+            "conseguía",
+            "conseguíamos",
+            "conseguíais",
+            "conseguían"
+          ]
+        },
+        "future": {
+          "source": "dictionary",
+          "forms": [
+            "conseguiré",
+            "conseguirás",
+            "conseguirá",
+            "conseguiremos",
+            "conseguiréis",
+            "conseguirán"
+          ]
+        },
+        "conditional": {
+          "source": "dictionary",
+          "forms": [
+            "conseguiría",
+            "conseguirías",
+            "conseguiría",
+            "conseguiríamos",
+            "conseguiríais",
+            "conseguirían"
+          ]
+        },
+        "subjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "consiga",
+            "consigas",
+            "consiga",
+            "consigamos",
+            "consigáis",
+            "consigan"
+          ]
+        },
+        "imperfectSubjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "consiguiera",
+            "consiguieras",
+            "consiguiera",
+            "consiguiéramos",
+            "consiguierais",
+            "consiguieran"
+          ]
+        },
+        "imperative": {
+          "source": "dictionary",
+          "forms": [
+            "",
+            "consigue",
+            "consiga",
+            "consigamos",
+            "conseguid",
+            "consigan"
+          ]
+        },
+        "gerund": "consiguiendo",
+        "participle": "conseguido"
+      },
+      "review": {
+        "step": 0,
+        "due": 20,
+        "streak": 0,
+        "lastCorrect": null,
+        "next": 3
+      }
+    },
+    {
+      "id": "178dd5a0-0e9e-40a6-b3b3-4d62d2b0ed10",
+      "es": "exponer",
+      "key": "exponer",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "verb",
+      "notes": "",
+      "state": "new",
+      "touched": 16,
+      "createdAt": 1794745720691,
+      "updatedAt": 1794745720691,
+      "dict": {
+        "headword": "exponer",
+        "pos": "verb",
+        "senses": [
+          "to exhibit",
+          "to expose"
+        ]
+      },
+      "conj": {
+        "present": {
+          "source": "dictionary",
+          "forms": [
+            "expongo",
+            "expones",
+            "expone",
+            "exponemos",
+            "exponéis",
+            "exponen"
+          ]
+        },
+        "preterite": {
+          "source": "dictionary",
+          "forms": [
+            "expuse",
+            "expusiste",
+            "expuso",
+            "expusimos",
+            "expusisteis",
+            "expusieron"
+          ]
+        },
+        "imperfect": {
+          "source": "dictionary",
+          "forms": [
+            "exponía",
+            "exponías",
+            "exponía",
+            "exponíamos",
+            "exponíais",
+            "exponían"
+          ]
+        },
+        "future": {
+          "source": "dictionary",
+          "forms": [
+            "expondré",
+            "expondrás",
+            "expondrá",
+            "expondremos",
+            "expondréis",
+            "expondrán"
+          ]
+        },
+        "conditional": {
+          "source": "dictionary",
+          "forms": [
+            "expondría",
+            "expondrías",
+            "expondría",
+            "expondríamos",
+            "expondríais",
+            "expondrían"
+          ]
+        },
+        "subjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "exponga",
+            "expongas",
+            "exponga",
+            "expongamos",
+            "expongáis",
+            "expongan"
+          ]
+        },
+        "imperfectSubjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "expusiera",
+            "expusieras",
+            "expusiera",
+            "expusiéramos",
+            "expusierais",
+            "expusieran"
+          ]
+        },
+        "imperative": {
+          "source": "dictionary",
+          "forms": [
+            "",
+            "expón",
+            "exponga",
+            "expongamos",
+            "exponed",
+            "expongan"
+          ]
+        },
+        "gerund": "exponiendo",
+        "participle": "expuesto"
+      }
+    },
+    {
+      "id": "c09ca224-a904-4a7e-97e9-7c0847b8fcaa",
+      "es": "gordo",
+      "key": "gordo",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "noun",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1794745675237,
+      "updatedAt": 1794745675238,
+      "dict": {
+        "headword": "gordo",
+        "pos": "noun",
+        "senses": [
+          "fat man",
+          "the grand prize in a lottery",
+          "honey",
+          "feces, the act of defecation, number two",
+          "(adjective) fat",
+          "(adjective) coarse"
+        ]
+      },
+      "gender": "m",
+      "forms": [
+        "gordos",
+        "gorda",
+        "gordas"
+      ],
+      "review": {
+        "step": 1,
+        "due": 21,
+        "streak": 1,
+        "lastCorrect": 20,
+        "next": 1
+      }
+    },
+    {
+      "id": "f1b4aa23-b921-4906-86c9-d305e00ac68c",
+      "es": "acercar",
+      "key": "acercar",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "verb",
+      "notes": "",
+      "state": "new",
+      "createdAt": 1794745462489,
+      "updatedAt": 1794745462489,
+      "dict": {
+        "headword": "acercar",
+        "pos": "verb",
+        "senses": [
+          "to bring close",
+          "to zoom in",
+          "to approach, to get close, to come",
+          "to draw near, to gather around",
+          "to become close",
+          "to get close to, to come up to, to draw near to, to walk up to, to go over to (+a)"
+        ]
+      },
+      "conj": {
+        "present": {
+          "source": "dictionary",
+          "forms": [
+            "acerco",
+            "acercas",
+            "acerca",
+            "acercamos",
+            "acercáis",
+            "acercan"
+          ]
+        },
+        "preterite": {
+          "source": "dictionary",
+          "forms": [
+            "acerqué",
+            "acercaste",
+            "acercó",
+            "acercamos",
+            "acercasteis",
+            "acercaron"
+          ]
+        },
+        "imperfect": {
+          "source": "dictionary",
+          "forms": [
+            "acercaba",
+            "acercabas",
+            "acercaba",
+            "acercábamos",
+            "acercabais",
+            "acercaban"
+          ]
+        },
+        "future": {
+          "source": "dictionary",
+          "forms": [
+            "acercaré",
+            "acercarás",
+            "acercará",
+            "acercaremos",
+            "acercaréis",
+            "acercarán"
+          ]
+        },
+        "conditional": {
+          "source": "dictionary",
+          "forms": [
+            "acercaría",
+            "acercarías",
+            "acercaría",
+            "acercaríamos",
+            "acercaríais",
+            "acercarían"
+          ]
+        },
+        "subjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "acerque",
+            "acerques",
+            "acerque",
+            "acerquemos",
+            "acerquéis",
+            "acerquen"
+          ]
+        },
+        "imperfectSubjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "acercara",
+            "acercaras",
+            "acercara",
+            "acercáramos",
+            "acercarais",
+            "acercaran"
+          ]
+        },
+        "imperative": {
+          "source": "dictionary",
+          "forms": [
+            "",
+            "acerca",
+            "acerque",
+            "acerquemos",
+            "acercad",
+            "acerquen"
+          ]
+        },
+        "gerund": "acercando",
+        "participle": "acercado"
+      },
+      "touched": 18
+    },
+    {
+      "id": "983af15d-ab1b-418a-bbc4-48446d691e79",
+      "es": "capacidad",
+      "key": "capacidad",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "noun",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1794745430547,
+      "updatedAt": 1794745430547,
+      "dict": {
+        "headword": "capacidad",
+        "pos": "noun",
+        "senses": [
+          "capacity, capability, ability",
+          "capacity (measure of the ability to hold)",
+          "capacity (maximum that can be held)",
+          "capacity (maximum that can be produced)"
+        ]
+      },
+      "gender": "f",
+      "forms": [
+        "capacidades"
+      ],
+      "review": {
+        "step": 2,
+        "due": 23,
+        "streak": 2,
+        "lastCorrect": 20,
+        "next": 2
+      }
+    },
+    {
+      "id": "aeb82e09-4d65-4082-a236-c5d2a272e98f",
+      "es": "mismo",
+      "key": "mismo",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "adjective",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1794433084921,
+      "updatedAt": 1794433084921,
+      "dict": {
+        "headword": "mismo",
+        "pos": "adj",
+        "senses": [
+          "same; identical; one and the same; indicates that the two compared noun clauses both represent the one thing",
+          "similar; alike; practically identical; indicates that the two compared noun clauses have one or more matching qualities",
+          "self; emphasizes the identity or singularity of the modified noun phrase",
+          "own; emphasizes the owner or the exclusivity of ownership in a noun phrase with a possessive pronoun",
+          "(adverb) right, exactly, immediately"
+        ]
+      },
+      "forms": [
+        "misma",
+        "mismos",
+        "mismas"
+      ],
+      "review": {
+        "step": 0,
+        "due": 20,
+        "streak": 0,
+        "lastCorrect": null,
+        "next": 5
+      }
+    },
+    {
+      "id": "00532dd5-b438-4d20-b04b-65e8a1b1d75f",
+      "es": "filósofo",
+      "key": "filosofo",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "noun",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1794432191563,
+      "updatedAt": 1794432191563,
+      "dict": {
+        "headword": "filósofo",
+        "pos": "noun",
+        "senses": [
+          "philosopher"
+        ]
+      },
+      "gender": "m",
+      "forms": [
+        "filósofos",
+        "filósofa",
+        "filósofas"
+      ],
+      "review": {
+        "step": 1,
+        "due": 21,
+        "streak": 1,
+        "lastCorrect": 20,
+        "next": 1
+      }
+    },
+    {
+      "id": "04a70647-6b88-4bbc-9b44-023cd1269c24",
+      "es": "firmar",
+      "key": "firmar",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "verb",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1794432153869,
+      "updatedAt": 1794432153869,
+      "dict": {
+        "headword": "firmar",
+        "pos": "verb",
+        "senses": [
+          "to sign"
+        ]
+      },
+      "conj": {
+        "present": {
+          "source": "dictionary",
+          "forms": [
+            "firmo",
+            "firmas",
+            "firma",
+            "firmamos",
+            "firmáis",
+            "firman"
+          ]
+        },
+        "preterite": {
+          "source": "dictionary",
+          "forms": [
+            "firmé",
+            "firmaste",
+            "firmó",
+            "firmamos",
+            "firmasteis",
+            "firmaron"
+          ]
+        },
+        "imperfect": {
+          "source": "dictionary",
+          "forms": [
+            "firmaba",
+            "firmabas",
+            "firmaba",
+            "firmábamos",
+            "firmabais",
+            "firmaban"
+          ]
+        },
+        "future": {
+          "source": "dictionary",
+          "forms": [
+            "firmaré",
+            "firmarás",
+            "firmará",
+            "firmaremos",
+            "firmaréis",
+            "firmarán"
+          ]
+        },
+        "conditional": {
+          "source": "dictionary",
+          "forms": [
+            "firmaría",
+            "firmarías",
+            "firmaría",
+            "firmaríamos",
+            "firmaríais",
+            "firmarían"
+          ]
+        },
+        "subjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "firme",
+            "firmes",
+            "firme",
+            "firmemos",
+            "firméis",
+            "firmen"
+          ]
+        },
+        "imperfectSubjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "firmara",
+            "firmaras",
+            "firmara",
+            "firmáramos",
+            "firmarais",
+            "firmaran"
+          ]
+        },
+        "imperative": {
+          "source": "dictionary",
+          "forms": [
+            "",
+            "firma",
+            "firme",
+            "firmemos",
+            "firmad",
+            "firmen"
+          ]
+        },
+        "gerund": "firmando",
+        "participle": "firmado"
+      },
+      "review": {
+        "step": 1,
+        "due": 21,
+        "streak": 1,
+        "lastCorrect": 20,
+        "next": 1
+      }
+    },
+    {
+      "id": "f83a67c1-47a3-46ef-81bd-e5520a6a25d2",
+      "es": "encantar",
+      "key": "encantar",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "verb",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1794432132417,
+      "updatedAt": 1794432132417,
+      "dict": {
+        "headword": "encantar",
+        "pos": "verb",
+        "senses": [
+          "to charm, to enchant",
+          "to please, to delight",
+          "to bewitch"
+        ]
+      },
+      "conj": {
+        "present": {
+          "source": "dictionary",
+          "forms": [
+            "encanto",
+            "encantas",
+            "encanta",
+            "encantamos",
+            "encantáis",
+            "encantan"
+          ]
+        },
+        "preterite": {
+          "source": "dictionary",
+          "forms": [
+            "encanté",
+            "encantaste",
+            "encantó",
+            "encantamos",
+            "encantasteis",
+            "encantaron"
+          ]
+        },
+        "imperfect": {
+          "source": "dictionary",
+          "forms": [
+            "encantaba",
+            "encantabas",
+            "encantaba",
+            "encantábamos",
+            "encantabais",
+            "encantaban"
+          ]
+        },
+        "future": {
+          "source": "dictionary",
+          "forms": [
+            "encantaré",
+            "encantarás",
+            "encantará",
+            "encantaremos",
+            "encantaréis",
+            "encantarán"
+          ]
+        },
+        "conditional": {
+          "source": "dictionary",
+          "forms": [
+            "encantaría",
+            "encantarías",
+            "encantaría",
+            "encantaríamos",
+            "encantaríais",
+            "encantarían"
+          ]
+        },
+        "subjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "encante",
+            "encantes",
+            "encante",
+            "encantemos",
+            "encantéis",
+            "encanten"
+          ]
+        },
+        "imperfectSubjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "encantara",
+            "encantaras",
+            "encantara",
+            "encantáramos",
+            "encantarais",
+            "encantaran"
+          ]
+        },
+        "imperative": {
+          "source": "dictionary",
+          "forms": [
+            "",
+            "encanta",
+            "encante",
+            "encantemos",
+            "encantad",
+            "encanten"
+          ]
+        },
+        "gerund": "encantando",
+        "participle": "encantado"
+      },
+      "review": {
+        "step": 2,
+        "due": 21,
+        "streak": 2,
+        "lastCorrect": 18,
+        "next": 2
+      }
+    },
+    {
+      "id": "26ff8aa0-a302-4ba3-abda-4b68b5963a88",
+      "es": "palabra",
+      "key": "palabra",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "noun",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1794432088930,
+      "updatedAt": 1794432088931,
+      "dict": {
+        "headword": "palabra",
+        "pos": "noun",
+        "senses": [
+          "word",
+          "wording",
+          "word (promise)"
+        ]
+      },
+      "gender": "f",
+      "forms": [
+        "palabras"
+      ],
+      "review": {
+        "step": 1,
+        "due": 21,
+        "streak": 1,
+        "lastCorrect": 20,
+        "next": 1
+      }
+    },
+    {
+      "id": "5b291528-740e-449d-933d-e3c93d555d60",
+      "es": "dicho",
+      "key": "dicho",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "determiner",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1794310429340,
+      "updatedAt": 1794310429340,
+      "dict": {
+        "headword": "dicho",
+        "pos": "det",
+        "senses": [
+          "said",
+          "(noun) saying, expression",
+          "(noun) remark",
+          "(noun) proverb",
+          "(noun) marriage vow",
+          "(adjective) mentioned, said, aforementioned"
+        ]
+      },
+      "forms": [
+        "dicha",
+        "dichos",
+        "dichas"
+      ],
+      "review": {
+        "step": 1,
+        "due": 21,
+        "streak": 1,
+        "lastCorrect": 20,
+        "next": 1
+      }
+    },
+    {
+      "id": "35bf8b82-8db6-47f0-9fe2-da5a71360959",
+      "es": "haber",
+      "key": "haber",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "verb",
+      "notes": "",
+      "state": "new",
+      "touched": 14,
+      "createdAt": 1794310421265,
+      "updatedAt": 1794310421265,
+      "dict": {
+        "headword": "haber",
+        "pos": "verb",
+        "senses": [
+          "to have; forms the perfect aspect",
+          "to hold, to possess",
+          "to exist; there be; “there is”, “there are” (hay); “there was”, “there were” (hubo/había)",
+          "to have to",
+          "to be necessary",
+          "used to denote a past obligation"
+        ]
+      },
+      "conj": {
+        "present": {
+          "source": "dictionary",
+          "forms": [
+            "he",
+            "has",
+            "ha",
+            "hemos",
+            "habéis",
+            "han"
+          ]
+        },
+        "preterite": {
+          "source": "dictionary",
+          "forms": [
+            "hube",
+            "hubiste",
+            "hubo",
+            "hubimos",
+            "hubisteis",
+            "hubieron"
+          ]
+        },
+        "imperfect": {
+          "source": "dictionary",
+          "forms": [
+            "había",
+            "habías",
+            "había",
+            "habíamos",
+            "habíais",
+            "habían"
+          ]
+        },
+        "future": {
+          "source": "dictionary",
+          "forms": [
+            "habré",
+            "habrás",
+            "habrá",
+            "habremos",
+            "habréis",
+            "habrán"
+          ]
+        },
+        "conditional": {
+          "source": "dictionary",
+          "forms": [
+            "habría",
+            "habrías",
+            "habría",
+            "habríamos",
+            "habríais",
+            "habrían"
+          ]
+        },
+        "subjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "haya",
+            "hayas",
+            "haya",
+            "hayamos",
+            "hayáis",
+            "hayan"
+          ]
+        },
+        "imperfectSubjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "hubiera",
+            "hubieras",
+            "hubiera",
+            "hubiéramos",
+            "hubierais",
+            "hubieran"
+          ]
+        },
+        "imperative": {
+          "source": "dictionary",
+          "forms": [
+            "",
+            "habe",
+            "haya",
+            "hayamos",
+            "habed",
+            "hayan"
+          ]
+        },
+        "gerund": "habiendo",
+        "participle": "habido"
+      }
+    },
+    {
+      "id": "8cb3fd17-bad1-49b7-9bab-7a757b31bda2",
+      "es": "deseo",
+      "key": "deseo",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "noun",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1794310360098,
+      "updatedAt": 1794310360098,
+      "dict": {
+        "headword": "deseo",
+        "pos": "noun",
+        "senses": [
+          "desire, wish"
+        ]
+      },
+      "gender": "m",
+      "forms": [
+        "deseos"
+      ],
+      "review": {
+        "step": 0,
+        "due": 20,
+        "streak": 0,
+        "lastCorrect": null,
+        "next": 3
+      }
+    },
+    {
       "id": "ae7b4280-ebd7-47f6-aea6-1cf820e9eb99",
       "es": "lavar",
       "key": "lavar",
@@ -119,11 +3930,11 @@
         "2d7a252f-01e6-45d5-86b8-d9e9b9a1b5da"
       ],
       "review": {
-        "step": 0,
-        "due": 13,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 0
+        "step": 2,
+        "due": 21,
+        "streak": 2,
+        "lastCorrect": 18,
+        "next": 3
       }
     },
     {
@@ -153,11 +3964,11 @@
         "b75897e6-dbef-4695-82db-c77e40520c6a"
       ],
       "review": {
-        "step": 0,
-        "due": 12,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 0
+        "step": 2,
+        "due": 21,
+        "streak": 2,
+        "lastCorrect": 18,
+        "next": 2
       }
     },
     {
@@ -187,11 +3998,11 @@
         "b75897e6-dbef-4695-82db-c77e40520c6a"
       ],
       "review": {
-        "step": 0,
-        "due": 12,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 0
+        "step": 2,
+        "due": 21,
+        "streak": 2,
+        "lastCorrect": 18,
+        "next": 2
       }
     },
     {
@@ -221,11 +4032,11 @@
         "b75897e6-dbef-4695-82db-c77e40520c6a"
       ],
       "review": {
-        "step": 0,
-        "due": 12,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 0
+        "step": 2,
+        "due": 21,
+        "streak": 2,
+        "lastCorrect": 18,
+        "next": 2
       }
     },
     {
@@ -255,11 +4066,11 @@
         "b75897e6-dbef-4695-82db-c77e40520c6a"
       ],
       "review": {
-        "step": 0,
-        "due": 12,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 0
+        "step": 2,
+        "due": 21,
+        "streak": 2,
+        "lastCorrect": 18,
+        "next": 2
       }
     },
     {
@@ -289,11 +4100,11 @@
         "b75897e6-dbef-4695-82db-c77e40520c6a"
       ],
       "review": {
-        "step": 0,
-        "due": 12,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 0
+        "step": 2,
+        "due": 21,
+        "streak": 2,
+        "lastCorrect": 18,
+        "next": 2
       }
     },
     {
@@ -324,11 +4135,11 @@
         "b75897e6-dbef-4695-82db-c77e40520c6a"
       ],
       "review": {
-        "step": 0,
-        "due": 12,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 0
+        "step": 2,
+        "due": 21,
+        "streak": 2,
+        "lastCorrect": 18,
+        "next": 2
       }
     },
     {
@@ -358,11 +4169,11 @@
         "b75897e6-dbef-4695-82db-c77e40520c6a"
       ],
       "review": {
-        "step": 0,
-        "due": 12,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 0
+        "step": 2,
+        "due": 21,
+        "streak": 2,
+        "lastCorrect": 18,
+        "next": 2
       }
     },
     {
@@ -396,11 +4207,11 @@
         "b75897e6-dbef-4695-82db-c77e40520c6a"
       ],
       "review": {
-        "step": 0,
-        "due": 12,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 0
+        "step": 2,
+        "due": 21,
+        "streak": 2,
+        "lastCorrect": 18,
+        "next": 3
       }
     },
     {
@@ -431,11 +4242,11 @@
         "b75897e6-dbef-4695-82db-c77e40520c6a"
       ],
       "review": {
-        "step": 0,
-        "due": 12,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 0
+        "step": 2,
+        "due": 21,
+        "streak": 2,
+        "lastCorrect": 18,
+        "next": 2
       }
     },
     {
@@ -465,11 +4276,11 @@
         "b75897e6-dbef-4695-82db-c77e40520c6a"
       ],
       "review": {
-        "step": 0,
-        "due": 12,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 0
+        "step": 2,
+        "due": 21,
+        "streak": 2,
+        "lastCorrect": 18,
+        "next": 2
       }
     },
     {
@@ -499,11 +4310,11 @@
         "b75897e6-dbef-4695-82db-c77e40520c6a"
       ],
       "review": {
-        "step": 0,
-        "due": 12,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 0
+        "step": 2,
+        "due": 21,
+        "streak": 2,
+        "lastCorrect": 18,
+        "next": 2
       }
     },
     {
@@ -533,11 +4344,11 @@
         "b75897e6-dbef-4695-82db-c77e40520c6a"
       ],
       "review": {
-        "step": 0,
-        "due": 12,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 0
+        "step": 2,
+        "due": 23,
+        "streak": 2,
+        "lastCorrect": 20,
+        "next": 4
       }
     },
     {
@@ -885,11 +4696,11 @@
       ],
       "state": "learning",
       "review": {
-        "step": 0,
-        "due": 11,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 1
+        "step": 1,
+        "due": 21,
+        "streak": 1,
+        "lastCorrect": 20,
+        "next": 6
       }
     },
     {
@@ -1035,11 +4846,11 @@
       },
       "state": "learning",
       "review": {
-        "step": 0,
-        "due": 11,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 1
+        "step": 1,
+        "due": 21,
+        "streak": 1,
+        "lastCorrect": 20,
+        "next": 7
       }
     },
     {
@@ -1301,13 +5112,13 @@
         "gerund": "saliendo",
         "participle": "salido"
       },
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 1,
-        "due": 12,
-        "streak": 1,
-        "lastCorrect": 11,
-        "next": 1
+        "step": 3,
+        "due": 25,
+        "streak": 3,
+        "lastCorrect": 18,
+        "next": 3
       }
     },
     {
@@ -1458,10 +5269,10 @@
       "state": "learning",
       "review": {
         "step": 0,
-        "due": 11,
+        "due": 20,
         "streak": 0,
         "lastCorrect": null,
-        "next": 1
+        "next": 6
       }
     },
     {
@@ -2031,13 +5842,13 @@
           "points out a contradiction (and often implies that it's obvious or that it's easy to find out about)"
         ]
       },
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 1,
-        "due": 12,
-        "streak": 1,
-        "lastCorrect": 11,
-        "next": 1
+        "step": 3,
+        "due": 25,
+        "streak": 3,
+        "lastCorrect": 18,
+        "next": 3
       }
     },
     {
@@ -2156,7 +5967,7 @@
         "participle": "mantenido"
       },
       "state": "new",
-      "touched": 8
+      "touched": 20
     },
     {
       "id": "3efc798c-1df5-4dc9-847e-89b2dcd31563",
@@ -2238,10 +6049,10 @@
       "state": "learning",
       "review": {
         "step": 0,
-        "due": 12,
+        "due": 20,
         "streak": 0,
         "lastCorrect": null,
-        "next": 0
+        "next": 3
       }
     },
     {
@@ -2849,42 +6660,6 @@
       "touched": 6
     },
     {
-      "id": "77b51b0e-b269-4152-948d-8603c4099949",
-      "es": "mismo",
-      "key": "mismo",
-      "auto": "",
-      "autoState": "none",
-      "gloss": "que te parece si salimos despues de clases",
-      "pos": "adjective",
-      "notes": "",
-      "createdAt": 1791314851165,
-      "updatedAt": 1792693042640,
-      "dict": {
-        "headword": "mismo",
-        "pos": "adj",
-        "senses": [
-          "same; identical; one and the same; indicates that the two compared noun clauses both represent the one thing",
-          "similar; alike; practically identical; indicates that the two compared noun clauses have one or more matching qualities",
-          "self; emphasizes the identity or singularity of the modified noun phrase",
-          "own; emphasizes the owner or the exclusivity of ownership in a noun phrase with a possessive pronoun",
-          "(adverb) right, exactly, immediately"
-        ]
-      },
-      "forms": [
-        "misma",
-        "mismos",
-        "mismas"
-      ],
-      "state": "learning",
-      "review": {
-        "step": 0,
-        "due": 11,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 1
-      }
-    },
-    {
       "id": "9b16c1cf-95d8-427a-bdfd-c93abd63c9f1",
       "es": "lugar",
       "key": "lugar",
@@ -2906,13 +6681,13 @@
       "forms": [
         "lugares"
       ],
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 1,
-        "due": 12,
-        "streak": 1,
-        "lastCorrect": 11,
-        "next": 1
+        "step": 3,
+        "due": 25,
+        "streak": 3,
+        "lastCorrect": 18,
+        "next": 3
       }
     },
     {
@@ -3030,8 +6805,14 @@
         "gerund": "encontrando",
         "participle": "encontrado"
       },
-      "state": "new",
-      "touched": 6
+      "state": "learning",
+      "review": {
+        "step": 2,
+        "due": 22,
+        "streak": 2,
+        "lastCorrect": 19,
+        "next": 2
+      }
     },
     {
       "id": "98cf0e6a-d4de-4051-a3dd-3f67bc51acb0",
@@ -3105,14 +6886,8 @@
       "forms": [
         "bondades"
       ],
-      "state": "learning",
-      "review": {
-        "step": 0,
-        "due": 11,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 2
-      }
+      "state": "new",
+      "touched": 18
     },
     {
       "id": "23bf80f7-f559-4858-993c-fbdb8510e592",
@@ -3194,7 +6969,7 @@
         "calidades"
       ],
       "state": "new",
-      "touched": 6
+      "touched": 20
     },
     {
       "id": "9841d2f0-8aeb-4ca0-b64f-c28025b1d807",
@@ -3273,10 +7048,10 @@
       "state": "learning",
       "review": {
         "step": 1,
-        "due": 12,
+        "due": 21,
         "streak": 1,
-        "lastCorrect": 11,
-        "next": 1
+        "lastCorrect": 20,
+        "next": 4
       }
     },
     {
@@ -3370,11 +7145,11 @@
       "updatedAt": 1790156138522,
       "state": "learning",
       "review": {
-        "step": 0,
-        "due": 11,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 1
+        "step": 2,
+        "due": 21,
+        "streak": 2,
+        "lastCorrect": 18,
+        "next": 3
       }
     },
     {
@@ -3491,13 +7266,13 @@
           ]
         }
       },
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 1,
-        "due": 12,
-        "streak": 1,
-        "lastCorrect": 11,
-        "next": 1
+        "step": 3,
+        "due": 25,
+        "streak": 3,
+        "lastCorrect": 18,
+        "next": 3
       }
     },
     {
@@ -3650,10 +7425,10 @@
       "state": "learning",
       "review": {
         "step": 0,
-        "due": 11,
+        "due": 20,
         "streak": 0,
         "lastCorrect": null,
-        "next": 1
+        "next": 8
       }
     },
     {
@@ -3714,14 +7489,8 @@
           ]
         }
       },
-      "state": "learning",
-      "review": {
-        "step": 0,
-        "due": 11,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 1
-      }
+      "state": "new",
+      "touched": 18
     },
     {
       "id": "98e0d869-6fc9-41d7-9405-2594d6ca22f5",
@@ -3737,10 +7506,10 @@
       "state": "learning",
       "review": {
         "step": 0,
-        "due": 11,
+        "due": 20,
         "streak": 0,
         "lastCorrect": null,
-        "next": 1
+        "next": 6
       }
     },
     {
@@ -3811,7 +7580,7 @@
       "createdAt": 1790143893736,
       "updatedAt": 1790143895262,
       "state": "new",
-      "touched": 5
+      "touched": 20
     },
     {
       "id": "78633210-2018-44b8-bc83-6ba97d5e35e0",
@@ -3974,13 +7743,13 @@
           ]
         }
       },
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 1,
-        "due": 12,
-        "streak": 1,
-        "lastCorrect": 11,
-        "next": 1
+        "step": 3,
+        "due": 25,
+        "streak": 3,
+        "lastCorrect": 18,
+        "next": 3
       }
     },
     {
@@ -4071,11 +7840,11 @@
       "updatedAt": 1790083258752,
       "state": "learning",
       "review": {
-        "step": 0,
-        "due": 11,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 2
+        "step": 1,
+        "due": 21,
+        "streak": 1,
+        "lastCorrect": 20,
+        "next": 7
       }
     },
     {
@@ -4152,11 +7921,11 @@
       "updatedAt": 1790079492784,
       "state": "learning",
       "review": {
-        "step": 0,
-        "due": 11,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 1
+        "step": 2,
+        "due": 22,
+        "streak": 2,
+        "lastCorrect": 19,
+        "next": 6
       }
     },
     {
@@ -4273,8 +8042,14 @@
       "notes": "",
       "createdAt": 1789742009223,
       "updatedAt": 1789742010396,
-      "state": "new",
-      "touched": 3
+      "state": "learning",
+      "review": {
+        "step": 0,
+        "due": 20,
+        "streak": 0,
+        "lastCorrect": null,
+        "next": 0
+      }
     },
     {
       "id": "3ba22a85-6a1c-4da8-b1e2-7c264efd778d",
@@ -4334,8 +8109,14 @@
           ]
         }
       },
-      "state": "new",
-      "touched": 3
+      "state": "learning",
+      "review": {
+        "step": 0,
+        "due": 20,
+        "streak": 0,
+        "lastCorrect": null,
+        "next": 0
+      }
     },
     {
       "id": "261b36a2-a3a3-4cb0-a7c8-5b8f8df94963",
@@ -4400,11 +8181,11 @@
         "2d7a252f-01e6-45d5-86b8-d9e9b9a1b5da"
       ],
       "review": {
-        "step": 0,
-        "due": 13,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 0
+        "step": 1,
+        "due": 21,
+        "streak": 1,
+        "lastCorrect": 20,
+        "next": 5
       }
     },
     {
@@ -4535,11 +8316,11 @@
       },
       "state": "learning",
       "review": {
-        "step": 0,
-        "due": 11,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 2
+        "step": 2,
+        "due": 21,
+        "streak": 2,
+        "lastCorrect": 18,
+        "next": 5
       },
       "groupIds": [
         "2d7a252f-01e6-45d5-86b8-d9e9b9a1b5da"
@@ -4598,14 +8379,8 @@
       "notes": "",
       "createdAt": 1789736512487,
       "updatedAt": 1789736530451,
-      "state": "learning",
-      "review": {
-        "step": 0,
-        "due": 11,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 2
-      }
+      "state": "new",
+      "touched": 18
     },
     {
       "id": "562ec1dd-f7bc-4983-89ed-3889555ca1ba",
@@ -4632,14 +8407,8 @@
       "notes": "",
       "createdAt": 1789736413872,
       "updatedAt": 1789736415467,
-      "state": "learning",
-      "review": {
-        "step": 0,
-        "due": 11,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 1
-      }
+      "state": "new",
+      "touched": 18
     },
     {
       "id": "583303d2-3dc5-46a1-ad8a-dca9c2242c69",
@@ -4702,10 +8471,10 @@
       "state": "learning",
       "review": {
         "step": 0,
-        "due": 11,
+        "due": 20,
         "streak": 0,
         "lastCorrect": null,
-        "next": 1
+        "next": 7
       }
     },
     {
@@ -4883,8 +8652,14 @@
           ]
         }
       },
-      "state": "new",
-      "touched": 3
+      "state": "learning",
+      "review": {
+        "step": 0,
+        "due": 20,
+        "streak": 0,
+        "lastCorrect": null,
+        "next": 2
+      }
     },
     {
       "id": "3cbb2340-444e-48bd-960c-e8bca96f66a3",
@@ -4897,14 +8672,8 @@
       "notes": "",
       "createdAt": 1789735353633,
       "updatedAt": 1789735392210,
-      "state": "learning",
-      "review": {
-        "step": 0,
-        "due": 11,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 2
-      }
+      "state": "new",
+      "touched": 12
     },
     {
       "id": "583d6987-623e-43c0-9546-eae31cc0984b",
@@ -4917,8 +8686,14 @@
       "notes": "",
       "createdAt": 1789735237957,
       "updatedAt": 1789735244339,
-      "state": "new",
-      "touched": 3
+      "state": "learning",
+      "review": {
+        "step": 0,
+        "due": 20,
+        "streak": 0,
+        "lastCorrect": null,
+        "next": 2
+      }
     },
     {
       "id": "9aee6f91-ca47-4564-9917-11b488d90523",
@@ -5008,11 +8783,11 @@
       "updatedAt": 1789734613567,
       "state": "learning",
       "review": {
-        "step": 1,
-        "due": 12,
-        "streak": 1,
-        "lastCorrect": 11,
-        "next": 1
+        "step": 0,
+        "due": 20,
+        "streak": 0,
+        "lastCorrect": null,
+        "next": 8
       }
     },
     {
@@ -5073,34 +8848,8 @@
           ]
         }
       },
-      "state": "learning",
-      "review": {
-        "step": 0,
-        "due": 11,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 2
-      }
-    },
-    {
-      "id": "579c7023-b013-4b91-badd-100a2593f468",
-      "es": "el palcer",
-      "key": "palcer",
-      "auto": "the palcer",
-      "autoState": "ok",
-      "gloss": "",
-      "pos": "noun",
-      "notes": "",
-      "createdAt": 1789734444362,
-      "updatedAt": 1789734457316,
-      "state": "learning",
-      "review": {
-        "step": 0,
-        "due": 11,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 2
-      }
+      "state": "new",
+      "touched": 12
     },
     {
       "id": "19228eb7-a3f5-4a16-986a-ceaf93937725",
@@ -5162,11 +8911,11 @@
       },
       "state": "learning",
       "review": {
-        "step": 0,
-        "due": 11,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 1
+        "step": 2,
+        "due": 21,
+        "streak": 2,
+        "lastCorrect": 18,
+        "next": 3
       }
     },
     {
@@ -5227,8 +8976,14 @@
           ]
         }
       },
-      "state": "new",
-      "touched": 3
+      "state": "learning",
+      "review": {
+        "step": 2,
+        "due": 22,
+        "streak": 2,
+        "lastCorrect": 19,
+        "next": 2
+      }
     },
     {
       "id": "38246039-c571-43ad-a843-562e6f579a2c",
@@ -5447,11 +9202,11 @@
       },
       "state": "learning",
       "review": {
-        "step": 1,
-        "due": 12,
-        "streak": 1,
-        "lastCorrect": 11,
-        "next": 1
+        "step": 2,
+        "due": 21,
+        "streak": 2,
+        "lastCorrect": 18,
+        "next": 4
       }
     },
     {
@@ -5467,11 +9222,11 @@
       "updatedAt": 1790144473132,
       "state": "learning",
       "review": {
-        "step": 1,
-        "due": 12,
-        "streak": 1,
-        "lastCorrect": 11,
-        "next": 1
+        "step": 2,
+        "due": 21,
+        "streak": 2,
+        "lastCorrect": 18,
+        "next": 4
       }
     },
     {
@@ -5485,13 +9240,13 @@
       "notes": "",
       "createdAt": 1789648585515,
       "updatedAt": 1789735392210,
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 1,
-        "due": 12,
-        "streak": 1,
-        "lastCorrect": 11,
-        "next": 1
+        "step": 3,
+        "due": 25,
+        "streak": 3,
+        "lastCorrect": 18,
+        "next": 3
       }
     },
     {
@@ -5629,11 +9384,11 @@
       },
       "state": "learning",
       "review": {
-        "step": 1,
-        "due": 12,
-        "streak": 1,
-        "lastCorrect": 11,
-        "next": 1
+        "step": 0,
+        "due": 20,
+        "streak": 0,
+        "lastCorrect": null,
+        "next": 5
       }
     },
     {
@@ -5647,13 +9402,13 @@
       "notes": "",
       "createdAt": 1789646556547,
       "updatedAt": 1789734457316,
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 1,
-        "due": 12,
-        "streak": 1,
-        "lastCorrect": 11,
-        "next": 1
+        "step": 3,
+        "due": 25,
+        "streak": 3,
+        "lastCorrect": 18,
+        "next": 3
       }
     },
     {
@@ -5710,7 +9465,7 @@
       "createdAt": 1789646124457,
       "updatedAt": 1789646125697,
       "state": "new",
-      "touched": 2
+      "touched": 18
     },
     {
       "id": "084592e2-530e-48eb-aa3a-b88a20fc8eec",
@@ -5723,13 +9478,13 @@
       "notes": "",
       "createdAt": 1789643150128,
       "updatedAt": 1790144396885,
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 1,
-        "due": 12,
-        "streak": 1,
-        "lastCorrect": 11,
-        "next": 1
+        "step": 3,
+        "due": 25,
+        "streak": 3,
+        "lastCorrect": 18,
+        "next": 3
       }
     },
     {
@@ -5855,11 +9610,11 @@
       },
       "state": "learning",
       "review": {
-        "step": 1,
-        "due": 12,
-        "streak": 1,
-        "lastCorrect": 11,
-        "next": 1
+        "step": 2,
+        "due": 23,
+        "streak": 2,
+        "lastCorrect": 20,
+        "next": 4
       }
     },
     {
@@ -5964,11 +9719,11 @@
       "updatedAt": 1789642401107,
       "state": "learning",
       "review": {
-        "step": 0,
-        "due": 11,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 1
+        "step": 2,
+        "due": 22,
+        "streak": 2,
+        "lastCorrect": 19,
+        "next": 5
       }
     },
     {
@@ -6029,13 +9784,13 @@
           ]
         }
       },
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 1,
-        "due": 12,
-        "streak": 1,
-        "lastCorrect": 11,
-        "next": 1
+        "step": 3,
+        "due": 25,
+        "streak": 3,
+        "lastCorrect": 18,
+        "next": 3
       }
     },
     {
@@ -6049,14 +9804,8 @@
       "notes": "",
       "createdAt": 1789638759390,
       "updatedAt": 1789735392210,
-      "state": "learning",
-      "review": {
-        "step": 0,
-        "due": 11,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 2
-      }
+      "state": "new",
+      "touched": 18
     },
     {
       "id": "412c810c-1af3-4da3-96f0-45ab773508d2",
@@ -6069,14 +9818,8 @@
       "notes": "",
       "createdAt": 1789638748470,
       "updatedAt": 1789638808533,
-      "state": "learning",
-      "review": {
-        "step": 0,
-        "due": 11,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 1
-      }
+      "state": "new",
+      "touched": 12
     },
     {
       "id": "e6d0382d-caa8-4d0b-913e-d1593edd8fb3",
@@ -6089,13 +9832,13 @@
       "notes": "",
       "createdAt": 1789638677079,
       "updatedAt": 1789638686205,
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 1,
-        "due": 12,
-        "streak": 1,
-        "lastCorrect": 11,
-        "next": 1
+        "step": 3,
+        "due": 25,
+        "streak": 3,
+        "lastCorrect": 18,
+        "next": 3
       }
     },
     {
@@ -6111,11 +9854,11 @@
       "updatedAt": 1789638686205,
       "state": "learning",
       "review": {
-        "step": 0,
-        "due": 11,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 1
+        "step": 1,
+        "due": 21,
+        "streak": 1,
+        "lastCorrect": 20,
+        "next": 6
       }
     },
     {
@@ -6131,11 +9874,11 @@
       "updatedAt": 1789638563836,
       "state": "learning",
       "review": {
-        "step": 0,
-        "due": 11,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 1
+        "step": 2,
+        "due": 22,
+        "streak": 2,
+        "lastCorrect": 19,
+        "next": 5
       }
     },
     {
@@ -6151,11 +9894,11 @@
       "updatedAt": 1789638556665,
       "state": "learning",
       "review": {
-        "step": 1,
-        "due": 12,
-        "streak": 1,
-        "lastCorrect": 11,
-        "next": 1
+        "step": 0,
+        "due": 20,
+        "streak": 0,
+        "lastCorrect": null,
+        "next": 5
       }
     },
     {
@@ -6169,13 +9912,13 @@
       "notes": "",
       "createdAt": 1789638363399,
       "updatedAt": 1789638406757,
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 1,
-        "due": 12,
-        "streak": 1,
-        "lastCorrect": 11,
-        "next": 1
+        "step": 3,
+        "due": 25,
+        "streak": 3,
+        "lastCorrect": 18,
+        "next": 3
       }
     },
     {
@@ -6192,10 +9935,10 @@
       "state": "learning",
       "review": {
         "step": 0,
-        "due": 11,
+        "due": 20,
         "streak": 0,
         "lastCorrect": null,
-        "next": 1
+        "next": 0
       }
     },
     {
@@ -6223,13 +9966,13 @@
       "notes": "",
       "createdAt": 1789637451816,
       "updatedAt": 1789637461467,
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 1,
-        "due": 12,
-        "streak": 1,
-        "lastCorrect": 11,
-        "next": 1
+        "step": 3,
+        "due": 25,
+        "streak": 3,
+        "lastCorrect": 18,
+        "next": 3
       }
     },
     {
@@ -6290,14 +10033,8 @@
           ]
         }
       },
-      "state": "learning",
-      "review": {
-        "step": 0,
-        "due": 11,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 2
-      }
+      "state": "new",
+      "touched": 18
     },
     {
       "id": "bd814d3f-a222-46e1-9900-9f3f06ff56a7",
@@ -6310,14 +10047,8 @@
       "notes": "",
       "createdAt": 1789637297385,
       "updatedAt": 1789637378766,
-      "state": "learning",
-      "review": {
-        "step": 0,
-        "due": 11,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 2
-      }
+      "state": "new",
+      "touched": 18
     },
     {
       "id": "c8510e1c-c8ed-4b82-8384-0b02a7db921c",
@@ -6452,13 +10183,13 @@
           ]
         }
       },
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 1,
-        "due": 12,
-        "streak": 1,
-        "lastCorrect": 11,
-        "next": 1
+        "step": 3,
+        "due": 25,
+        "streak": 3,
+        "lastCorrect": 18,
+        "next": 3
       }
     },
     {
@@ -6474,11 +10205,11 @@
       "pos": "other",
       "state": "learning",
       "review": {
-        "step": 0,
-        "due": 11,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 1
+        "step": 2,
+        "due": 23,
+        "streak": 2,
+        "lastCorrect": 20,
+        "next": 4
       }
     },
     {
@@ -6492,13 +10223,13 @@
       "createdAt": 1789630427113,
       "updatedAt": 1789632536617,
       "pos": "other",
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 1,
-        "due": 12,
-        "streak": 1,
-        "lastCorrect": 11,
-        "next": 1
+        "step": 3,
+        "due": 25,
+        "streak": 3,
+        "lastCorrect": 18,
+        "next": 3
       }
     },
     {
@@ -6515,10 +10246,10 @@
       "state": "learning",
       "review": {
         "step": 0,
-        "due": 11,
+        "due": 20,
         "streak": 0,
         "lastCorrect": null,
-        "next": 1
+        "next": 6
       }
     },
     {
@@ -6579,8 +10310,14 @@
           ]
         }
       },
-      "state": "new",
-      "touched": 2
+      "state": "learning",
+      "review": {
+        "step": 1,
+        "due": 21,
+        "streak": 1,
+        "lastCorrect": 20,
+        "next": 1
+      }
     },
     {
       "id": "99009dbd-124e-4bd1-ab89-2a1436227866",
@@ -6703,13 +10440,13 @@
           ]
         }
       },
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 1,
-        "due": 12,
-        "streak": 1,
-        "lastCorrect": 11,
-        "next": 1
+        "step": 3,
+        "due": 25,
+        "streak": 3,
+        "lastCorrect": 18,
+        "next": 3
       }
     },
     {
@@ -6772,11 +10509,11 @@
       },
       "state": "learning",
       "review": {
-        "step": 1,
-        "due": 12,
-        "streak": 1,
-        "lastCorrect": 11,
-        "next": 1
+        "step": 2,
+        "due": 22,
+        "streak": 2,
+        "lastCorrect": 19,
+        "next": 4
       }
     },
     {
@@ -6853,11 +10590,11 @@
       },
       "state": "learning",
       "review": {
-        "step": 0,
-        "due": 11,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 1
+        "step": 2,
+        "due": 22,
+        "streak": 2,
+        "lastCorrect": 19,
+        "next": 5
       }
     },
     {
@@ -6976,13 +10713,13 @@
       "createdAt": 1789588187734,
       "updatedAt": 1789642393980,
       "pos": "other",
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 1,
-        "due": 12,
-        "streak": 1,
-        "lastCorrect": 11,
-        "next": 1
+        "step": 3,
+        "due": 25,
+        "streak": 3,
+        "lastCorrect": 18,
+        "next": 3
       }
     },
     {
@@ -7173,11 +10910,11 @@
       },
       "state": "learning",
       "review": {
-        "step": 0,
-        "due": 11,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 2
+        "step": 2,
+        "due": 23,
+        "streak": 2,
+        "lastCorrect": 20,
+        "next": 5
       },
       "groupIds": [
         "2d7a252f-01e6-45d5-86b8-d9e9b9a1b5da"
@@ -7241,13 +10978,13 @@
           ]
         }
       },
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 1,
-        "due": 12,
-        "streak": 1,
-        "lastCorrect": 11,
-        "next": 1
+        "step": 3,
+        "due": 25,
+        "streak": 3,
+        "lastCorrect": 18,
+        "next": 3
       }
     },
     {
@@ -7261,13 +10998,13 @@
       "createdAt": 1789587716689,
       "updatedAt": 1790079492784,
       "pos": "other",
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 1,
-        "due": 12,
-        "streak": 1,
-        "lastCorrect": 11,
-        "next": 1
+        "step": 3,
+        "due": 25,
+        "streak": 3,
+        "lastCorrect": 18,
+        "next": 3
       }
     },
     {
@@ -7281,13 +11018,13 @@
       "createdAt": 1789587709684,
       "updatedAt": 1790079492784,
       "pos": "other",
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 1,
-        "due": 12,
-        "streak": 1,
-        "lastCorrect": 11,
-        "next": 1
+        "step": 3,
+        "due": 25,
+        "streak": 3,
+        "lastCorrect": 18,
+        "next": 3
       }
     },
     {
@@ -7306,6 +11043,139 @@
     }
   ],
   "sentences": [
+    {
+      "id": "46883be5-0922-48d4-bf7c-6976e5baa699",
+      "text": "quiero devolver",
+      "source": "life",
+      "createdAt": 1795900654107,
+      "updatedAt": 1795900654107
+    },
+    {
+      "id": "9fcf60ad-0791-48c7-9b68-407e850fd1f7",
+      "text": "verdad o reto",
+      "source": "mlp",
+      "createdAt": 1795353195387,
+      "updatedAt": 1795353195387
+    },
+    {
+      "id": "65920c17-fb71-43c5-8854-34a09e4aac8e",
+      "text": "Mejor me quedo",
+      "source": "",
+      "createdAt": 1795352797134,
+      "updatedAt": 1795352797134
+    },
+    {
+      "id": "38ede199-d47c-47fa-9c90-3d45a338ed9d",
+      "text": "Me parece que tengo otro compromiso programado para esta noche.",
+      "source": "",
+      "createdAt": 1795352663113,
+      "updatedAt": 1795352663113
+    },
+    {
+      "id": "238b4051-144a-48e6-aceb-38c288a6bab1",
+      "text": "mil veces",
+      "source": "mlp",
+      "createdAt": 1795352401113,
+      "updatedAt": 1795352401113
+    },
+    {
+      "id": "90f6af70-ea9c-4fe9-bb93-f4899706b25a",
+      "text": "Eso no tiene sentido",
+      "source": "",
+      "createdAt": 1795352313286,
+      "updatedAt": 1795352313286
+    },
+    {
+      "id": "bd58b700-692b-41a0-aaf4-0900d02e3e5d",
+      "text": "No distingues lo que sirve, ni aunquete muerda",
+      "source": "mlp",
+      "createdAt": 1795352294439,
+      "updatedAt": 1795352294439
+    },
+    {
+      "id": "b1fa20db-493c-4917-80c5-54f61157183a",
+      "text": "Mientras yo termino",
+      "source": "mlp",
+      "createdAt": 1795352096457,
+      "updatedAt": 1795352096457
+    },
+    {
+      "id": "6ba0402b-2e2f-412d-a426-23c11ba56f89",
+      "text": "Mi hermosa melena",
+      "source": "mlp",
+      "createdAt": 1795352001178,
+      "updatedAt": 1795352010777
+    },
+    {
+      "id": "742f74b4-6fa3-46dd-9e26-6ce3ed6ad4ec",
+      "text": "Si no contramas los ramas sueltas para que no caigan a alguien.",
+      "source": "mlp",
+      "createdAt": 1795351876171,
+      "updatedAt": 1795351876171
+    },
+    {
+      "id": "332d8b2f-1887-450b-a9fe-f02b46c66add",
+      "text": "Guerra de ponies",
+      "source": "",
+      "createdAt": 1795351654043,
+      "updatedAt": 1795351654043
+    },
+    {
+      "id": "60372007-33a5-4f43-a37d-d0b8daaf906f",
+      "text": "Entonces, ¿cómo puedes encontrar a una novia \nque realmente valga la pena?",
+      "source": "",
+      "createdAt": 1794747167800,
+      "updatedAt": 1794747167800
+    },
+    {
+      "id": "62ecfd0d-e920-4c40-9ca1-2fb19c5f5872",
+      "text": "para ti mismo",
+      "source": "",
+      "createdAt": 1794746201558,
+      "updatedAt": 1794746201558
+    },
+    {
+      "id": "0bc5309d-6a49-4202-a5b1-467456219f71",
+      "text": "Lo primero que debes entender es que si no \npuedes conseguir una novia, entonces hay algo que no estás haciendo bien.",
+      "source": "",
+      "createdAt": 1794745982523,
+      "updatedAt": 1794745982523
+    },
+    {
+      "id": "d19140fa-73ce-4c4a-8182-ddbcdab2094f",
+      "text": "Déjame decirte que te estás mintiendo, \ny lo sabes",
+      "source": "wise man",
+      "createdAt": 1794745838471,
+      "updatedAt": 1794745838471
+    },
+    {
+      "id": "6e1a544d-f9c8-4802-8a6a-8ece7be4a343",
+      "text": "No hacen ejercicio, no ganan dinero, no tienen amigos",
+      "source": "wise man",
+      "createdAt": 1794745526514,
+      "updatedAt": 1794745526514
+    },
+    {
+      "id": "4e953fc0-a6e6-4c09-be2d-a58f3302ee5c",
+      "text": "Porque no pueden acercarse a las chicas en la vida real.",
+      "source": "",
+      "createdAt": 1794745497374,
+      "updatedAt": 1794745497374
+    },
+    {
+      "id": "fc924564-7edf-4b44-8f18-b1d3673e1af4",
+      "text": "Estamos en una época en la que muchos hombres \nestán perdiendo la capacidad de relacionarse",
+      "source": "",
+      "createdAt": 1794745418970,
+      "updatedAt": 1794745418970
+    },
+    {
+      "id": "9562a654-e72a-472b-90c0-d54b0f8c78ae",
+      "text": "tienes tres deseos",
+      "source": "",
+      "createdAt": 1794310371062,
+      "updatedAt": 1794310371062
+    },
     {
       "id": "ef505ea2-2b4d-4eb7-b4e2-037963996f7d",
       "text": "en la calle siguiente",
@@ -7624,11 +11494,6 @@
   ],
   "links": [
     {
-      "wordId": "579c7023-b013-4b91-badd-100a2593f468",
-      "sentenceId": "7d071726-ee01-493b-9332-84a336b2b3f0",
-      "kind": "manual"
-    },
-    {
       "wordId": "bc33c041-8935-4e58-b0f4-56bb37778aad",
       "sentenceId": "4e166df0-b9bc-4f97-bb2b-216a434f588d",
       "kind": "manual"
@@ -7636,6 +11501,16 @@
     {
       "wordId": "700f6a88-c098-4623-a115-061037269a04",
       "sentenceId": "ef505ea2-2b4d-4eb7-b4e2-037963996f7d",
+      "kind": "manual"
+    },
+    {
+      "wordId": "f1b4aa23-b921-4906-86c9-d305e00ac68c",
+      "sentenceId": "4e953fc0-a6e6-4c09-be2d-a58f3302ee5c",
+      "kind": "manual"
+    },
+    {
+      "wordId": "aa5a4110-34b3-4679-9a6c-1912742b18b0",
+      "sentenceId": "d19140fa-73ce-4c4a-8182-ddbcdab2094f",
       "kind": "manual"
     }
   ],
@@ -7652,9 +11527,22 @@
     "2026-10-26",
     "2026-11-03",
     "2026-11-04",
-    "2026-11-05"
+    "2026-11-05",
+    "2026-11-10",
+    "2026-11-11",
+    "2026-11-15",
+    "2026-11-16",
+    "2026-11-22",
+    "2026-11-28",
+    "2026-12-02"
   ],
   "groups": [
+    {
+      "id": "289ff5f9-d485-42d0-a9b6-d5e0bb080fe1",
+      "note": "",
+      "createdAt": 1795900712484,
+      "updatedAt": 1795900966643
+    },
     {
       "id": "2d7a252f-01e6-45d5-86b8-d9e9b9a1b5da",
       "note": "",
@@ -7667,5 +11555,6 @@
       "createdAt": 1793823690222,
       "updatedAt": 1793823699761
     }
-  ]
+  ],
+  "settings": {}
 }
