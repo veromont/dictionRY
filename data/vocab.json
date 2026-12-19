@@ -2,6 +2,477 @@
   "version": 2,
   "words": [
     {
+      "id": "2905a4e7-9925-472f-8fa3-e70a5f0391c7",
+      "es": "tierno",
+      "key": "tierno",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "adjective",
+      "notes": "",
+      "state": "new",
+      "touched": 23,
+      "createdAt": 1797163930112,
+      "updatedAt": 1797163930112,
+      "dict": {
+        "headword": "tierno",
+        "pos": "adj",
+        "senses": [
+          "tender, affectionate",
+          "soft, delicate, cuddly",
+          "tender, young",
+          "tender (meat, etc.)",
+          "green, unripe (vegetables)"
+        ]
+      },
+      "forms": [
+        "tierna",
+        "tiernos",
+        "tiernas"
+      ]
+    },
+    {
+      "id": "afea5fe1-a305-4d0f-83a7-c632231bc1b6",
+      "es": "recordar",
+      "key": "recordar",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "verb",
+      "notes": "",
+      "state": "new",
+      "touched": 23,
+      "createdAt": 1797163870287,
+      "updatedAt": 1797163870287,
+      "dict": {
+        "headword": "recordar",
+        "pos": "verb",
+        "senses": [
+          "to remember, to recollect",
+          "to remember",
+          "to recall, remind of",
+          "to remind",
+          "to wake up"
+        ]
+      },
+      "conj": {
+        "present": {
+          "source": "dictionary",
+          "forms": [
+            "recuerdo",
+            "recuerdas",
+            "recuerda",
+            "recordamos",
+            "recordáis",
+            "recuerdan"
+          ]
+        },
+        "preterite": {
+          "source": "dictionary",
+          "forms": [
+            "recordé",
+            "recordaste",
+            "recordó",
+            "recordamos",
+            "recordasteis",
+            "recordaron"
+          ]
+        },
+        "imperfect": {
+          "source": "dictionary",
+          "forms": [
+            "recordaba",
+            "recordabas",
+            "recordaba",
+            "recordábamos",
+            "recordabais",
+            "recordaban"
+          ]
+        },
+        "future": {
+          "source": "dictionary",
+          "forms": [
+            "recordaré",
+            "recordarás",
+            "recordará",
+            "recordaremos",
+            "recordaréis",
+            "recordarán"
+          ]
+        },
+        "conditional": {
+          "source": "dictionary",
+          "forms": [
+            "recordaría",
+            "recordarías",
+            "recordaría",
+            "recordaríamos",
+            "recordaríais",
+            "recordarían"
+          ]
+        },
+        "subjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "recuerde",
+            "recuerdes",
+            "recuerde",
+            "recordemos",
+            "recordéis",
+            "recuerden"
+          ]
+        },
+        "imperfectSubjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "recordara",
+            "recordaras",
+            "recordara",
+            "recordáramos",
+            "recordarais",
+            "recordaran"
+          ]
+        },
+        "imperative": {
+          "source": "dictionary",
+          "forms": [
+            "",
+            "recuerda",
+            "recuerde",
+            "recordemos",
+            "recordad",
+            "recuerden"
+          ]
+        },
+        "gerund": "recordando",
+        "participle": "recordado"
+      }
+    },
+    {
+      "id": "db3c27b4-3a32-44ed-b3f2-8d8ec26500ad",
+      "es": "fechar",
+      "key": "fechar",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "verb",
+      "notes": "",
+      "state": "new",
+      "touched": 23,
+      "createdAt": 1797155415379,
+      "updatedAt": 1797155415380,
+      "dict": {
+        "headword": "fechar",
+        "pos": "verb",
+        "senses": [
+          "to date (determine when something happened)"
+        ]
+      },
+      "conj": {
+        "present": {
+          "source": "dictionary",
+          "forms": [
+            "fecho",
+            "fechas",
+            "fecha",
+            "fechamos",
+            "fecháis",
+            "fechan"
+          ]
+        },
+        "preterite": {
+          "source": "dictionary",
+          "forms": [
+            "feché",
+            "fechaste",
+            "fechó",
+            "fechamos",
+            "fechasteis",
+            "fecharon"
+          ]
+        },
+        "imperfect": {
+          "source": "dictionary",
+          "forms": [
+            "fechaba",
+            "fechabas",
+            "fechaba",
+            "fechábamos",
+            "fechabais",
+            "fechaban"
+          ]
+        },
+        "future": {
+          "source": "dictionary",
+          "forms": [
+            "fecharé",
+            "fecharás",
+            "fechará",
+            "fecharemos",
+            "fecharéis",
+            "fecharán"
+          ]
+        },
+        "conditional": {
+          "source": "dictionary",
+          "forms": [
+            "fecharía",
+            "fecharías",
+            "fecharía",
+            "fecharíamos",
+            "fecharíais",
+            "fecharían"
+          ]
+        },
+        "subjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "feche",
+            "feches",
+            "feche",
+            "fechemos",
+            "fechéis",
+            "fechen"
+          ]
+        },
+        "imperfectSubjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "fechara",
+            "fecharas",
+            "fechara",
+            "fecháramos",
+            "fecharais",
+            "fecharan"
+          ]
+        },
+        "imperative": {
+          "source": "dictionary",
+          "forms": [
+            "",
+            "fecha",
+            "feche",
+            "fechemos",
+            "fechad",
+            "fechen"
+          ]
+        },
+        "gerund": "fechando",
+        "participle": "fechado"
+      }
+    },
+    {
+      "id": "a233d421-973e-4e55-9908-a4e949021efe",
+      "es": "bosque",
+      "key": "bosque",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "noun",
+      "notes": "",
+      "state": "new",
+      "touched": 21,
+      "createdAt": 1796768210101,
+      "updatedAt": 1796768210101,
+      "dict": {
+        "headword": "bosque",
+        "pos": "noun",
+        "senses": [
+          "forest"
+        ]
+      },
+      "gender": "m",
+      "forms": [
+        "bosques"
+      ]
+    },
+    {
+      "id": "7c5390da-f399-4fb1-a138-fc2eac8b5a4c",
+      "es": "ocultar",
+      "key": "ocultar",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "verb",
+      "notes": "",
+      "state": "new",
+      "touched": 21,
+      "createdAt": 1796768088997,
+      "updatedAt": 1796768088997,
+      "dict": {
+        "headword": "ocultar",
+        "pos": "verb",
+        "senses": [
+          "to hide, to conceal",
+          "to obscure",
+          "to hide",
+          "to be hidden"
+        ]
+      },
+      "conj": {
+        "present": {
+          "source": "dictionary",
+          "forms": [
+            "oculto",
+            "ocultas",
+            "oculta",
+            "ocultamos",
+            "ocultáis",
+            "ocultan"
+          ]
+        },
+        "preterite": {
+          "source": "dictionary",
+          "forms": [
+            "oculté",
+            "ocultaste",
+            "ocultó",
+            "ocultamos",
+            "ocultasteis",
+            "ocultaron"
+          ]
+        },
+        "imperfect": {
+          "source": "dictionary",
+          "forms": [
+            "ocultaba",
+            "ocultabas",
+            "ocultaba",
+            "ocultábamos",
+            "ocultabais",
+            "ocultaban"
+          ]
+        },
+        "future": {
+          "source": "dictionary",
+          "forms": [
+            "ocultaré",
+            "ocultarás",
+            "ocultará",
+            "ocultaremos",
+            "ocultaréis",
+            "ocultarán"
+          ]
+        },
+        "conditional": {
+          "source": "dictionary",
+          "forms": [
+            "ocultaría",
+            "ocultarías",
+            "ocultaría",
+            "ocultaríamos",
+            "ocultaríais",
+            "ocultarían"
+          ]
+        },
+        "subjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "oculte",
+            "ocultes",
+            "oculte",
+            "ocultemos",
+            "ocultéis",
+            "oculten"
+          ]
+        },
+        "imperfectSubjunctive": {
+          "source": "dictionary",
+          "forms": [
+            "ocultara",
+            "ocultaras",
+            "ocultara",
+            "ocultáramos",
+            "ocultarais",
+            "ocultaran"
+          ]
+        },
+        "imperative": {
+          "source": "dictionary",
+          "forms": [
+            "",
+            "oculta",
+            "oculte",
+            "ocultemos",
+            "ocultad",
+            "oculten"
+          ]
+        },
+        "gerund": "ocultando",
+        "participle": "ocultado"
+      }
+    },
+    {
+      "id": "24865323-8434-4991-a1b9-3f6d5d39ece4",
+      "es": "suelo",
+      "key": "suelo",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "noun",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1796767558434,
+      "updatedAt": 1796767558434,
+      "dict": {
+        "headword": "suelo",
+        "pos": "noun",
+        "senses": [
+          "dirt, earth, ground, soil",
+          "floor, ground"
+        ]
+      },
+      "gender": "m",
+      "forms": [
+        "suelos"
+      ],
+      "groupIds": [
+        "ce842cb6-10ed-4611-840b-bc8cc3b9f79d"
+      ],
+      "review": {
+        "step": 1,
+        "due": 25,
+        "streak": 1,
+        "lastCorrect": 24,
+        "next": 3
+      }
+    },
+    {
+      "id": "111a4e0f-b437-43e6-b70a-9e3c52fa70b2",
+      "es": "sonido",
+      "key": "sonido",
+      "auto": "",
+      "autoState": "none",
+      "gloss": "",
+      "pos": "noun",
+      "notes": "",
+      "state": "learning",
+      "createdAt": 1796767172733,
+      "updatedAt": 1796767172733,
+      "dict": {
+        "headword": "sonido",
+        "pos": "noun",
+        "senses": [
+          "sound, noise",
+          "tone"
+        ]
+      },
+      "gender": "m",
+      "forms": [
+        "sonidos"
+      ],
+      "groupIds": [
+        "ce842cb6-10ed-4611-840b-bc8cc3b9f79d"
+      ],
+      "review": {
+        "step": 1,
+        "due": 25,
+        "streak": 1,
+        "lastCorrect": 24,
+        "next": 3
+      }
+    },
+    {
       "id": "465a7be3-67b2-497b-924e-577833ec3ac4",
       "es": "quince",
       "key": "quince",
@@ -468,7 +939,7 @@
       "gloss": "",
       "pos": "verb",
       "notes": "",
-      "state": "learning",
+      "state": "learned",
       "createdAt": 1795900624244,
       "updatedAt": 1795900624244,
       "dict": {
@@ -574,11 +1045,11 @@
         "participle": "devuelto"
       },
       "review": {
-        "step": 2,
-        "due": 23,
-        "streak": 2,
-        "lastCorrect": 20,
-        "next": 2
+        "step": 3,
+        "due": 30,
+        "streak": 3,
+        "lastCorrect": 23,
+        "next": 3
       }
     },
     {
@@ -607,11 +1078,11 @@
         "retos"
       ],
       "review": {
-        "step": 0,
-        "due": 20,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 2
+        "step": 2,
+        "due": 26,
+        "streak": 2,
+        "lastCorrect": 23,
+        "next": 6
       }
     },
     {
@@ -865,11 +1336,11 @@
         "invitadas"
       ],
       "review": {
-        "step": 0,
-        "due": 20,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 0
+        "step": 2,
+        "due": 25,
+        "streak": 2,
+        "lastCorrect": 22,
+        "next": 2
       }
     },
     {
@@ -916,11 +1387,11 @@
         ]
       },
       "review": {
-        "step": 0,
-        "due": 20,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 2
+        "step": 2,
+        "due": 25,
+        "streak": 2,
+        "lastCorrect": 22,
+        "next": 4
       }
     },
     {
@@ -955,10 +1426,10 @@
       ],
       "review": {
         "step": 1,
-        "due": 21,
+        "due": 25,
         "streak": 1,
-        "lastCorrect": 20,
-        "next": 1
+        "lastCorrect": 24,
+        "next": 5
       }
     },
     {
@@ -1076,11 +1547,11 @@
         "participle": "distinguido"
       },
       "review": {
-        "step": 0,
-        "due": 20,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 2
+        "step": 2,
+        "due": 26,
+        "streak": 2,
+        "lastCorrect": 23,
+        "next": 5
       }
     },
     {
@@ -1092,15 +1563,15 @@
       "gloss": "one that serves, something useful",
       "pos": "phrase",
       "notes": "Los que tomen, y los que sirven.",
-      "state": "learning",
+      "state": "learned",
       "createdAt": 1795352169187,
       "updatedAt": 1795352218945,
       "review": {
-        "step": 1,
-        "due": 21,
-        "streak": 1,
-        "lastCorrect": 20,
-        "next": 1
+        "step": 3,
+        "due": 31,
+        "streak": 3,
+        "lastCorrect": 24,
+        "next": 3
       }
     },
     {
@@ -1112,7 +1583,7 @@
       "gloss": "",
       "pos": "verb",
       "notes": "",
-      "state": "learning",
+      "state": "learned",
       "createdAt": 1795352147897,
       "updatedAt": 1795352147897,
       "dict": {
@@ -1220,11 +1691,11 @@
         "participle": "servido"
       },
       "review": {
-        "step": 1,
-        "due": 21,
-        "streak": 1,
-        "lastCorrect": 20,
-        "next": 1
+        "step": 3,
+        "due": 31,
+        "streak": 3,
+        "lastCorrect": 24,
+        "next": 3
       }
     },
     {
@@ -1389,11 +1860,11 @@
         "melenas"
       ],
       "review": {
-        "step": 2,
-        "due": 23,
-        "streak": 2,
-        "lastCorrect": 20,
-        "next": 2
+        "step": 1,
+        "due": 25,
+        "streak": 1,
+        "lastCorrect": 24,
+        "next": 4
       }
     },
     {
@@ -1405,7 +1876,7 @@
       "gloss": "",
       "pos": "noun",
       "notes": "",
-      "state": "learning",
+      "state": "new",
       "createdAt": 1795351817673,
       "updatedAt": 1795351817673,
       "dict": {
@@ -1420,13 +1891,7 @@
       "forms": [
         "sueltas"
       ],
-      "review": {
-        "step": 0,
-        "due": 20,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 2
-      }
+      "touched": 15
     },
     {
       "id": "43aefbc9-8cd5-4f91-8f78-489d54f04c8e",
@@ -1453,11 +1918,11 @@
         "ramas"
       ],
       "review": {
-        "step": 0,
-        "due": 20,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 2
+        "step": 2,
+        "due": 25,
+        "streak": 2,
+        "lastCorrect": 22,
+        "next": 4
       }
     },
     {
@@ -1652,11 +2117,11 @@
         "tuyas"
       ],
       "review": {
-        "step": 0,
-        "due": 20,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 0
+        "step": 2,
+        "due": 25,
+        "streak": 2,
+        "lastCorrect": 22,
+        "next": 2
       }
     },
     {
@@ -1686,11 +2151,11 @@
         "algunas"
       ],
       "review": {
-        "step": 0,
-        "due": 20,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 0
+        "step": 2,
+        "due": 26,
+        "streak": 2,
+        "lastCorrect": 23,
+        "next": 4
       }
     },
     {
@@ -1944,11 +2409,11 @@
         "guerras"
       ],
       "review": {
-        "step": 0,
-        "due": 20,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 2
+        "step": 2,
+        "due": 25,
+        "streak": 2,
+        "lastCorrect": 22,
+        "next": 4
       }
     },
     {
@@ -1960,7 +2425,7 @@
       "gloss": "ready",
       "pos": "adjective",
       "notes": "",
-      "state": "learning",
+      "state": "learned",
       "createdAt": 1794843675094,
       "updatedAt": 1794843684047,
       "dict": {
@@ -1980,11 +2445,11 @@
         "listas"
       ],
       "review": {
-        "step": 2,
-        "due": 23,
-        "streak": 2,
-        "lastCorrect": 20,
-        "next": 2
+        "step": 3,
+        "due": 30,
+        "streak": 3,
+        "lastCorrect": 23,
+        "next": 3
       }
     },
     {
@@ -1996,8 +2461,7 @@
       "gloss": "",
       "pos": "adjective",
       "notes": "",
-      "state": "new",
-      "touched": 17,
+      "state": "learning",
       "createdAt": 1794830142343,
       "updatedAt": 1794830142343,
       "dict": {
@@ -2012,7 +2476,14 @@
         "limpia",
         "limpios",
         "limpias"
-      ]
+      ],
+      "review": {
+        "step": 1,
+        "due": 25,
+        "streak": 1,
+        "lastCorrect": 24,
+        "next": 3
+      }
     },
     {
       "id": "7771a2db-049d-4e74-9043-16d4f19bf62a",
@@ -2023,7 +2494,7 @@
       "gloss": "",
       "pos": "verb",
       "notes": "",
-      "state": "learning",
+      "state": "learned",
       "createdAt": 1794829931866,
       "updatedAt": 1794829931866,
       "dict": {
@@ -2127,11 +2598,11 @@
         "participle": "guiñado"
       },
       "review": {
-        "step": 1,
-        "due": 21,
-        "streak": 1,
-        "lastCorrect": 20,
-        "next": 1
+        "step": 3,
+        "due": 31,
+        "streak": 3,
+        "lastCorrect": 24,
+        "next": 3
       }
     },
     {
@@ -2395,10 +2866,10 @@
       },
       "review": {
         "step": 0,
-        "due": 20,
+        "due": 24,
         "streak": 0,
         "lastCorrect": null,
-        "next": 3
+        "next": 7
       }
     },
     {
@@ -2410,7 +2881,7 @@
       "gloss": "",
       "pos": "noun",
       "notes": "",
-      "state": "learning",
+      "state": "learned",
       "createdAt": 1794747045055,
       "updatedAt": 1794747045055,
       "dict": {
@@ -2430,11 +2901,11 @@
         "penas"
       ],
       "review": {
-        "step": 2,
-        "due": 23,
-        "streak": 2,
-        "lastCorrect": 20,
-        "next": 3
+        "step": 3,
+        "due": 30,
+        "streak": 3,
+        "lastCorrect": 23,
+        "next": 4
       }
     },
     {
@@ -2639,11 +3110,11 @@
         "participle": "sentido"
       },
       "review": {
-        "step": 1,
-        "due": 21,
-        "streak": 1,
-        "lastCorrect": 20,
-        "next": 1
+        "step": 2,
+        "due": 25,
+        "streak": 2,
+        "lastCorrect": 22,
+        "next": 2
       }
     },
     {
@@ -2770,7 +3241,7 @@
       "gloss": "",
       "pos": "adjective",
       "notes": "",
-      "state": "learning",
+      "state": "learned",
       "createdAt": 1794746390348,
       "updatedAt": 1794746390348,
       "dict": {
@@ -2787,11 +3258,11 @@
         "suaves"
       ],
       "review": {
-        "step": 2,
-        "due": 23,
-        "streak": 2,
-        "lastCorrect": 20,
-        "next": 2
+        "step": 3,
+        "due": 30,
+        "streak": 3,
+        "lastCorrect": 23,
+        "next": 3
       }
     },
     {
@@ -2803,7 +3274,7 @@
       "gloss": "",
       "pos": "pronoun",
       "notes": "",
-      "state": "learning",
+      "state": "learned",
       "createdAt": 1794746036515,
       "updatedAt": 1794746036515,
       "dict": {
@@ -2815,11 +3286,11 @@
         ]
       },
       "review": {
-        "step": 1,
-        "due": 21,
-        "streak": 1,
-        "lastCorrect": 20,
-        "next": 1
+        "step": 3,
+        "due": 31,
+        "streak": 3,
+        "lastCorrect": 24,
+        "next": 3
       }
     },
     {
@@ -2849,11 +3320,11 @@
         "mochilas"
       ],
       "review": {
-        "step": 1,
-        "due": 21,
-        "streak": 1,
-        "lastCorrect": 20,
-        "next": 1
+        "step": 0,
+        "due": 24,
+        "streak": 0,
+        "lastCorrect": null,
+        "next": 3
       }
     },
     {
@@ -2865,7 +3336,7 @@
       "gloss": "",
       "pos": "verb",
       "notes": "",
-      "state": "learning",
+      "state": "new",
       "createdAt": 1794745944863,
       "updatedAt": 1794745944863,
       "dict": {
@@ -2972,13 +3443,7 @@
         "gerund": "consiguiendo",
         "participle": "conseguido"
       },
-      "review": {
-        "step": 0,
-        "due": 20,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 3
-      }
+      "touched": 14
     },
     {
       "id": "178dd5a0-0e9e-40a6-b3b3-4d62d2b0ed10",
@@ -3103,7 +3568,7 @@
       "gloss": "",
       "pos": "noun",
       "notes": "",
-      "state": "learning",
+      "state": "learned",
       "createdAt": 1794745675237,
       "updatedAt": 1794745675238,
       "dict": {
@@ -3125,11 +3590,11 @@
         "gordas"
       ],
       "review": {
-        "step": 1,
-        "due": 21,
-        "streak": 1,
-        "lastCorrect": 20,
-        "next": 1
+        "step": 3,
+        "due": 31,
+        "streak": 3,
+        "lastCorrect": 24,
+        "next": 3
       }
     },
     {
@@ -3259,7 +3724,7 @@
       "gloss": "",
       "pos": "noun",
       "notes": "",
-      "state": "learning",
+      "state": "learned",
       "createdAt": 1794745430547,
       "updatedAt": 1794745430547,
       "dict": {
@@ -3277,11 +3742,11 @@
         "capacidades"
       ],
       "review": {
-        "step": 2,
-        "due": 23,
-        "streak": 2,
-        "lastCorrect": 20,
-        "next": 2
+        "step": 3,
+        "due": 30,
+        "streak": 3,
+        "lastCorrect": 23,
+        "next": 3
       }
     },
     {
@@ -3313,11 +3778,11 @@
         "mismas"
       ],
       "review": {
-        "step": 0,
-        "due": 20,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 5
+        "step": 2,
+        "due": 25,
+        "streak": 2,
+        "lastCorrect": 22,
+        "next": 7
       }
     },
     {
@@ -3346,11 +3811,11 @@
         "filósofas"
       ],
       "review": {
-        "step": 1,
-        "due": 21,
-        "streak": 1,
-        "lastCorrect": 20,
-        "next": 1
+        "step": 0,
+        "due": 24,
+        "streak": 0,
+        "lastCorrect": null,
+        "next": 3
       }
     },
     {
@@ -3362,7 +3827,7 @@
       "gloss": "",
       "pos": "verb",
       "notes": "",
-      "state": "learning",
+      "state": "learned",
       "createdAt": 1794432153869,
       "updatedAt": 1794432153869,
       "dict": {
@@ -3465,11 +3930,11 @@
         "participle": "firmado"
       },
       "review": {
-        "step": 1,
-        "due": 21,
-        "streak": 1,
-        "lastCorrect": 20,
-        "next": 1
+        "step": 3,
+        "due": 31,
+        "streak": 3,
+        "lastCorrect": 24,
+        "next": 3
       }
     },
     {
@@ -3481,7 +3946,7 @@
       "gloss": "",
       "pos": "verb",
       "notes": "",
-      "state": "learning",
+      "state": "learned",
       "createdAt": 1794432132417,
       "updatedAt": 1794432132417,
       "dict": {
@@ -3586,11 +4051,11 @@
         "participle": "encantado"
       },
       "review": {
-        "step": 2,
-        "due": 21,
-        "streak": 2,
-        "lastCorrect": 18,
-        "next": 2
+        "step": 3,
+        "due": 28,
+        "streak": 3,
+        "lastCorrect": 21,
+        "next": 3
       }
     },
     {
@@ -3602,7 +4067,7 @@
       "gloss": "",
       "pos": "noun",
       "notes": "",
-      "state": "learning",
+      "state": "learned",
       "createdAt": 1794432088930,
       "updatedAt": 1794432088931,
       "dict": {
@@ -3619,11 +4084,11 @@
         "palabras"
       ],
       "review": {
-        "step": 1,
-        "due": 21,
-        "streak": 1,
-        "lastCorrect": 20,
-        "next": 1
+        "step": 3,
+        "due": 31,
+        "streak": 3,
+        "lastCorrect": 24,
+        "next": 3
       }
     },
     {
@@ -3656,11 +4121,11 @@
         "dichas"
       ],
       "review": {
-        "step": 1,
-        "due": 21,
-        "streak": 1,
-        "lastCorrect": 20,
-        "next": 1
+        "step": 2,
+        "due": 25,
+        "streak": 2,
+        "lastCorrect": 22,
+        "next": 2
       }
     },
     {
@@ -3805,11 +4270,11 @@
         "deseos"
       ],
       "review": {
-        "step": 0,
-        "due": 20,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 3
+        "step": 2,
+        "due": 25,
+        "streak": 2,
+        "lastCorrect": 22,
+        "next": 6
       }
     },
     {
@@ -3930,11 +4395,11 @@
         "2d7a252f-01e6-45d5-86b8-d9e9b9a1b5da"
       ],
       "review": {
-        "step": 2,
-        "due": 21,
-        "streak": 2,
-        "lastCorrect": 18,
-        "next": 3
+        "step": 3,
+        "due": 28,
+        "streak": 3,
+        "lastCorrect": 21,
+        "next": 4
       }
     },
     {
@@ -3946,7 +4411,7 @@
       "gloss": "",
       "pos": "noun",
       "notes": "",
-      "state": "learning",
+      "state": "learned",
       "createdAt": 1793823690221,
       "updatedAt": 1793823690221,
       "dict": {
@@ -3964,11 +4429,11 @@
         "b75897e6-dbef-4695-82db-c77e40520c6a"
       ],
       "review": {
-        "step": 2,
-        "due": 21,
-        "streak": 2,
-        "lastCorrect": 18,
-        "next": 2
+        "step": 4,
+        "due": 42,
+        "streak": 3,
+        "lastCorrect": 21,
+        "next": 3
       }
     },
     {
@@ -3980,7 +4445,7 @@
       "gloss": "",
       "pos": "noun",
       "notes": "",
-      "state": "learning",
+      "state": "learned",
       "createdAt": 1793823690221,
       "updatedAt": 1793823690221,
       "dict": {
@@ -3998,11 +4463,11 @@
         "b75897e6-dbef-4695-82db-c77e40520c6a"
       ],
       "review": {
-        "step": 2,
-        "due": 21,
-        "streak": 2,
-        "lastCorrect": 18,
-        "next": 2
+        "step": 4,
+        "due": 42,
+        "streak": 3,
+        "lastCorrect": 21,
+        "next": 3
       }
     },
     {
@@ -4014,7 +4479,7 @@
       "gloss": "",
       "pos": "noun",
       "notes": "",
-      "state": "learning",
+      "state": "learned",
       "createdAt": 1793823690221,
       "updatedAt": 1793823690221,
       "dict": {
@@ -4032,11 +4497,11 @@
         "b75897e6-dbef-4695-82db-c77e40520c6a"
       ],
       "review": {
-        "step": 2,
-        "due": 21,
-        "streak": 2,
-        "lastCorrect": 18,
-        "next": 2
+        "step": 4,
+        "due": 42,
+        "streak": 3,
+        "lastCorrect": 21,
+        "next": 3
       }
     },
     {
@@ -4048,7 +4513,7 @@
       "gloss": "",
       "pos": "noun",
       "notes": "",
-      "state": "learning",
+      "state": "learned",
       "createdAt": 1793823690221,
       "updatedAt": 1793823690221,
       "dict": {
@@ -4066,10 +4531,10 @@
         "b75897e6-dbef-4695-82db-c77e40520c6a"
       ],
       "review": {
-        "step": 2,
-        "due": 21,
-        "streak": 2,
-        "lastCorrect": 18,
+        "step": 4,
+        "due": 42,
+        "streak": 3,
+        "lastCorrect": 21,
         "next": 2
       }
     },
@@ -4082,7 +4547,7 @@
       "gloss": "",
       "pos": "noun",
       "notes": "",
-      "state": "learning",
+      "state": "learned",
       "createdAt": 1793823690221,
       "updatedAt": 1793823690221,
       "dict": {
@@ -4100,10 +4565,10 @@
         "b75897e6-dbef-4695-82db-c77e40520c6a"
       ],
       "review": {
-        "step": 2,
-        "due": 21,
-        "streak": 2,
-        "lastCorrect": 18,
+        "step": 4,
+        "due": 42,
+        "streak": 3,
+        "lastCorrect": 21,
         "next": 2
       }
     },
@@ -4116,7 +4581,7 @@
       "gloss": "",
       "pos": "noun",
       "notes": "",
-      "state": "learning",
+      "state": "learned",
       "createdAt": 1793823690221,
       "updatedAt": 1793823690221,
       "dict": {
@@ -4135,10 +4600,10 @@
         "b75897e6-dbef-4695-82db-c77e40520c6a"
       ],
       "review": {
-        "step": 2,
-        "due": 21,
-        "streak": 2,
-        "lastCorrect": 18,
+        "step": 4,
+        "due": 42,
+        "streak": 3,
+        "lastCorrect": 21,
         "next": 2
       }
     },
@@ -4151,7 +4616,7 @@
       "gloss": "",
       "pos": "noun",
       "notes": "",
-      "state": "learning",
+      "state": "learned",
       "createdAt": 1793823690221,
       "updatedAt": 1793823690221,
       "dict": {
@@ -4169,11 +4634,11 @@
         "b75897e6-dbef-4695-82db-c77e40520c6a"
       ],
       "review": {
-        "step": 2,
-        "due": 21,
-        "streak": 2,
-        "lastCorrect": 18,
-        "next": 2
+        "step": 4,
+        "due": 42,
+        "streak": 3,
+        "lastCorrect": 21,
+        "next": 3
       }
     },
     {
@@ -4185,7 +4650,7 @@
       "gloss": "",
       "pos": "noun",
       "notes": "",
-      "state": "learning",
+      "state": "learned",
       "createdAt": 1793823690221,
       "updatedAt": 1793823690221,
       "dict": {
@@ -4207,11 +4672,11 @@
         "b75897e6-dbef-4695-82db-c77e40520c6a"
       ],
       "review": {
-        "step": 2,
-        "due": 21,
-        "streak": 2,
-        "lastCorrect": 18,
-        "next": 3
+        "step": 4,
+        "due": 42,
+        "streak": 3,
+        "lastCorrect": 21,
+        "next": 4
       }
     },
     {
@@ -4223,7 +4688,7 @@
       "gloss": "",
       "pos": "noun",
       "notes": "",
-      "state": "learning",
+      "state": "learned",
       "createdAt": 1793823690221,
       "updatedAt": 1793823690221,
       "dict": {
@@ -4242,11 +4707,11 @@
         "b75897e6-dbef-4695-82db-c77e40520c6a"
       ],
       "review": {
-        "step": 2,
-        "due": 21,
-        "streak": 2,
-        "lastCorrect": 18,
-        "next": 2
+        "step": 4,
+        "due": 42,
+        "streak": 3,
+        "lastCorrect": 21,
+        "next": 3
       }
     },
     {
@@ -4258,7 +4723,7 @@
       "gloss": "",
       "pos": "noun",
       "notes": "",
-      "state": "learning",
+      "state": "learned",
       "createdAt": 1793823690221,
       "updatedAt": 1793823690221,
       "dict": {
@@ -4276,10 +4741,10 @@
         "b75897e6-dbef-4695-82db-c77e40520c6a"
       ],
       "review": {
-        "step": 2,
-        "due": 21,
-        "streak": 2,
-        "lastCorrect": 18,
+        "step": 4,
+        "due": 42,
+        "streak": 3,
+        "lastCorrect": 21,
         "next": 2
       }
     },
@@ -4292,7 +4757,7 @@
       "gloss": "",
       "pos": "noun",
       "notes": "",
-      "state": "learning",
+      "state": "learned",
       "createdAt": 1793823562526,
       "updatedAt": 1793823562526,
       "dict": {
@@ -4310,10 +4775,10 @@
         "b75897e6-dbef-4695-82db-c77e40520c6a"
       ],
       "review": {
-        "step": 2,
-        "due": 21,
-        "streak": 2,
-        "lastCorrect": 18,
+        "step": 4,
+        "due": 42,
+        "streak": 3,
+        "lastCorrect": 21,
         "next": 2
       }
     },
@@ -4326,7 +4791,7 @@
       "gloss": "",
       "pos": "noun",
       "notes": "",
-      "state": "learning",
+      "state": "learned",
       "createdAt": 1793823526915,
       "updatedAt": 1793823526915,
       "dict": {
@@ -4344,10 +4809,10 @@
         "b75897e6-dbef-4695-82db-c77e40520c6a"
       ],
       "review": {
-        "step": 2,
-        "due": 23,
-        "streak": 2,
-        "lastCorrect": 20,
+        "step": 4,
+        "due": 42,
+        "streak": 3,
+        "lastCorrect": 21,
         "next": 4
       }
     },
@@ -4696,11 +5161,11 @@
       ],
       "state": "learning",
       "review": {
-        "step": 1,
-        "due": 21,
-        "streak": 1,
-        "lastCorrect": 20,
-        "next": 6
+        "step": 0,
+        "due": 24,
+        "streak": 0,
+        "lastCorrect": null,
+        "next": 8
       }
     },
     {
@@ -4847,10 +5312,10 @@
       "state": "learning",
       "review": {
         "step": 1,
-        "due": 21,
+        "due": 25,
         "streak": 1,
-        "lastCorrect": 20,
-        "next": 7
+        "lastCorrect": 24,
+        "next": 11
       }
     },
     {
@@ -5146,8 +5611,14 @@
       "forms": [
         "bocados"
       ],
-      "state": "new",
-      "touched": 8
+      "state": "learning",
+      "review": {
+        "step": 1,
+        "due": 25,
+        "streak": 1,
+        "lastCorrect": 24,
+        "next": 1
+      }
     },
     {
       "id": "012542bb-328b-47a4-b279-43ab50fcf6a3",
@@ -5268,11 +5739,11 @@
       },
       "state": "learning",
       "review": {
-        "step": 0,
-        "due": 20,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 6
+        "step": 1,
+        "due": 25,
+        "streak": 1,
+        "lastCorrect": 24,
+        "next": 1
       }
     },
     {
@@ -5674,8 +6145,14 @@
       "forms": [
         "sombras"
       ],
-      "state": "new",
-      "touched": 8
+      "state": "learning",
+      "review": {
+        "step": 1,
+        "due": 25,
+        "streak": 1,
+        "lastCorrect": 24,
+        "next": 1
+      }
     },
     {
       "id": "09f73616-dddb-4f26-80eb-8695467e5801",
@@ -5820,8 +6297,14 @@
         "seguros",
         "seguras"
       ],
-      "state": "new",
-      "touched": 8
+      "state": "learning",
+      "review": {
+        "step": 1,
+        "due": 25,
+        "streak": 1,
+        "lastCorrect": 24,
+        "next": 1
+      }
     },
     {
       "id": "29fbf8c3-d6ab-4ff3-ad8c-68dc675d5929",
@@ -5966,8 +6449,14 @@
         "gerund": "manteniendo",
         "participle": "mantenido"
       },
-      "state": "new",
-      "touched": 20
+      "state": "learning",
+      "review": {
+        "step": 1,
+        "due": 25,
+        "streak": 1,
+        "lastCorrect": 24,
+        "next": 1
+      }
     },
     {
       "id": "3efc798c-1df5-4dc9-847e-89b2dcd31563",
@@ -6048,11 +6537,11 @@
       ],
       "state": "learning",
       "review": {
-        "step": 0,
-        "due": 20,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 3
+        "step": 1,
+        "due": 25,
+        "streak": 1,
+        "lastCorrect": 24,
+        "next": 7
       }
     },
     {
@@ -6433,8 +6922,14 @@
       "forms": [
         "lados"
       ],
-      "state": "new",
-      "touched": 6
+      "state": "learning",
+      "review": {
+        "step": 1,
+        "due": 25,
+        "streak": 1,
+        "lastCorrect": 24,
+        "next": 1
+      }
     },
     {
       "id": "d0474b44-bb33-445a-8dc0-02a7e2f76954",
@@ -6805,13 +7300,13 @@
         "gerund": "encontrando",
         "participle": "encontrado"
       },
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 2,
-        "due": 22,
-        "streak": 2,
-        "lastCorrect": 19,
-        "next": 2
+        "step": 3,
+        "due": 29,
+        "streak": 3,
+        "lastCorrect": 22,
+        "next": 3
       }
     },
     {
@@ -6968,8 +7463,14 @@
       "forms": [
         "calidades"
       ],
-      "state": "new",
-      "touched": 20
+      "state": "learning",
+      "review": {
+        "step": 2,
+        "due": 26,
+        "streak": 2,
+        "lastCorrect": 23,
+        "next": 2
+      }
     },
     {
       "id": "9841d2f0-8aeb-4ca0-b64f-c28025b1d807",
@@ -7045,13 +7546,13 @@
       "forms": [
         "poblaciones"
       ],
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 1,
-        "due": 21,
-        "streak": 1,
-        "lastCorrect": 20,
-        "next": 4
+        "step": 3,
+        "due": 31,
+        "streak": 3,
+        "lastCorrect": 24,
+        "next": 6
       }
     },
     {
@@ -7143,13 +7644,13 @@
       "notes": "",
       "createdAt": 1790156118709,
       "updatedAt": 1790156138522,
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 2,
-        "due": 21,
-        "streak": 2,
-        "lastCorrect": 18,
-        "next": 3
+        "step": 3,
+        "due": 29,
+        "streak": 3,
+        "lastCorrect": 22,
+        "next": 4
       }
     },
     {
@@ -7348,7 +7849,7 @@
         }
       },
       "state": "new",
-      "touched": 5
+      "touched": 22
     },
     {
       "id": "776e03c1-c6ed-4f3e-9e68-44543e6ef151",
@@ -7422,14 +7923,8 @@
       "notes": "",
       "createdAt": 1790144424689,
       "updatedAt": 1790144473132,
-      "state": "learning",
-      "review": {
-        "step": 0,
-        "due": 20,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 8
-      }
+      "state": "new",
+      "touched": 15
     },
     {
       "id": "e7199220-3af0-402d-a95f-85b250268197",
@@ -7505,11 +8000,11 @@
       "updatedAt": 1790144396885,
       "state": "learning",
       "review": {
-        "step": 0,
-        "due": 20,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 6
+        "step": 2,
+        "due": 26,
+        "streak": 2,
+        "lastCorrect": 23,
+        "next": 9
       }
     },
     {
@@ -7523,8 +8018,14 @@
       "notes": "",
       "createdAt": 1790144162639,
       "updatedAt": 1790144163318,
-      "state": "new",
-      "touched": 5
+      "state": "learning",
+      "review": {
+        "step": 1,
+        "due": 25,
+        "streak": 1,
+        "lastCorrect": 24,
+        "next": 1
+      }
     },
     {
       "id": "4cc5bbab-dfaf-4a17-844d-9697da808844",
@@ -7537,8 +8038,14 @@
       "notes": "",
       "createdAt": 1790143997492,
       "updatedAt": 1790143998158,
-      "state": "new",
-      "touched": 5
+      "state": "learning",
+      "review": {
+        "step": 1,
+        "due": 25,
+        "streak": 1,
+        "lastCorrect": 24,
+        "next": 1
+      }
     },
     {
       "id": "0a7de724-e3ac-4c42-831a-67b6ffa06dc6",
@@ -7551,8 +8058,14 @@
       "notes": "",
       "createdAt": 1790143987179,
       "updatedAt": 1790143988128,
-      "state": "new",
-      "touched": 5
+      "state": "learning",
+      "review": {
+        "step": 1,
+        "due": 25,
+        "streak": 1,
+        "lastCorrect": 24,
+        "next": 1
+      }
     },
     {
       "id": "06ba1f3f-2aa0-42a7-b4d6-5860452eecb0",
@@ -7565,8 +8078,14 @@
       "notes": "",
       "createdAt": 1790143923167,
       "updatedAt": 1790143924340,
-      "state": "new",
-      "touched": 5
+      "state": "learning",
+      "review": {
+        "step": 1,
+        "due": 25,
+        "streak": 1,
+        "lastCorrect": 24,
+        "next": 1
+      }
     },
     {
       "id": "064819a5-9ffe-42f2-b911-87400e62d33f",
@@ -7579,8 +8098,14 @@
       "notes": "",
       "createdAt": 1790143893736,
       "updatedAt": 1790143895262,
-      "state": "new",
-      "touched": 20
+      "state": "learning",
+      "review": {
+        "step": 2,
+        "due": 26,
+        "streak": 2,
+        "lastCorrect": 23,
+        "next": 2
+      }
     },
     {
       "id": "78633210-2018-44b8-bc83-6ba97d5e35e0",
@@ -7640,8 +8165,14 @@
           ]
         }
       },
-      "state": "new",
-      "touched": 4
+      "state": "learning",
+      "review": {
+        "step": 0,
+        "due": 24,
+        "streak": 0,
+        "lastCorrect": null,
+        "next": 1
+      }
     },
     {
       "id": "ff946bff-ff8a-406e-8a60-d9a8e960baf9",
@@ -7764,7 +8295,7 @@
       "createdAt": 1790084279417,
       "updatedAt": 1790084280322,
       "state": "new",
-      "touched": 4
+      "touched": 22
     },
     {
       "id": "9d2cc063-a955-4f66-b851-32c152423eae",
@@ -7825,7 +8356,7 @@
         }
       },
       "state": "new",
-      "touched": 4
+      "touched": 22
     },
     {
       "id": "50865d6c-8e0e-4501-9d70-27c3c4837337",
@@ -7841,10 +8372,10 @@
       "state": "learning",
       "review": {
         "step": 1,
-        "due": 21,
+        "due": 25,
         "streak": 1,
-        "lastCorrect": 20,
-        "next": 7
+        "lastCorrect": 24,
+        "next": 11
       }
     },
     {
@@ -7919,13 +8450,13 @@
       "notes": "",
       "createdAt": 1790079441458,
       "updatedAt": 1790079492784,
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 2,
-        "due": 22,
-        "streak": 2,
-        "lastCorrect": 19,
-        "next": 6
+        "step": 3,
+        "due": 29,
+        "streak": 3,
+        "lastCorrect": 22,
+        "next": 7
       }
     },
     {
@@ -7940,7 +8471,7 @@
       "createdAt": 1790079397426,
       "updatedAt": 1790079408229,
       "state": "new",
-      "touched": 4
+      "touched": 22
     },
     {
       "id": "b35488f0-1b26-4b9e-8c3c-e8c96feab9a4",
@@ -8001,7 +8532,7 @@
         }
       },
       "state": "new",
-      "touched": 4
+      "touched": 22
     },
     {
       "id": "07e415b2-725d-4d18-9021-0c84ad7e465d",
@@ -8029,7 +8560,7 @@
       "createdAt": 1790074316518,
       "updatedAt": 1790074335785,
       "state": "new",
-      "touched": 4
+      "touched": 22
     },
     {
       "id": "e2963df0-2a44-48f2-936b-ed18291736c5",
@@ -8044,12 +8575,15 @@
       "updatedAt": 1789742010396,
       "state": "learning",
       "review": {
-        "step": 0,
-        "due": 20,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 0
-      }
+        "step": 2,
+        "due": 25,
+        "streak": 2,
+        "lastCorrect": 22,
+        "next": 3
+      },
+      "groupIds": [
+        "ce842cb6-10ed-4611-840b-bc8cc3b9f79d"
+      ]
     },
     {
       "id": "3ba22a85-6a1c-4da8-b1e2-7c264efd778d",
@@ -8111,12 +8645,15 @@
       },
       "state": "learning",
       "review": {
-        "step": 0,
-        "due": 20,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 0
-      }
+        "step": 2,
+        "due": 25,
+        "streak": 2,
+        "lastCorrect": 22,
+        "next": 2
+      },
+      "groupIds": [
+        "ce842cb6-10ed-4611-840b-bc8cc3b9f79d"
+      ]
     },
     {
       "id": "261b36a2-a3a3-4cb0-a7c8-5b8f8df94963",
@@ -8124,11 +8661,11 @@
       "key": "llevar",
       "auto": "Aways",
       "autoState": "ok",
-      "gloss": "to take",
+      "gloss": "to take, to carry",
       "pos": "verb",
       "notes": "",
       "createdAt": 1789737186220,
-      "updatedAt": 1789737248262,
+      "updatedAt": 1796814477823,
       "conj": {
         "gerund": "llevando",
         "present": {
@@ -8181,11 +8718,11 @@
         "2d7a252f-01e6-45d5-86b8-d9e9b9a1b5da"
       ],
       "review": {
-        "step": 1,
-        "due": 21,
-        "streak": 1,
-        "lastCorrect": 20,
-        "next": 5
+        "step": 2,
+        "due": 25,
+        "streak": 2,
+        "lastCorrect": 22,
+        "next": 6
       }
     },
     {
@@ -8316,11 +8853,11 @@
       },
       "state": "learning",
       "review": {
-        "step": 2,
-        "due": 21,
-        "streak": 2,
-        "lastCorrect": 18,
-        "next": 5
+        "step": 3,
+        "due": 29,
+        "streak": 3,
+        "lastCorrect": 22,
+        "next": 6
       },
       "groupIds": [
         "2d7a252f-01e6-45d5-86b8-d9e9b9a1b5da"
@@ -8468,14 +9005,8 @@
           ]
         }
       },
-      "state": "learning",
-      "review": {
-        "step": 0,
-        "due": 20,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 7
-      }
+      "state": "new",
+      "touched": 14
     },
     {
       "id": "03ddd78d-ada9-4069-88f6-e796e0b063f8",
@@ -8489,7 +9020,7 @@
       "createdAt": 1789736051353,
       "updatedAt": 1789736052495,
       "state": "new",
-      "touched": 3
+      "touched": 22
     },
     {
       "id": "62f619d5-65fb-4819-b4a0-a86b3fbd1669",
@@ -8654,11 +9185,11 @@
       },
       "state": "learning",
       "review": {
-        "step": 0,
-        "due": 20,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 2
+        "step": 2,
+        "due": 26,
+        "streak": 2,
+        "lastCorrect": 23,
+        "next": 4
       }
     },
     {
@@ -8688,11 +9219,11 @@
       "updatedAt": 1789735244339,
       "state": "learning",
       "review": {
-        "step": 0,
-        "due": 20,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 2
+        "step": 2,
+        "due": 26,
+        "streak": 2,
+        "lastCorrect": 23,
+        "next": 5
       }
     },
     {
@@ -8783,11 +9314,11 @@
       "updatedAt": 1789734613567,
       "state": "learning",
       "review": {
-        "step": 0,
-        "due": 20,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 8
+        "step": 2,
+        "due": 25,
+        "streak": 2,
+        "lastCorrect": 22,
+        "next": 10
       }
     },
     {
@@ -8909,14 +9440,8 @@
           ]
         }
       },
-      "state": "learning",
-      "review": {
-        "step": 2,
-        "due": 21,
-        "streak": 2,
-        "lastCorrect": 18,
-        "next": 3
-      }
+      "state": "new",
+      "touched": 15
     },
     {
       "id": "2320d8be-3c00-42e9-ba76-72a2605f69f2",
@@ -8976,13 +9501,13 @@
           ]
         }
       },
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 2,
-        "due": 22,
-        "streak": 2,
-        "lastCorrect": 19,
-        "next": 2
+        "step": 3,
+        "due": 29,
+        "streak": 3,
+        "lastCorrect": 22,
+        "next": 3
       }
     },
     {
@@ -9200,13 +9725,13 @@
           ]
         }
       },
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 2,
-        "due": 21,
-        "streak": 2,
-        "lastCorrect": 18,
-        "next": 4
+        "step": 3,
+        "due": 29,
+        "streak": 3,
+        "lastCorrect": 22,
+        "next": 5
       }
     },
     {
@@ -9220,13 +9745,13 @@
       "notes": "",
       "createdAt": 1789648624241,
       "updatedAt": 1790144473132,
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 2,
-        "due": 21,
-        "streak": 2,
-        "lastCorrect": 18,
-        "next": 4
+        "step": 3,
+        "due": 28,
+        "streak": 3,
+        "lastCorrect": 21,
+        "next": 5
       }
     },
     {
@@ -9330,11 +9855,11 @@
       "key": "dejar",
       "auto": "leave",
       "autoState": "ok",
-      "gloss": "",
+      "gloss": "leave something behind",
       "pos": "verb",
       "notes": "",
       "createdAt": 1789646805252,
-      "updatedAt": 1789646806046,
+      "updatedAt": 1796814302242,
       "conj": {
         "gerund": "dejando",
         "present": {
@@ -9385,10 +9910,10 @@
       "state": "learning",
       "review": {
         "step": 0,
-        "due": 20,
+        "due": 24,
         "streak": 0,
         "lastCorrect": null,
-        "next": 5
+        "next": 10
       }
     },
     {
@@ -9436,8 +9961,15 @@
       "notes": "",
       "createdAt": 1789646233691,
       "updatedAt": 1789646234752,
-      "state": "new",
-      "touched": 2
+      "state": "learned",
+      "touched": 2,
+      "review": {
+        "step": 4,
+        "due": 43,
+        "streak": 3,
+        "lastCorrect": 22,
+        "next": 0
+      }
     },
     {
       "id": "b37f4060-db50-464b-8cbd-eb185ae60fb5",
@@ -9608,13 +10140,13 @@
           ]
         }
       },
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 2,
-        "due": 23,
-        "streak": 2,
-        "lastCorrect": 20,
-        "next": 4
+        "step": 3,
+        "due": 30,
+        "streak": 3,
+        "lastCorrect": 23,
+        "next": 5
       }
     },
     {
@@ -9675,8 +10207,15 @@
           ]
         }
       },
-      "state": "new",
-      "touched": 2
+      "state": "learned",
+      "touched": 2,
+      "review": {
+        "step": 4,
+        "due": 43,
+        "streak": 3,
+        "lastCorrect": 22,
+        "next": 0
+      }
     },
     {
       "id": "c53ee9da-5bc3-4ab0-be3d-5dcf68fce459",
@@ -9717,13 +10256,13 @@
       "notes": "",
       "createdAt": 1789642383636,
       "updatedAt": 1789642401107,
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 2,
-        "due": 22,
-        "streak": 2,
-        "lastCorrect": 19,
-        "next": 5
+        "step": 3,
+        "due": 29,
+        "streak": 3,
+        "lastCorrect": 22,
+        "next": 6
       }
     },
     {
@@ -9854,11 +10393,11 @@
       "updatedAt": 1789638686205,
       "state": "learning",
       "review": {
-        "step": 1,
-        "due": 21,
-        "streak": 1,
-        "lastCorrect": 20,
-        "next": 6
+        "step": 2,
+        "due": 25,
+        "streak": 2,
+        "lastCorrect": 22,
+        "next": 7
       }
     },
     {
@@ -9875,10 +10414,10 @@
       "state": "learning",
       "review": {
         "step": 2,
-        "due": 22,
+        "due": 26,
         "streak": 2,
-        "lastCorrect": 19,
-        "next": 5
+        "lastCorrect": 23,
+        "next": 8
       }
     },
     {
@@ -9894,11 +10433,11 @@
       "updatedAt": 1789638556665,
       "state": "learning",
       "review": {
-        "step": 0,
-        "due": 20,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 5
+        "step": 2,
+        "due": 26,
+        "streak": 2,
+        "lastCorrect": 23,
+        "next": 7
       }
     },
     {
@@ -9934,11 +10473,11 @@
       "updatedAt": 1789638284967,
       "state": "learning",
       "review": {
-        "step": 0,
-        "due": 20,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 0
+        "step": 2,
+        "due": 25,
+        "streak": 2,
+        "lastCorrect": 22,
+        "next": 2
       }
     },
     {
@@ -10033,8 +10572,14 @@
           ]
         }
       },
-      "state": "new",
-      "touched": 18
+      "state": "learning",
+      "review": {
+        "step": 2,
+        "due": 26,
+        "streak": 2,
+        "lastCorrect": 23,
+        "next": 2
+      }
     },
     {
       "id": "bd814d3f-a222-46e1-9900-9f3f06ff56a7",
@@ -10047,8 +10592,14 @@
       "notes": "",
       "createdAt": 1789637297385,
       "updatedAt": 1789637378766,
-      "state": "new",
-      "touched": 18
+      "state": "learning",
+      "review": {
+        "step": 2,
+        "due": 26,
+        "streak": 2,
+        "lastCorrect": 23,
+        "next": 2
+      }
     },
     {
       "id": "c8510e1c-c8ed-4b82-8384-0b02a7db921c",
@@ -10108,8 +10659,15 @@
           ]
         }
       },
-      "state": "new",
-      "touched": 2
+      "state": "learned",
+      "touched": 2,
+      "review": {
+        "step": 4,
+        "due": 43,
+        "streak": 3,
+        "lastCorrect": 22,
+        "next": 0
+      }
     },
     {
       "id": "87f291e7-41d6-49dd-91f1-baa4d1880bca",
@@ -10203,13 +10761,13 @@
       "createdAt": 1789630511273,
       "updatedAt": 1789630560030,
       "pos": "other",
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 2,
-        "due": 23,
-        "streak": 2,
-        "lastCorrect": 20,
-        "next": 4
+        "step": 3,
+        "due": 30,
+        "streak": 3,
+        "lastCorrect": 23,
+        "next": 5
       }
     },
     {
@@ -10245,11 +10803,11 @@
       "pos": "other",
       "state": "learning",
       "review": {
-        "step": 0,
-        "due": 20,
-        "streak": 0,
-        "lastCorrect": null,
-        "next": 6
+        "step": 2,
+        "due": 26,
+        "streak": 2,
+        "lastCorrect": 23,
+        "next": 8
       }
     },
     {
@@ -10310,13 +10868,13 @@
           ]
         }
       },
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 1,
-        "due": 21,
-        "streak": 1,
-        "lastCorrect": 20,
-        "next": 1
+        "step": 3,
+        "due": 31,
+        "streak": 3,
+        "lastCorrect": 24,
+        "next": 3
       }
     },
     {
@@ -10365,8 +10923,17 @@
       "createdAt": 1789588924776,
       "updatedAt": 1789591289027,
       "pos": "other",
-      "state": "new",
-      "touched": 1
+      "state": "learning",
+      "groupIds": [
+        "0f5a66a2-07d8-4618-b93c-788143d1ebb3"
+      ],
+      "review": {
+        "step": 2,
+        "due": 26,
+        "streak": 2,
+        "lastCorrect": 23,
+        "next": 2
+      }
     },
     {
       "id": "f5994035-fd26-49d8-bd02-ecf029ea8e8a",
@@ -10379,8 +10946,15 @@
       "createdAt": 1789588880782,
       "updatedAt": 1789588898006,
       "pos": "other",
-      "state": "new",
-      "touched": 1
+      "state": "learned",
+      "touched": 1,
+      "review": {
+        "step": 4,
+        "due": 43,
+        "streak": 3,
+        "lastCorrect": 22,
+        "next": 0
+      }
     },
     {
       "id": "16c65a8c-c78d-4ff8-90a5-a8a3290528ad",
@@ -10507,13 +11081,13 @@
           ]
         }
       },
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 2,
-        "due": 22,
-        "streak": 2,
-        "lastCorrect": 19,
-        "next": 4
+        "step": 3,
+        "due": 29,
+        "streak": 3,
+        "lastCorrect": 22,
+        "next": 5
       }
     },
     {
@@ -10588,13 +11162,13 @@
           ]
         }
       },
-      "state": "learning",
+      "state": "learned",
       "review": {
-        "step": 2,
-        "due": 22,
-        "streak": 2,
-        "lastCorrect": 19,
-        "next": 5
+        "step": 3,
+        "due": 29,
+        "streak": 3,
+        "lastCorrect": 22,
+        "next": 6
       }
     },
     {
@@ -10608,8 +11182,14 @@
       "createdAt": 1789588529824,
       "updatedAt": 1789588538845,
       "pos": "other",
-      "state": "new",
-      "touched": 1
+      "state": "learning",
+      "review": {
+        "step": 0,
+        "due": 24,
+        "streak": 0,
+        "lastCorrect": null,
+        "next": 1
+      }
     },
     {
       "id": "cca15591-0c7d-498f-8377-979d10d56076",
@@ -10622,8 +11202,17 @@
       "createdAt": 1789588470598,
       "updatedAt": 1789591289027,
       "pos": "other",
-      "state": "new",
-      "touched": 1
+      "state": "learning",
+      "groupIds": [
+        "0f5a66a2-07d8-4618-b93c-788143d1ebb3"
+      ],
+      "review": {
+        "step": 2,
+        "due": 26,
+        "streak": 2,
+        "lastCorrect": 23,
+        "next": 2
+      }
     },
     {
       "id": "d3464760-e583-4d0d-83cc-64787ca3941b",
@@ -10636,8 +11225,17 @@
       "createdAt": 1789588454614,
       "updatedAt": 1789591289027,
       "pos": "other",
-      "state": "new",
-      "touched": 1
+      "state": "learning",
+      "groupIds": [
+        "0f5a66a2-07d8-4618-b93c-788143d1ebb3"
+      ],
+      "review": {
+        "step": 2,
+        "due": 26,
+        "streak": 2,
+        "lastCorrect": 23,
+        "next": 2
+      }
     },
     {
       "id": "0b090d67-ca26-474b-ab39-d3ff6ead1107",
@@ -10650,8 +11248,17 @@
       "createdAt": 1789588394647,
       "updatedAt": 1789588445665,
       "pos": "other",
-      "state": "new",
-      "touched": 1
+      "state": "learning",
+      "groupIds": [
+        "0f5a66a2-07d8-4618-b93c-788143d1ebb3"
+      ],
+      "review": {
+        "step": 2,
+        "due": 26,
+        "streak": 2,
+        "lastCorrect": 23,
+        "next": 2
+      }
     },
     {
       "id": "b6c1f253-d376-47ce-b796-42957ba4b882",
@@ -10699,8 +11306,15 @@
       "createdAt": 1789588283255,
       "updatedAt": 1789588284216,
       "pos": "other",
-      "state": "new",
-      "touched": 1
+      "state": "learned",
+      "touched": 1,
+      "review": {
+        "step": 4,
+        "due": 42,
+        "streak": 3,
+        "lastCorrect": 21,
+        "next": 0
+      }
     },
     {
       "id": "b5cb5463-5d2e-4625-bcc1-a2e841c9cef9",
@@ -10780,8 +11394,15 @@
           ]
         }
       },
-      "state": "new",
-      "touched": 1
+      "state": "learned",
+      "touched": 1,
+      "review": {
+        "step": 4,
+        "due": 42,
+        "streak": 3,
+        "lastCorrect": 21,
+        "next": 0
+      }
     },
     {
       "id": "8e86b7e4-945c-476f-b020-dcd0b8dc13e5",
@@ -10910,11 +11531,11 @@
       },
       "state": "learning",
       "review": {
-        "step": 2,
-        "due": 23,
-        "streak": 2,
-        "lastCorrect": 20,
-        "next": 5
+        "step": 0,
+        "due": 24,
+        "streak": 0,
+        "lastCorrect": null,
+        "next": 7
       },
       "groupIds": [
         "2d7a252f-01e6-45d5-86b8-d9e9b9a1b5da"
@@ -11534,9 +12155,25 @@
     "2026-11-16",
     "2026-11-22",
     "2026-11-28",
-    "2026-12-02"
+    "2026-12-02",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-13",
+    "2026-12-18"
   ],
   "groups": [
+    {
+      "id": "0f5a66a2-07d8-4618-b93c-788143d1ebb3",
+      "note": "",
+      "createdAt": 1796767977424,
+      "updatedAt": 1796767977424
+    },
+    {
+      "id": "ce842cb6-10ed-4611-840b-bc8cc3b9f79d",
+      "note": "",
+      "createdAt": 1796767172734,
+      "updatedAt": 1796767593684
+    },
     {
       "id": "289ff5f9-d485-42d0-a9b6-d5e0bb080fe1",
       "note": "",
@@ -11553,7 +12190,7 @@
       "id": "b75897e6-dbef-4695-82db-c77e40520c6a",
       "note": "",
       "createdAt": 1793823690222,
-      "updatedAt": 1793823699761
+      "updatedAt": 1796767229393
     }
   ],
   "settings": {}
