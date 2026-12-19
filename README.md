@@ -55,9 +55,17 @@ Every word is **new**, **learning** or **learned**, and each has its own tab.
 
 **Flashcards** (the Study button in the learning and learned tabs) show what's due: think of the answer, press **show answer**, then **knew it** or **didn't know**. Keys: space shows the answer, 1 = didn't know, 2 = knew it, Esc ends. Each word cycles through four cards: Spanish → meaning, meaning → Spanish, one of its own sentences with the word blanked out, and **Write it in Spanish**. A correct answer schedules the next review 1, 3, 7, 21, 60, then 150 active days later; a miss starts the ladder again and makes the word due straight away, so it's back in your next session. Each word comes up once per session, and a session holds at most 80 words (`sessionSize` under Data shape), the most overdue first; the rest wait for the next one. Only one correct answer per day counts toward learned. When nothing is due, **Practice** runs the learning words anyway, and those answers count.
 
-**Write it in Spanish** shows the meaning and a box: type the word and press Enter (or **check**), and the app grades it itself, with no knew it / didn't know. The spelling has to be right, accents and ñ included, but case, extra spaces and a leading el/la/los/las don't matter. Buttons under the box type á é í ó ú ñ ü for keyboards without them. **I don't know** shows the answer and counts as a miss. Keys: Enter checks, then space or Enter continues.
+**Write it in Spanish** shows the meaning and a box: type the word and press Enter (or **check**), and the app grades it itself, with no knew it / didn't know. The spelling has to be right, accents and ñ included, but case, extra spaces and a leading el/la/los/las don't matter. Buttons under the box type á é í ó ú ñ ü for keyboards without them. **I don't know** shows the answer and counts as a miss. When the check gets it wrong (you wrote `celoso` for `celosa`, or a synonym), **mark as correct** under the answer counts it as right, and nothing is reset. Keys: Enter checks, then space or Enter continues.
 
 Under each flashcard, **mark learned** and **archive** move the word straight away and skip the card without grading it. Mark learned isn't offered for words in a group.
+
+## Conjugation practice
+
+**Practice conjugation** (top of the page) asks for verb forms: the tense on top, then `yo ______ (to speak)`, and you type `hablo`. The hint is only the meaning, so you also have to recall which verb it is; the answer shows the verb and the tense. Questions come from your learning and learned verbs that have a conjugation table, every tense each one has, mixed, with each verb asked before any comes up again. A practice is 20 questions (`conjugationSize` under Data shape).
+
+The spelling is checked the same way as **Write it in Spanish**: accents and ñ count, case doesn't. **Mark as correct** counts a wrong answer as right, **I don't know** shows the answer, and the end screen lists what you missed. It's practice only: nothing here changes a word's flashcard progress. Keys: Enter checks, space or Enter continues, Esc ends.
+
+Verbs saved before the dictionary existed have only present, imperfect, future and conditional. **Check against dictionary** fills in the rest (preterite, subjunctives, imperative).
 
 ## Pronunciation
 
@@ -71,6 +79,7 @@ The **confusing** tab holds groups of words you mix up, like `llegar` / `llevar`
 - A word you haven't saved goes through the dictionary first, the same way as the Add box.
 - Open a word to see what it's confused with, leave a group, or start a new one with **+ confused with**. Closed cards show a small `vs llevar` line.
 - A group needs two words. Removing one from a pair deletes the group, after asking.
+- Groups are listed smallest first (newest first among the same size). Groups whose words are all learned go to the end, folded under **Show learned groups**.
 - **Mark group learned**, on the group or under "Confused with" on its words, moves every word in it to learned. It's the only way a word in a group gets there: a streak of right answers never promotes it. A word in two groups moves with whichever group you mark.
 
 Words in a group get a fifth flashcard, **Which one?**: it shows a meaning and a button for each word in the group. Keys: a number picks, space continues. The app grades this card itself. A right answer moves up only that word. **Picking the wrong word resets both**, the one asked and the one you picked, since those are the two you mixed up; a learned one drops back to learning. Both are due again straight away, in your next session. **Writing** another word from one of the word's groups on a Write it in Spanish card counts the same way and resets both. A miss on any other card only resets that one word.
@@ -180,6 +189,7 @@ A word in a group lists it in its own `groupIds` field; a group doesn't list its
 
 `settings` holds anything you changed from the defaults, and is empty until then. There's no settings screen yet, so edit the file by hand (with the page closed) to change one:
 
+- `conjugationSize` — the number of questions in one conjugation practice. Default `20`.
 - `sessionSize` — the most words in one flashcard session. Default `80`.
 - `speechLang` — the accent of the speaker buttons. Default `"es-ES"` (Spain); for example `"es-MX"` or `"es-US"` for Latin American Spanish. If the browser has no voice for it, any Spanish voice is used.
 

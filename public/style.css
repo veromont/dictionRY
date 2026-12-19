@@ -47,6 +47,8 @@ button { cursor: pointer; }
 .brand-sub { display: block; font-size: 13px; color: var(--muted); }
 .study-now { height: 46px; padding: 0 8px 0 20px; border: 0; border-radius: 999px; background: var(--accent); color: var(--on-accent); font-weight: 600; display: flex; align-items: center; gap: 12px; }
 .study-now.plain { padding: 0 20px; }
+.top-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+#conjugateBtn { background: var(--btn); color: var(--fg); }
 .study-now .pill { background: var(--on-accent); color: var(--accent); border-radius: 999px; padding: 5px 11px; font-size: 13px; font-weight: 600; }
 
 /* tabs */
@@ -227,6 +229,7 @@ input::placeholder, textarea::placeholder { color: var(--dim); }
 .group-chip button { padding: 8px 12px 8px 4px; font-size: 15px; color: var(--dim); }
 .group-chip button:hover { color: var(--bad); }
 .groups { margin-top: 14px; display: flex; flex-direction: column; gap: 10px; }
+.learned-groups-btn { display: block; margin: 20px auto 0; }
 .group-card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px; display: flex; flex-direction: column; gap: 12px; }
 .group-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
 .group-word { flex: 1 1 200px; min-width: 0; align-self: stretch; display: flex; flex-direction: column; gap: 6px; background: var(--inset); border-radius: 12px; padding: 12px 14px; }
@@ -305,4 +308,5 @@ footer button:hover { color: var(--fg); }
 	.vs { text-align: center; }
 	.conj-grid { grid-template-columns: 1fr; }
 	.study-now { width: 100%; justify-content: space-between; }
+	.top-actions { width: 100%; flex-direction: column-reverse; }
 }

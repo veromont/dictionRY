@@ -16,12 +16,15 @@ let groupNoteId = null;
 let groupChoices = [];
 let groupAddId = null;
 let confusedWithId = null;
+let learnedGroupsOpen = false;
 let moreTenses = new Set();
 let formsOpen = new Set();
 // Sentence boxes under words: what was typed but not added yet, by word id.
 const drafts = new Map();
 // The flashcard session in progress, or null.
 let study = null;
+// A conjugation practice session; separate from flashcards and never touches a word's progress.
+let drill = null;
 let reviewItems = [];
 let dictAvailable = true;
 let saveTimer = null;
@@ -36,7 +39,7 @@ let saving = false;
 let saveAgain = false;
 
 const el = {};
-for (const id of ["count", "studyNow", "tabs", "tools", "addForm", "addInput", "searchBox", "search", "sentenceForm",
+for (const id of ["count", "studyNow", "conjugateBtn", "tabs", "tools", "addForm", "addInput", "searchBox", "search", "sentenceForm",
 	"sentenceInput", "sentenceSource", "groupForm", "groupChips", "groupWord", "groupNote", "notice", "content", "wordList", "footer", "state"]) {
 	el[id] = document.getElementById(id);
 }
@@ -145,6 +148,7 @@ function refreshWordList() {
 function showWord(word, keepFilter) {
 	if (touchWord(word)) scheduleSave();
 	study = null;
+	drill = null;
 	view = VIEW_OF_STATE[wordState(word)];
 	if (!keepFilter) {
 		filter = "";
@@ -532,6 +536,7 @@ function translateMissing(words) {
 
 function showGroup(group) {
 	study = null;
+	drill = null;
 	view = "confusing";
 	filter = "";
 	el.search.value = "";
@@ -628,6 +633,11 @@ function removeGroupWord(group, word) {
 	if (groupWords(group).length <= 2 && !confirm("A group needs two words, so this deletes the group. Continue?")) return;
 	removeFromGroup(group, word);
 	changed();
+}
+
+function toggleLearnedGroups() {
+	learnedGroupsOpen = !learnedGroupsOpen;
+	render();
 }
 
 function deleteGroup(group) {
@@ -801,6 +811,48 @@ function endStudy() {
 	render();
 }
 
+// --- conjugation practice ------------------------------------------------------------
+
+function startConjugation() {
+	const questions = conjugationQuestions(practiceVerbs(), setting("conjugationSize"));
+	if (!questions.length) {
+		notify("None of your learning or learned verbs has a conjugation table yet.");
+		return;
+	}
+	drill = { back: view, questions: questions, position: 0, flipped: false, typed: "", draft: "", right: false, score: 0, missed: [] };
+	view = "conjugation";
+	notify("");
+	applyView();
+	render();
+	window.scrollTo(0, 0);
+}
+
+function endConjugation() {
+	view = drill ? drill.back : "learning";
+	drill = null;
+	applyView();
+	render();
+}
+
+function checkConjugation(typed) {
+	if (!drill || drill.flipped) return;
+	drill.typed = typed.trim();
+	drill.right = Boolean(drill.typed) && spellingKey(drill.typed) === spellingKey(drill.questions[drill.position].form);
+	drill.flipped = true;
+	render();
+}
+
+function nextConjugation(right) {
+	if (!drill || !drill.flipped) return;
+	if (right) drill.score++;
+	else drill.missed.push(drill.questions[drill.position]);
+	drill.position++;
+	drill.flipped = false;
+	drill.typed = "";
+	drill.draft = "";
+	render();
+}
+
 function flip() {
 	if (!study || !study.card || study.flipped) return;
 	study.flipped = true;
@@ -868,7 +920,7 @@ function nextCard() {
 
 function applyView() {
 	const words = ["new", "learning", "learned", "archive"].includes(view);
-	const studying = view === "study";
+	const studying = view === "study" || view === "conjugation";
 	el.tabs.hidden = studying;
 	el.footer.hidden = studying;
 	el.tools.hidden = !words;
@@ -885,6 +937,7 @@ function applyView() {
 function setView(next) {
 	if (view === next) return;
 	study = null;
+	drill = null;
 	view = next;
 	notify("");
 	applyView();
@@ -897,6 +950,7 @@ function setView(next) {
 }
 
 el.studyNow.addEventListener("click", () => startStudy());
+el.conjugateBtn.addEventListener("click", () => startConjugation());
 
 el.addForm.addEventListener("submit", async e => {
 	e.preventDefault();
@@ -1022,8 +1076,19 @@ document.addEventListener("keydown", e => {
 		endStudy();
 		return;
 	}
+	if (view === "conjugation" && drill && e.key === "Escape") {
+		endConjugation();
+		return;
+	}
 	const tag = document.activeElement.tagName;
 	if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+	if (view === "conjugation" && drill) {
+		if (drill.flipped && (e.key === " " || e.key === "Enter")) {
+			e.preventDefault();
+			nextConjugation(drill.right);
+		}
+		return;
+	}
 	if (view === "study" && study) {
 		if (study.card && (study.card.type === "which" || study.card.type === "write")) {
 			const choice = study.card.type === "which" && study.card.choices[Number(e.key) - 1];

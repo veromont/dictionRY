@@ -13,7 +13,7 @@ let db = emptyDb();
 
 // Saved in the file under `settings`; anything not set there uses these. The page has no screen
 // for them yet, so for now they are changed by editing vocab.json.
-const SETTING_DEFAULTS = { speechLang: "es-ES", sessionSize: 80 };
+const SETTING_DEFAULTS = { speechLang: "es-ES", sessionSize: 80, conjugationSize: 20 };
 
 function setting(name) {
 	return name in db.settings ? db.settings[name] : SETTING_DEFAULTS[name];
@@ -542,6 +542,31 @@ function wordWritten(word, typed) {
 	const key = spellingKey(typed);
 	if (!key) return null;
 	return [word].concat(groupsOf(word).flatMap(groupWords)).find(other => spellingKey(other.es) === key) || null;
+}
+
+// Questions for conjugation practice: a verb, one of its tenses and a person, spread over as many
+// different verbs as there are. Only verbs with a meaning qualify, since the meaning is the only
+// hint. Persons a tense doesn't have (imperative "yo") are skipped.
+function conjugationQuestions(words, count) {
+	const verbs = shuffled(words.filter(word => word.conj && meaningOf(word).text));
+	const questions = [];
+	const asked = new Set();
+	for (let i = 0; verbs.length && questions.length < count && i < count * 3; i++) {
+		const word = verbs[i % verbs.length];
+		const options = [];
+		for (const tense of TENSES) {
+			const forms = word.conj[tense] && word.conj[tense].forms;
+			if (!Array.isArray(forms)) continue;
+			forms.forEach((form, person) => {
+				if (form && !asked.has(word.id + " " + tense + " " + person)) options.push({ tense: tense, person: person, form: form });
+			});
+		}
+		if (!options.length) continue;
+		const pick = options[Math.floor(Math.random() * options.length)];
+		asked.add(word.id + " " + pick.tense + " " + pick.person);
+		questions.push({ word: word, tense: pick.tense, pronoun: PRONOUNS[pick.person], form: pick.form });
+	}
+	return questions;
 }
 
 // --- loading and saving ------------------------------------------------------------

@@ -277,6 +277,21 @@ function section(name) { console.log("\n" + name); }
 	js(`db.settings.speechLang = "es-MX"; __use(JSON.parse(snapshot()));`);
 	check("a changed setting survives a save and reload", js(`setting("speechLang")`), "es-MX");
 
+	section("conjugation practice");
+	js(`__use({ words: [], sentences: [], links: [], activeDays: [] }); markActiveDay();
+		const table = forms => ({ source: "dictionary", forms: forms });
+		db.words.push({ id: "v-hablar", es: "hablar", key: "hablar", gloss: "to speak", pos: "verb", notes: "",
+			conj: { present: table(["hablo", "hablas", "habla", "hablamos", "habláis", "hablan"]), imperative: table(["", "habla", "hable", "hablemos", "hablad", "hablen"]) } });
+		db.words.push({ id: "v-comer", es: "comer", key: "comer", gloss: "", pos: "verb", notes: "",
+			conj: { present: table(["como", "comes", "come", "comemos", "coméis", "comen"]) } });
+		globalThis.__qs = conjugationQuestions(db.words, 50);`);
+	check("every form of every tense is asked once, and the empty imperative yo never", js(`__qs.length`), 11);
+	check("no question repeats", js(`new Set(__qs.map(q => q.tense + q.pronoun)).size`), 11);
+	check("a verb without a meaning is left out, since the meaning is the only hint", js(`__qs.every(q => q.word.es === "hablar")`), true);
+	check("each question carries its pronoun and form", js(`__qs.every(q => q.word.conj[q.tense].forms[PRONOUNS.indexOf(q.pronoun)] === q.form)`), true);
+	check("a session stops at its size", js(`conjugationQuestions(db.words, 3).length`), 3);
+	check("practice size defaults to 20", js(`setting("conjugationSize")`), 20);
+
 	section("first load of an older file");
 	js(`__use({ words: [
 		{ id: "a", es: "mapa", key: "mapa", pos: "noun", createdAt: ${base} },

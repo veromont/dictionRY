@@ -187,6 +187,7 @@ function render() {
 	const q = normKey(filter);
 	if (view === "review") renderReview();
 	else if (view === "study") renderStudy();
+	else if (view === "conjugation") renderConjugation();
 	else if (view === "sentences") renderSentences(q);
 	else if (view === "confusing") renderConfusing(q);
 	else if (view === "learning") renderLearning(q);
@@ -220,7 +221,8 @@ function renderTabs() {
 function renderStudyNow() {
 	const due = dueWords("learning").length + dueWords("learned").length;
 	const any = db.words.some(word => word.state === "learning" || word.state === "learned");
-	el.studyNow.hidden = view === "study" || !any;
+	el.studyNow.hidden = view === "study" || view === "conjugation" || !any;
+	el.conjugateBtn.hidden = view === "study" || view === "conjugation" || !practiceVerbs().length;
 	el.studyNow.classList.toggle("plain", !due);
 	el.studyNow.textContent = "";
 	el.studyNow.append(due ? "Study now" : "Practice", due ? h("span", { class: "pill" }, due + " due") : "");
@@ -538,15 +540,24 @@ function sentenceCard(sentence) {
 
 // --- confusing words -------------------------------------------------------------
 
+// Smallest groups first, newest first among the same size. Fully learned groups wait at the end,
+// folded away.
 function renderConfusing(q) {
 	const visible = db.groups.filter(group => !q || normKey(group.note).includes(q)
-		|| groupWords(group).some(word => normKey(word.es).includes(q) || normKey(meaningOf(word).text).includes(q)));
+		|| groupWords(group).some(word => normKey(word.es).includes(q) || normKey(meaningOf(word).text).includes(q)))
+		.sort((a, b) => groupWords(a).length - groupWords(b).length || (b.createdAt || 0) - (a.createdAt || 0));
+	const learning = visible.filter(group => !groupLearned(group));
+	const learned = visible.filter(groupLearned);
 	el.content.append(h("p", { class: "intro" }, "Words you mix up, side by side. Flashcards ask which is which, and picking the wrong one resets both words. Words here move to Learned only when you mark their group learned."));
 	if (!visible.length) {
 		empty(db.groups.length ? "No groups match “" + filter.trim() + "”." : "No groups yet. Add two words you mix up above.");
 		return;
 	}
-	el.content.append(h("div", { class: "groups" }, visible.map(groupCard)));
+	if (learning.length) el.content.append(h("div", { class: "groups" }, learning.map(groupCard)));
+	else empty(q ? "Only learned groups match “" + filter.trim() + "”." : "Every group is learned.");
+	if (!learned.length) return;
+	el.content.append(btn((learnedGroupsOpen ? "Hide" : "Show") + " learned groups (" + learned.length + ")", toggleLearnedGroups, "btn learned-groups-btn", { "aria-expanded": String(learnedGroupsOpen) }));
+	if (learnedGroupsOpen) el.content.append(h("div", { class: "groups" }, learned.map(groupCard)));
 }
 
 function stateLabel(word) {
@@ -630,33 +641,60 @@ function whichBody(card, sentence) {
 	];
 }
 
-// The "Write it in Spanish" card: type the word, then the spelling decides. The accent buttons
-// are for keyboards without Spanish letters.
+// The "Write it in Spanish" card: type the word, then the spelling decides.
 function writeBody(card, sentence) {
-	if (study.flipped) return checkedBack(card, sentence);
+	return study.flipped ? checkedBack(card, sentence) : answerBox(study, checkWritten);
+}
+
+// The box for a typed answer, on a written card or in conjugation practice. holder keeps the
+// half-typed answer (its draft) across redraws. The accent buttons are for keyboards without
+// Spanish letters.
+function answerBox(holder, onCheck) {
 	const input = h("input", {
-		class: "write-input", lang: "es", autocomplete: "off", autocapitalize: "off", value: study.draft, "aria-label": "The word in Spanish",
-		oninput: () => { study.draft = input.value; },
+		class: "write-input", lang: "es", autocomplete: "off", autocapitalize: "off", value: holder.draft, "aria-label": "Your answer in Spanish",
+		oninput: () => { holder.draft = input.value; },
 		onkeydown: e => {
 			if (e.key !== "Enter") return;
 			// Kept from the page's own keys, which would take the same Enter as "Next".
 			e.preventDefault();
 			e.stopPropagation();
-			checkWritten(input.value);
+			onCheck(input.value);
 		}
 	});
 	input.spellcheck = false;
 	const accents = ["á", "é", "í", "ó", "ú", "ñ", "ü"].map(letter => btn(letter, () => {
 		input.setRangeText(letter, input.selectionStart, input.selectionEnd, "end");
-		study.draft = input.value;
+		holder.draft = input.value;
 		input.focus();
 	}, "accent-key", { tabindex: "-1", onmousedown: e => e.preventDefault() }));
 	return [
-		h("div", { class: "write-row" }, input, btn("Check", () => checkWritten(input.value), "btn solid")),
+		h("div", { class: "write-row" }, input, btn("Check", () => onCheck(input.value), "btn solid")),
 		h("div", { class: "accent-keys" }, accents),
-		btn("I don't know", () => checkWritten(""), "link-btn"),
+		btn("I don't know", () => onCheck(""), "link-btn"),
 		h("span", { class: "flash-tip keys" }, "Keys: Enter checks · Esc stops")
 	];
+}
+
+// Puts the cursor in the answer box, at the end of anything already typed.
+function focusAnswerBox() {
+	const box = el.content.querySelector(".write-input");
+	if (!box) return;
+	box.focus();
+	box.setSelectionRange(box.value.length, box.value.length);
+}
+
+// A wrong typed answer can be counted as right by hand: the check can't foresee everything.
+function nextButtons(right, typed, onNext) {
+	return !right && typed
+		? h("div", { class: "grade" }, btn("Mark as correct", () => onNext(true), "big-btn"), btn("Next", () => onNext(false), "big-btn next"))
+		: btn("Next", () => onNext(right), "big-btn next");
+}
+
+function sessionTop(position, total, onBack) {
+	return h("div", { class: "study-top" },
+		btn([icon("back"), "Words"], onBack, "back-btn"),
+		h("div", { class: "bar", "aria-hidden": "true" }, h("div", { class: "bar-fill", style: "width: " + (100 * position / total) + "%" })),
+		h("span", { class: "study-count" }, Math.min(position + 1, total) + " / " + total));
 }
 
 // The back of a "Which one?" or a written card. Choosing or writing another word of the group
@@ -674,17 +712,13 @@ function checkedBack(card, sentence) {
 		group && group.note ? h("p", { class: "flash-hint" }, group.note) : null,
 		sentence,
 		resets.length ? h("p", { class: "which-wrong" }, "Progress resets for: " + resets.join(", ")) : null,
-		btn("Next", () => answer(right), "big-btn next"),
+		nextButtons(right, card.type === "write" && study.typed, answer),
 		h("span", { class: "flash-tip keys" }, "Keys: space continues · Esc stops"));
 }
 
 function renderStudy() {
 	const total = study.queue.length;
-	const wrap = h("div", { class: "study" },
-		h("div", { class: "study-top" },
-			btn([icon("back"), "Words"], endStudy, "back-btn"),
-			h("div", { class: "bar", "aria-hidden": "true" }, h("div", { class: "bar-fill", style: "width: " + (100 * study.position / total) + "%" })),
-			h("span", { class: "study-count" }, Math.min(study.position + 1, total) + " / " + total)));
+	const wrap = h("div", { class: "study" }, sessionTop(study.position, total, endStudy));
 	el.content.append(wrap);
 
 	if (!study.card) {
@@ -732,10 +766,48 @@ function renderStudy() {
 	wrap.append(h("div", { class: "flash-moves" },
 		wordState(word) === "learning" && !inGroup(word) ? btn("Mark learned", () => moveFromCard("learned"), "link-btn") : null,
 		btn("Archive", () => moveFromCard("archive"), "link-btn")));
-	const answerBox = wrap.querySelector(".write-input");
-	if (answerBox) {
-		answerBox.focus();
-		answerBox.setSelectionRange(answerBox.value.length, answerBox.value.length);
-	}
+	focusAnswerBox();
 	if (study.practice) wrap.append(h("p", { class: "flash-tip" }, "Nothing was due, so this is practice. It still counts."));
+}
+
+// --- conjugation practice --------------------------------------------------------
+
+// The verbs conjugation practice draws from: the ones being learned or already learned that have
+// a table.
+function practiceVerbs() {
+	return db.words.filter(word => (word.state === "learning" || word.state === "learned") && word.conj && meaningOf(word).text);
+}
+
+function renderConjugation() {
+	const total = drill.questions.length;
+	const wrap = h("div", { class: "study" }, sessionTop(drill.position, total, endConjugation));
+	el.content.append(wrap);
+
+	const question = drill.questions[drill.position];
+	if (!question) {
+		wrap.append(h("section", { class: "done" },
+			h("h2", null, "¡Hecho!"),
+			h("p", null, drill.score + " right · " + drill.missed.length + " missed"),
+			drill.missed.length ? h("p", { class: "note" }, "Missed: " + drill.missed.map(missed => missed.pronoun + " " + missed.form + " (" + missed.word.es + ", " + TENSE_LABELS[missed.tense] + ")").join(" · ")) : null,
+			btn("Back to words", endConjugation, "pill-btn")));
+		return;
+	}
+
+	// Only the first meaning: the whole list would give away less and take more room.
+	const hint = meaningOf(question.word).text.split(";")[0].trim();
+	const right = drill.right;
+	wrap.append(h("section", { class: "flashcard", "aria-live": "polite" },
+		h("span", { class: "flash-ask" }, TENSE_LABELS[question.tense]),
+		h("div", { class: "flash-front long" }, question.pronoun + " ______"),
+		h("p", { class: "flash-hint" }, "(" + hint + ")"),
+		drill.flipped
+			? h("div", { class: "flash-back" },
+				h("div", { class: "word-line" }, h("div", { class: "flash-answer word" }, question.pronoun + " " + question.form), speakBtn(question.form)),
+				h("p", { class: "flash-hint" }, question.word.es + " · " + TENSE_LABELS[question.tense]),
+				right ? h("p", { class: "which-right" }, "Right") : h("p", { class: "which-wrong" }, drill.typed ? "You wrote " + drill.typed : "No answer"),
+				nextButtons(right, drill.typed, nextConjugation),
+				h("span", { class: "flash-tip keys" }, "Keys: space continues · Esc stops"))
+			: answerBox(drill, checkConjugation)));
+	wrap.append(h("p", { class: "flash-tip" }, "Practice only: it doesn't change any word's flashcard progress."));
+	focusAnswerBox();
 }
